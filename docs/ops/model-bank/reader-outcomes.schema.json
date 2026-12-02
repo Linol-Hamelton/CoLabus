@@ -1,0 +1,35 @@
+{
+  "type": "object", "additionalProperties": false,
+  "required": ["schema", "policy", "readings", "models", "excluded"],
+  "properties": {
+    "schema": { "const": "reader-outcomes/1" },
+    "policy": { "type": "object", "additionalProperties": false, "required": ["dimension", "minimum", "provenance"], "properties": {
+      "dimension": { "const": "D-OUTCOME" }, "minimum": { "const": 10 }, "provenance": { "type": "string", "minLength": 1 }
+    } },
+    "readings": { "type": "array", "items": { "type": "object", "additionalProperties": false,
+      "required": ["terminal", "wrapper", "client", "model", "at", "n", "report", "reportSha256", "candidate", "authorFamilies", "authorSource", "counted", "reasons"],
+      "properties": {
+        "terminal": { "type": "string", "pattern": "^[a-f0-9]{64}$", "maxLength": 64 }, "wrapper": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$", "maxLength": 64 },
+        "client": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" }, "model": { "type": "string", "minLength": 1 },
+        "at": { "type": "string" }, "n": { "const": 1 },
+        "report": { "type": "string", "pattern": "^docs/reviews/[A-Za-z0-9][A-Za-z0-9._-]*\\.md$" },
+        "reportSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }, "candidate": { "type": "string", "pattern": "^[a-f0-9]{40}$" },
+        "authorFamilies": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } },
+        "authorSource": { "enum": ["frame-declaration", "declaration-and-records", "structured-launch-lineage"] },
+        "counted": { "type": "boolean" }, "reasons": { "type": "array", "items": { "type": "string" } }
+      }
+    } },
+    "models": { "type": "array", "items": { "type": "object", "additionalProperties": false,
+      "required": ["model", "n", "counted", "score", "findings"], "properties": {
+        "model": { "type": "string" }, "n": { "type": "integer", "minimum": 1 }, "counted": { "type": "integer", "minimum": 0 },
+        "score": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "findings": { "type": "object", "additionalProperties": false, "required": ["confirmed", "checked", "score"], "properties": {
+          "confirmed": { "type": "null" }, "checked": { "type": "null" }, "score": { "type": "null" }
+        } }
+      }
+    } },
+    "excluded": { "type": "array", "items": { "type": "object", "additionalProperties": false,
+      "required": ["terminal", "reason"], "properties": { "terminal": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$", "maxLength": 64 }, "reason": { "type": "string", "pattern": "^[a-z-]+$" } }
+    } }
+  }
+}
