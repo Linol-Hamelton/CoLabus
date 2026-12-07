@@ -1,0 +1,89 @@
+{
+  "title": "local-endpoints/1: the host-owned declaration of the local model endpoints of one host, read only by tools/assign/local-endpoints.cjs",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "revision", "declaredBy", "declaredAt", "expiresAt", "endpoints"],
+  "properties": {
+    "schema": { "type": "string", "enum": ["local-endpoints/1"] },
+    "revision": { "type": "integer", "minimum": 1, "maximum": 1000000 },
+    "declaredBy": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9._-]{0,79}$" },
+    "declaredAt": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{3})?Z$" },
+    "expiresAt": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{3})?Z$" },
+    "endpoints": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "host", "engine", "engineVersion", "url", "controlUrl", "trustFingerprint", "authEnv", "model", "buildKey",
+          "weightsSha256", "quantisation", "quantBits", "templateSha256", "offloadConfigSha256", "cards", "ramBytes", "contextTokens",
+          "verifiedContextTokens", "seatCap", "group", "enabled", "measurement"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,31}$" },
+          "host": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,62}$" },
+          "engine": { "type": "string", "enum": ["llama-cpp", "rustingstrata"] },
+          "engineVersion": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]{0,63}$" },
+          "url": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "controlUrl": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "trustFingerprint": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "authEnv": { "type": ["string", "null"], "pattern": "^[A-Z][A-Z0-9_]{0,63}$" },
+          "model": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["upstreamId", "family"],
+            "properties": {
+              "upstreamId": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]{0,159}$" },
+              "family": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$" }
+            }
+          },
+          "buildKey": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "weightsSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "quantisation": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,31}$" },
+          "quantBits": { "type": "integer", "minimum": 4, "maximum": 16 },
+          "templateSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "offloadConfigSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "cards": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 8,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["uuid", "kind", "vramBytes"],
+              "properties": {
+                "uuid": { "type": "string", "pattern": "^GPU-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$" },
+                "kind": { "type": "string", "enum": ["rtx3060"] },
+                "vramBytes": { "type": "integer", "minimum": 1 }
+              }
+            }
+          },
+          "ramBytes": { "type": "integer", "minimum": 0 },
+          "contextTokens": { "type": "integer", "minimum": 1, "maximum": 4194304 },
+          "verifiedContextTokens": { "type": ["integer", "null"], "minimum": 1, "maximum": 4194304 },
+          "seatCap": { "type": "integer", "minimum": 0, "maximum": 1 },
+          "group": { "type": "string", "enum": ["inference", "test", "shared"] },
+          "enabled": { "type": "boolean" },
+          "measurement": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["at", "expiresAt", "inputTokens", "outputTokens", "promptTokensPerSecond", "decodeTokensPerSecond", "ttftMs",
+              "peakRamBytes", "peakVramBytes", "receiptSha256"],
+            "properties": {
+              "at": { "type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{3})?Z$" },
+              "expiresAt": { "type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{3})?Z$" },
+              "inputTokens": { "type": ["integer", "null"], "minimum": 0 },
+              "outputTokens": { "type": ["integer", "null"], "minimum": 0 },
+              "promptTokensPerSecond": { "type": ["number", "null"], "minimum": 0 },
+              "decodeTokensPerSecond": { "type": ["number", "null"], "minimum": 0 },
+              "ttftMs": { "type": ["number", "null"], "minimum": 0 },
+              "peakRamBytes": { "type": ["integer", "null"], "minimum": 0 },
+              "peakVramBytes": { "type": ["integer", "null"], "minimum": 0 },
+              "receiptSha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
