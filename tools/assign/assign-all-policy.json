@@ -1,0 +1,38 @@
+{
+  "schema": "assign-execution-policy/2",
+  "comment": "Version 2 of the assign control data: the version 1 thresholds unchanged, plus the closed unknown policy and the activation rollout (at most 96 hours, stages at 0/8/16/48 hours, cumulative accepted counts 0/8/16/48 in each contour). Close once the last stage passes and both contours reach 48 of 48. Expiry never passes a stage. Every threshold is the owner's to change; a launch records the hash of this file.",
+  "lock": { "ttlSeconds": 120, "sectionMaxSeconds": 90 },
+  "seat": { "slotWaitMin": 0, "idleMinutes": 30, "idleKillMinutes": 60 },
+  "killcheck": {
+    "windowDays": 14,
+    "failureRate": { "minCompleted": 5, "minFailures": 2, "minBaselinePairs": 5, "absoluteRate": 0.3, "consecutive": 3 },
+    "stuck": { "silentFactor": 2, "idleStopsPerWindow": 2, "idleStopWindowDays": 7 },
+    "burn": {
+      "classes": ["AUTH", "QUOTA", "RATE", "TURN_LIMIT", "TRANSPORT_EXHAUSTED"],
+      "perRoute": 2, "windowHours": 24, "quarantineHours": 6, "distinctRoutes": 3
+    }
+  },
+  "hold": { "routeHours": 24, "maxRouteHours": 720 },
+  "expiry": { "warnHours": 48 },
+  "unknownPolicy": {
+    "version": 1,
+    "tokenUpper": { "input": 64000, "output": 32000 },
+    "minutesUpper": 120,
+    "historyUnknownTier": 9,
+    "allowed": ["scope-from-task-declaration", "history-unknown", "tokens-unknown", "task-duration-unknown", "price-unknown", "mode-expiring"]
+  },
+  "rollout": {
+    "version": 1,
+    "maxHours": 96,
+    "stageHours": [0, 8, 16, 48],
+    "stageCounts": [0, 8, 16, 48],
+    "threshold": 48,
+    "minSuccessRate": 1,
+    "stages": [
+      { "roles": [], "risks": [], "maxTier": 0 },
+      { "roles": ["implementer", "fixer", "reviewer"], "risks": ["B"], "maxTier": 4 },
+      { "roles": ["implementer", "fixer", "reviewer", "certifier", "critic", "researcher", "drafter", "synthesiser", "architect"], "risks": ["B"], "maxTier": 9 },
+      { "roles": ["implementer", "fixer", "reviewer", "certifier", "critic", "researcher", "drafter", "synthesiser", "architect"], "risks": ["A", "B"], "maxTier": 9 }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema": "assign-role-rules/1",
+  "source": "The owner's starting role rules of the assignment layer, with the cheap and free routes of the simple round kinds",
+  "phase": "starting",
+  "measuredOrder": {
+    "enabled": false,
+    "after": "the activation window of the assignment layer (96 hours, 48 accepted of 48)",
+    "reason": "Until the window is passed the starting rules give the order; after it the measured outcomes of each route move the order inside the good-enough group. Switching on is one data change here, made only by an owner act."
+  },
+  "rules": [
+    {
+      "id": "start-mimo-off",
+      "roles": ["implementer", "fixer", "architect", "reviewer", "certifier"],
+      "kinds": ["all"],
+      "action": "off",
+      "families": ["xiaomi"],
+      "reason": "MiMo is off by an owner rule (its limit is spent)"
+    },
+    {
+      "id": "start-evidence-cheap",
+      "roles": ["implementer", "fixer"],
+      "kinds": ["evidence"],
+      "action": "admit",
+      "admit": [
+        { "family": "minimax", "client": "kilo", "model": "openai-compatible/minimax-m3", "payment": "subscription" },
+        { "family": "deepseek", "client": "kilo", "model": "deepseek/deepseek-flash", "payment": "api" },
+        { "family": "any", "client": "opencode", "payment": "free", "verified": "bank" },
+        { "family": "any", "client": "kilo", "payment": "free", "verified": "bank" },
+        { "family": "zhipu-ai-z-ai", "client": "opencode", "payment": "subscription", "verified": "bank" },
+        { "family": "alibaba", "client": "opencode", "payment": "subscription", "verified": "bank" },
+        { "family": "openai", "client": "codex" },
+        { "family": "anthropic" }
+      ],
+      "reason": "Evidence rounds may go to cheap and free models (an owner rule): Kilo MiniMax M3, Kilo DeepSeek Flash, the free models of OpenCode and Kilo and the Go models GLM and Qwen, a free or Go route only with its identity verified in the bank; then GPT, then Claude"
+    },
+    {
+      "id": "start-pin-review-cheap",
+      "roles": ["reviewer", "certifier"],
+      "kinds": ["pin-review"],
+      "action": "admit",
+      "admit": [
+        { "family": "minimax", "client": "kilo", "model": "openai-compatible/minimax-m3", "payment": "subscription" },
+        { "family": "deepseek", "client": "kilo", "model": "deepseek/deepseek-flash", "payment": "api" },
+        { "family": "any", "client": "opencode", "payment": "free", "verified": "bank" },
+        { "family": "any", "client": "kilo", "payment": "free", "verified": "bank" },
+        { "family": "zhipu-ai-z-ai", "client": "opencode", "payment": "subscription", "verified": "bank" },
+        { "family": "alibaba", "client": "opencode", "payment": "subscription", "verified": "bank" },
+        { "family": "openai", "client": "codex" }
+      ],
+      "reason": "The review of reader pins may go to cheap and free models (an owner rule), a free or Go route only with its identity verified in the bank; then GPT; Claude does not read"
+    },
+    {
+      "id": "start-authors-anthropic",
+      "roles": ["implementer", "fixer", "architect"],
+      "kinds": ["all"],
+      "action": "admit",
+      "admit": [{ "family": "anthropic" }],
+      "reason": "Every author round is Claude's"
+    },
+    {
+      "id": "start-readers",
+      "roles": ["reviewer", "certifier"],
+      "kinds": ["all"],
+      "action": "admit",
+      "admit": [
+        { "family": "openai", "client": "codex" },
+        { "family": "deepseek", "client": "kilo", "model": "deepseek/deepseek-flash", "payment": "api" },
+        { "family": "minimax", "client": "kilo", "model": "openai-compatible/minimax-m3", "payment": "subscription" },
+        { "family": "zhipu-ai-z-ai", "client": "vibe", "model": "glm-5-3", "payment": "subscription" },
+        { "family": "mistral", "client": "vibe", "model": "mistral-large-4", "payment": "subscription" }
+      ],
+      "reason": "GPT certifies; the readers are DeepSeek Flash and MiniMax M3 through Kilo, GLM-5.3 and Mistral Large 4 through vibe; Claude does not certify or read"
+    }
+  ],
+  "bars": {
+    "source": "Approved by the owner as policy data, set from the counted share of reader seats by family (DeepSeek 100 of 124, Mistral 10 of 12, MiniMax 62 of 106, GLM 13 of 29, GPT 5 of 24) and the finished author rounds of three days before the approval",
+    "classes": [
+      { "id": "reader", "roles": ["reviewer", "certifier"], "minSeats": 5, "minFinishedShare": 0.6, "minScore": 0.5, "reason": "A reader is good enough when at least 6 of 10 of its recent seats finished (measured: the counted families DeepSeek 100 of 124, Mistral 10 of 12, MiniMax 62 of 106 clear it; GLM 13 of 29 does not) or its benchmark strength in the role dimension reaches the median" },
+      { "id": "author-simple", "roles": ["implementer", "fixer", "architect"], "tiers": [1, 2, 3, 4, 5, 6], "minSeats": 3, "minFinishedShare": 0.5, "minScore": 0.3, "reason": "A round below T7 (evidence, data merge, short docs) needs half of the recent seats finished or a benchmark strength of 0.3; measured: 14 evidence rounds all done" },
+      { "id": "author-hard", "roles": ["implementer", "fixer", "architect"], "tiers": [7, 8, 9], "minSeats": 5, "minFinishedShare": 0.7, "minScore": 0.5, "reason": "A round at T7 or above needs 7 of 10 recent seats finished or a benchmark strength at the median (operator 12-02..04: Claude Opus 86 of 90 finished, GPT Sol about 20 of 95 author rounds)" }
+    ],
+    "windowDays": 7
+  },
+  "permanent": [
+    "a certifier is never of the author family (selection independence and lineage, unchanged)",
+    "subscriptions first (payment order free, then subscription, then paid API; unchanged)"
+  ]
+}
