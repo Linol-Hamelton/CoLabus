@@ -1,0 +1,3017 @@
+{
+  "integrationBranch": "v2.0.0",
+  "comment": "The product copy of the kernel (CoLabus): installed into host projects with docs/ops/kernel-install.cjs. managed is installed into every project and replaced on update; integration is merged into what the project already has; state is created only when absent. The host project owns AGENTS.md and CLAUDE.md: the kernel adds one marker block to them. source and tests stay in this repository. workRoot is dropped because it names the development machine's drive: a host configures its own work root through PROTOCOL_WORK_ROOT or its own protocol-manifest.json. ruleGates is dropped because its derived-artifact rows name development tools: the product runs the rule gates on their code defaults, and a host writes its own ruleGates (budgets, demoted gates, allowed identities, derived artifacts) into its protocol-manifest.json, which an update keeps.",
+  "protocolVersion": "2.0.3-pre.12",
+  "role": "source",
+  "managed": [
+    ".ai/encoding-allowlist.txt",
+    ".ai/advisory-allowlist.txt",
+    "protocol-manifest.json",
+    ".ai/docs/PROTOCOL.md",
+    ".ai/docs/CODEX.md",
+    ".ai/docs/COPILOT.md",
+    ".ai/docs/GLM.md",
+    ".ai/docs/PAIRED-CYCLE.md",
+    ".ai/docs/CLI-AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".ai/bin/protocol-hooks.cjs",
+    ".ai/bin/protocol-lock.cjs",
+    ".ai/bin/protocol-handoff.cjs",
+    ".ai/bin/protocol-handoff/clean-merge.cjs",
+    ".ai/bin/protocol-bg.cjs",
+    ".ai/bin/protocol-decompose.cjs",
+    ".ai/bin/protocol-plan.cjs",
+    ".ai/bin/protocol-handoff/snapshot.cjs",
+    ".ai/bin/protocol-handoff/candidate.cjs",
+    ".ai/bin/lib/secrets.cjs",
+    ".ai/bin/lib/test-command.cjs",
+    ".ai/bin/protocol-handoff/evidence.cjs",
+    ".ai/bin/protocol-handoff/chain.cjs",
+    ".ai/bin/protocol-handoff/gate.cjs",
+    ".ai/bin/protocol-session.cjs",
+    ".ai/bin/protocol-archive.cjs",
+    ".ai/bin/protocol-index.cjs",
+    ".ai/bin/protocol-ledger.cjs",
+    ".ai/bin/protocol-packet.cjs",
+    ".ai/bin/protocol-retrieval.cjs",
+    ".ai/bin/protocol-context.cjs",
+    ".ai/bin/protocol-verdict.cjs",
+    ".ai/bin/protocol-gates.cjs",
+    ".ai/bin/protocol-scope.cjs",
+    ".ai/bin/protocol-delegation.cjs",
+    ".ai/bin/protocol.cjs",
+    ".ai/bin/protocol-validate.cjs",
+    ".ai/bin/validator/repository.cjs",
+    ".ai/bin/validator/text.cjs",
+    ".ai/bin/validator/warnings.cjs",
+    ".ai/bin/validator/review-acceptance.cjs",
+    ".ai/bin/validator/governance.cjs",
+    ".ai/bin/validator/decision-legacy.cjs",
+    ".ai/bin/validator/git-hooks.cjs",
+    ".ai/bin/validator/gate-structure.cjs",
+    ".ai/bin/validator/platform.cjs",
+    ".ai/bin/validator/powershell.cjs",
+    ".ai/docs/powershell-inventory.json",
+    ".ai/bin/validator/owner-words.cjs",
+    ".ai/bin/protocol-core.cjs",
+    ".ai/bin/protocol-prose.cjs",
+    ".ai/bin/lib/records.cjs",
+    ".ai/bin/lib/artifacts.cjs",
+    ".ai/bin/lib/text-safe.cjs",
+    ".ai/bin/lib/protocol-version.cjs",
+    ".ai/bin/lib/path-safe.cjs",
+    ".ai/bin/lib/maker-fold.cjs",
+    ".ai/bin/lib/protected-paths.cjs",
+    ".ai/bin/lib/decompose.cjs",
+    ".ai/bin/lib/decompose-plan-runtime.cjs",
+    ".ai/bin/lib/decompose-plan-run.cjs",
+    ".ai/bin/lib/decompose-flow.cjs",
+    ".ai/bin/lib/decompose-launch.cjs",
+    ".ai/bin/lib/decompose-refusal.cjs",
+    ".ai/bin/lib/decompose-refusal.schema.json",
+    ".ai/bin/lib/decompose-supervisor.cjs",
+    ".ai/bin/lib/read-handle.cjs",
+    ".ai/bin/lib/read-handle.cs",
+    ".ai/bin/lib/reparse-query.cjs",
+    ".ai/bin/lib/reparse-query.cs",
+    ".ai/bin/lib/verdict-read.cjs",
+    ".ai/bin/lib/rule-gates.cjs",
+    ".ai/bin/lib/precert-facts.cjs",
+    ".ai/bin/lib/author-quick.cjs",
+    ".ai/bin/lib/mcp-index.cjs",
+    ".ai/bin/lib/review-scope.cjs",
+    ".ai/bin/lib/citation-calibration.cjs",
+    ".ai/bin/lib/commit-identity.cjs",
+    ".ai/bin/lib/review-facts.cjs",
+    ".ai/bin/lib/review-binding.cjs",
+    ".ai/bin/lib/entry-text.cjs",
+    ".ai/bin/lib/seat-policy.cjs",
+    ".ai/bin/lib/seat-slots.cjs",
+    ".ai/bin/lib/seat-mcp.cjs",
+    ".ai/bin/lib/chain-reports.cjs",
+    ".ai/bin/lib/client-command-timeout.cjs",
+    ".ai/bin/lib/protocol-text.cjs",
+    ".ai/bin/lib/cline-route.cjs",
+    ".ai/bin/lib/opencode-route.cjs",
+    ".ai/bin/lib/loop-supervisor.cjs",
+    ".ai/bin/mcp-wiring.cjs",
+    ".ai/bin/lib/selection-constraints.cjs",
+    ".ai/bin/lib/selection-owner.cjs",
+    ".ai/bin/lib/model-bank-route.schema.json",
+    ".ai/bin/lib/selection-owner-requirements.json",
+    ".ai/bin/operator/auto-retire.cjs",
+    ".ai/bin/operator/landed-proof.cjs",
+    ".ai/bin/operator/auto-retire-processes.ps1",
+    ".ai/bin/operator/layer.cjs",
+    ".ai/bin/operator/processes.cjs",
+    ".ai/bin/operator/processes.ps1",
+    ".ai/bin/operator/schedule.cjs",
+    ".ai/core/CATALOG.md",
+    ".ai/core/EXTERNAL-PENDING.md",
+    ".ai/core/L0-ROOT.md",
+    ".ai/core/RULE-MAP.md",
+    ".ai/core/LANDED.md",
+    ".ai/core/schema/procedure.schema.md",
+    ".ai/core/schema/artifact.schema.md",
+    ".ai/core/schema/delegation.schema.md",
+    ".ai/core/schema/device-authority.schema.md",
+    ".ai/core/L8-access/P-L8-002-device-identity.md",
+    ".ai/core/L0-meta/P-L0-001-procedure-lifecycle.md",
+    ".ai/core/L0-meta/P-L0-002-stop-and-ask.md",
+    ".ai/core/L0-meta/P-L0-003-source-conflict.md",
+    ".ai/core/L0-meta/P-L0-004-layer-consistency.md",
+    ".ai/core/L0-meta/P-L0-005-decision-change.md",
+    ".ai/core/L0-meta/P-L0-006-retire-or-improve-candidates.md",
+    ".ai/core/L0-meta/P-L0-007-comparative-test.md",
+    ".ai/core/L0-meta/P-L0-008-research-governor.md",
+    ".ai/core/L0-meta/P-L0-009-authorised-action.md",
+    ".ai/core/L1-meta/P-L1-001-orientation.md",
+    ".ai/core/L1-meta/P-L1-002-independence.md",
+    ".ai/core/schema/assignment.schema.md",
+    ".ai/core/L1-roles/ROLE-auditor.md",
+    ".ai/core/L1-roles/ROLE-certifier.md",
+    ".ai/core/L1-roles/ROLE-coordinator.md",
+    ".ai/core/L1-roles/ROLE-critic.md",
+    ".ai/core/L1-roles/ROLE-dispatcher.md",
+    ".ai/core/L1-roles/ROLE-drafter.md",
+    ".ai/core/L1-roles/ROLE-fixer.md",
+    ".ai/core/L1-roles/ROLE-implementer.md",
+    ".ai/core/L1-roles/ROLE-owner.md",
+    ".ai/core/L1-roles/ROLE-procedure-author.md",
+    ".ai/core/L1-roles/ROLE-researcher.md",
+    ".ai/core/L1-roles/ROLE-reviewer.md",
+    ".ai/core/L1-roles/ROLE-shadow-certifier.md",
+    ".ai/core/L1-roles/ROLE-synthesiser.md",
+    ".claude/hooks/protocol-hooks.cjs",
+    ".claude/hooks/session-start.sh",
+    ".claude/hooks/stop-worklog-check.sh",
+    ".codex/hooks/protocol.cjs",
+    ".ai/core/L2-procedures/P-L2-002-model-selection.md",
+    ".ai/core/L2-procedures/WORK-CYCLE.md",
+    ".ai/core/schema/scenario.schema.md",
+    ".ai/core/L2-procedures/scenarios/S-001-trunk.md",
+    ".ai/core/L2-procedures/P-L2-001-task-frame-and-environment-manifest.md",
+    ".ai/core/schema/task-frame.schema.md",
+    ".ai/core/schema/task-context.schema.md",
+    ".ai/core/schema/environment-manifest.schema.md",
+    ".ai/core/L2-procedures/P-L2-003-execution-checkpoints.md",
+    ".ai/core/L2-procedures/P-L2-004-acceptance.md",
+    ".ai/core/L2-procedures/P-L2-005-escalation.md",
+    ".ai/core/L2-procedures/P-L2-006-dispatch.md",
+    ".ai/core/L2-procedures/P-L2-007-budget-audit.md",
+    ".ai/core/L2-procedures/P-L2-008-freeze-candidate.md",
+    ".ai/core/L2-procedures/P-L2-009-pipelined-review.md",
+    ".ai/core/L2-procedures/P-L2-010-session-lifecycle.md",
+    ".ai/core/L2-procedures/P-L2-011-journal-recording.md",
+    ".ai/core/L2-procedures/P-L2-012-launch-and-landing-preflight.md",
+    ".ai/core/L2-procedures/scenarios/S-002-paired-cycle.md",
+    ".ai/core/L2-procedures/scenarios/S-003-research-cycle.md",
+    ".ai/core/L2-procedures/scenarios/S-004-kernel-patch.md",
+    ".ai/core/L2-procedures/scenarios/S-005-fix-round.md",
+    ".ai/core/L3-procedures/P-L3-001-tool-governance.md",
+    ".ai/core/L3-procedures/P-L3-002-model-discovery.md",
+    ".ai/core/L3-procedures/P-L3-003-model-ranking.md",
+    ".ai/core/L3-procedures/P-L3-004-route-failover.md",
+    ".ai/core/L3-procedures/P-L3-005-client-model-effort.md",
+    ".ai/core/L3-procedures/TOOL-protocol-core.md",
+    ".ai/core/L3-procedures/TOOL-protocol-index.md",
+    ".ai/core/L3-procedures/TOOL-protocol-ledger.md",
+    ".ai/core/L3-tools/kilo-routes.cjs",
+    ".ai/core/L3-tools/kilo-routes.json",
+    ".ai/core/L3-tools/TOOL-protocol-packet.md",
+    ".ai/core/L5-state/P-L5-001-artifact-homes.md",
+    ".ai/core/L5-state/P-L5-002-evidence-and-repro.md",
+    ".ai/core/L5-state/P-L5-003-journals-and-launch-records.md",
+    ".ai/core/schema/evidence.schema.md",
+    ".ai/core/L6-metrics/M-001-lcc-defects.md",
+    ".ai/core/L6-metrics/M-002-owner-clarifications.md",
+    ".ai/core/L6-metrics/M-003-certification-rounds.md",
+    ".ai/core/L6-metrics/M-004-escapes.md",
+    ".ai/core/L6-metrics/M-005-calibration.md",
+    ".ai/core/L6-metrics/M-006-context-share.md",
+    ".ai/core/L6-metrics/M-007-task-cost.md",
+    ".ai/core/L6-metrics/M-008-signals.md",
+    ".ai/core/L6-metrics/M-009-comparative-spread.md",
+    ".ai/core/L6-metrics/M-010-frames-verdicts.md",
+    ".ai/core/L6-metrics/M-011-closure-leakage.md",
+    ".ai/core/L6-metrics/M-012-schema-adoption.md",
+    ".ai/core/L7-prose/P-L7-001-prose-documents.md",
+    ".ai/core/L7-prose/P-L7-002-agreement-and-citations.md",
+    ".ai/core/L8-access/P-L8-001-access-widening.md",
+    ".ai/core/L9-code/P-L9-001-code-change.md",
+    ".ai/core/L9-code/P-L9-002-technical-integrity-of-inputs.md",
+    ".ai/bin/lib/candidate-registry.cjs",
+    ".ai/bin/lib/head-freshness.cjs",
+    ".ai/bin/lib/owner-identity.cjs",
+    ".ai/bin/lib/model-identity.cjs",
+    ".ai/bin/lib/model-identity-data.json",
+    ".ai/bin/lib/model-families.json",
+    ".ai/bin/protocol-journal.cjs",
+    ".ai/bin/lib/scope-contract.cjs",
+    ".ai/bin/lib/review-caps.cjs",
+    ".ai/core/L3-tools/TOOL-protocol-dispatch.md",
+    ".ai/core/L3-tools/TOOL-launch-wrapper.md",
+    ".ai/core/L3-tools/TOOL-cert-launch.md",
+    ".ai/core/L3-tools/TOOL-ops-guard.md",
+    ".ai/core/L3-tools/TOOL-served-model.md",
+    ".ai/core/L3-tools/TOOL-seat-check.md",
+    ".ai/core/L3-tools/TOOL-protocol-hooks.md",
+    ".ai/core/L3-tools/TOOL-validate.md",
+    ".ai/core/L3-tools/TOOL-registry.md",
+    ".ai/core/schema/client-profile.schema.md",
+    ".ai/bin/lib/core-cover.cjs",
+    ".ai/bin/lib/core-cover-assessment.json",
+    ".ai/bin/accounting/launch-journal-sync.cjs",
+    ".ai/bin/accounting/launch-record-validate.cjs",
+    ".ai/bin/accounting/launch-stats.cjs",
+    ".ai/bin/accounting/lib/atomic.cjs",
+    ".ai/bin/accounting/lib/canon.cjs",
+    ".ai/bin/accounting/lib/client-usage.cjs",
+    ".ai/bin/accounting/lib/decimal.cjs",
+    ".ai/bin/accounting/lib/journal-lock.cjs",
+    ".ai/bin/accounting/lib/ladder-read.cjs",
+    ".ai/bin/accounting/lib/launch-cost.cjs",
+    ".ai/bin/accounting/lib/pairs-core.cjs",
+    ".ai/bin/accounting/lib/pairs-io.cjs",
+    ".ai/bin/accounting/lib/pairs-write.cjs",
+    ".ai/bin/accounting/lib/price-ids.cjs",
+    ".ai/bin/accounting/lib/price-parse.cjs",
+    ".ai/bin/accounting/lib/price-snapshot.cjs",
+    ".ai/bin/accounting/lib/price-table.cjs",
+    ".ai/bin/accounting/lib/schema-check.cjs",
+    ".ai/bin/accounting/pairs-build.cjs",
+    ".ai/bin/accounting/pairs-report.cjs",
+    ".ai/bin/accounting/schema/pair-epoch.json",
+    ".ai/bin/accounting/schema/pair-record.json",
+    ".ai/bin/accounting/schema/price-snapshot.json",
+    ".ai/bin/launch-record.cjs",
+    ".ai/bin/metrics/M-001.cjs",
+    ".ai/bin/metrics/M-002.cjs",
+    ".ai/bin/metrics/M-003.cjs",
+    ".ai/bin/metrics/M-004.cjs",
+    ".ai/bin/metrics/M-005.cjs",
+    ".ai/bin/metrics/M-006.cjs",
+    ".ai/bin/metrics/M-007.cjs",
+    ".ai/bin/metrics/M-008.cjs",
+    ".ai/bin/metrics/M-009.cjs",
+    ".ai/bin/metrics/M-010.cjs",
+    ".ai/bin/metrics/M-011.cjs",
+    ".ai/bin/metrics/lib/common.cjs",
+    ".ai/bin/metrics/canonical-frames.cjs",
+    ".ai/bin/metrics/canonical-reviews.cjs",
+    ".ai/bin/metrics/closure-reader.cjs",
+    ".ai/bin/metrics/refused-package.cjs",
+    ".ai/bin/metrics/review-discovery.cjs",
+    ".ai/bin/repo-paths.cjs",
+    ".ai/bin/ops-tools/ops-tools.config.json",
+    ".ai/bin/ops-tools/seat-caps.json",
+    ".ai/bin/ops-tools/author-check.cjs",
+    ".ai/bin/ops-tools/language-check.cjs",
+    ".ai/bin/ops-tools/author-launch.cjs",
+    ".ai/bin/ops-tools/author-select.cjs",
+    ".ai/bin/ops-tools/author-quick.cjs",
+    ".ai/bin/ops-tools/cand-add.cjs",
+    ".ai/bin/ops-tools/cert-queue.cjs",
+    ".ai/bin/ops-tools/cert-queue.schema.json",
+    ".ai/bin/ops-tools/heavy-gate.cjs",
+    ".ai/bin/ops-tools/landing-cleanup.cjs",
+    ".ai/bin/ops-tools/legacy-stub.cjs",
+    ".ai/bin/ops-tools/precert-check.cjs",
+    ".ai/bin/ops-tools/landing-facts.cjs",
+    ".ai/bin/ops-tools/landing-ready.cjs",
+    ".ai/bin/ops-tools/proxy-health.cjs",
+    ".ai/bin/ops-tools/proxy-seats.cjs",
+    ".ai/bin/ops-tools/pulse.cjs",
+    ".ai/bin/ops-tools/packet-measure.cjs",
+    ".ai/bin/ops-tools/seat-count.cjs",
+    ".ai/bin/ops-tools/seat-verify.cjs",
+    ".ai/bin/ops-tools/seat-watch.cjs",
+    ".ai/bin/ops-tools/lib/seat-watch.cjs",
+    ".ai/bin/ops-tools/lib/seat-events.cjs",
+    ".ai/bin/ops-tools/wait-slot.cjs",
+    ".ai/bin/ops-tools/wt-inventory.cjs",
+    ".ai/bin/ops-tools/train-land.cjs",
+    ".ai/bin/ops-tools/merge-line.cjs",
+    ".ai/bin/ops-tools/lib/train-docs.cjs",
+    ".ai/bin/ops-tools/post-landing.cjs",
+    ".ai/bin/ops-tools/post-landing-sweep.cjs",
+    ".ai/bin/ops-tools/lib/landed-retire.cjs",
+    ".ai/bin/ops-tools/lib/generated.cjs",
+    ".ai/bin/ops-tools/lib/client-path.cjs",
+    ".ai/bin/ops-tools/lib/config.cjs",
+    ".ai/bin/ops-tools/lib/pulse-scan.cjs",
+    ".ai/bin/ops-tools/lib/pulse-read.cjs",
+    ".ai/bin/ops-tools/lib/receipt.cjs",
+    ".ai/bin/ops-tools/lib/receipt-text.cjs",
+    ".ai/bin/ops-tools/lib/worktrees.cjs",
+    "docs/ops/metrics/M-001.cjs",
+    "docs/ops/metrics/M-002.cjs",
+    "docs/ops/metrics/M-003.cjs",
+    "docs/ops/metrics/M-004.cjs",
+    "docs/ops/metrics/M-005.cjs",
+    "docs/ops/metrics/M-006.cjs",
+    "docs/ops/metrics/M-007.cjs",
+    "docs/ops/metrics/M-008.cjs",
+    "docs/ops/metrics/M-009.cjs",
+    "docs/ops/metrics/M-010.cjs",
+    "docs/ops/metrics/M-011.cjs",
+    "docs/ops/metrics/canonical-frames.cjs",
+    "docs/ops/metrics/canonical-reviews.cjs",
+    "docs/ops/metrics/closure-reader.cjs",
+    "docs/ops/metrics/refused-package.cjs",
+    "docs/ops/metrics/review-discovery.cjs",
+    ".ai/bin/access.cjs",
+    ".ai/bin/access/clients.cjs",
+    ".ai/bin/access/probe.cjs",
+    ".ai/bin/access/provider.cjs",
+    ".ai/bin/access/inventory.schema.json",
+    ".ai/bin/lib/run-temp.cjs",
+    ".ai/bin/lib/root-length.cjs",
+    ".ai/bin/lib/kernel-files.cjs",
+    ".ai/bin/lib/owned-temp.cjs",
+    ".ai/bin/accounting/lib/run-usage.cjs",
+    ".ai/bin/accounting/run-usage-summary.cjs",
+    ".ai/bin/lib/semgrep-mcp.cjs",
+    ".ai/bin/lib/semgrep-seat-server.cjs",
+    ".ai/bin/lib/task-lint.cjs",
+    ".ai/bin/lib/author-report.cjs",
+    ".ai/bin/lib/accept-run.cjs",
+    ".ai/bin/lib/accept-run-child.cjs",
+    ".ai/bin/lib/lineage-family.cjs",
+    ".ai/bin/lib/bypass-register.cjs",
+    ".ai/bin/lib/flake-quarantine.cjs",
+    ".ai/bin/lib/finding-to-test.cjs",
+    ".ai/bin/lib/landing-facts.cjs",
+    ".ai/bin/ops-tools/flake-quarantine.cjs",
+    ".ai/bin/ops-tools/discipline.cjs",
+    ".ai/bin/ops-tools/lib/discipline.cjs",
+    ".ai/bin/lib/command-argv.cjs",
+    ".ai/bin/ops-tools/cert-count.cjs",
+    ".ai/bin/ops-tools/cert-verdict.cjs",
+    ".ai/bin/ops-tools/release-composition.cjs",
+    ".ai/bin/ops-tools/launch-preflight.cjs",
+    ".ai/bin/lib/register-reference.cjs",
+    ".ai/bin/lib/register-fragments.cjs",
+    ".ai/bin/lib/register-launch-ledger.cjs",
+    ".ai/bin/lib/seat-heavy.cjs",
+    ".ai/bin/ops-tools/lib/heavy-checks.cjs",
+    ".ai/bin/lib/register-renumber.cjs",
+    ".ai/bin/lib/register-compiler.cjs",
+    ".ai/bin/lib/register-landing.cjs",
+    ".ai/bin/lib/register-view.cjs",
+    ".ai/bin/lib/register-hardening.cjs",
+    ".ai/bin/lib/register-history.cjs",
+    ".ai/bin/lib/register-citations.cjs",
+    ".ai/bin/lib/register-tree.cjs",
+    ".ai/bin/lib/register-history-git.cjs",
+    ".ai/bin/lib/register-consumer-mode.cjs",
+    ".ai/bin/lib/register-consumers.cjs",
+    ".ai/bin/lib/launch-name.cjs",
+    ".ai/bin/ops-tools/product-gate-early.cjs",
+    ".ai/bin/ops-tools/loops.cjs",
+    ".ai/bin/ops-tools/lib/shared-docs.cjs",
+    ".ai/bin/lib/package-risk.cjs",
+    ".ai/bin/lib/reader-graph.cjs",
+    ".ai/bin/ops-tools/lib/loop-snapshot.cjs",
+    ".ai/bin/access/kilo-config.cjs",
+    ".ai/bin/access/enrich.cjs",
+    ".ai/bin/access/model-bank.json",
+    ".ai/bin/access/inventory.cjs",
+    ".ai/bin/access/metadata.cjs",
+    ".ai/bin/access/public-json.cjs",
+    ".ai/bin/access/inventory-v2.schema.json",
+    ".ai/bin/access/metadata.schema.json",
+    ".ai/bin/lib/selection-metrics.cjs",
+    ".ai/bin/lib/data-block.cjs",
+    ".ai/bin/lib/runtime-cwd.cjs",
+    ".ai/bin/lib/task-context.cjs",
+    ".ai/bin/lib/packet-gate.cjs",
+    ".ai/bin/lib/real-path.cjs",
+    ".ai/bin/lib/install-route.cjs",
+    ".ai/bin/lib/seat-marker.cjs",
+    ".ai/bin/accounting/lib/quota-reset.cjs",
+    ".ai/bin/lib/exact-head.cjs",
+    ".ai/bin/lib/launch-phases.cjs",
+    ".ai/bin/lib/registry-snapshot.cjs",
+    ".ai/bin/lib/decompose-planner.cjs",
+    ".ai/bin/lib/decompose-planner-schema.cjs",
+    ".ai/bin/lib/decompose-planner-io.cjs",
+    ".ai/bin/lib/decompose-services.cjs",
+    ".ai/bin/lib/decompose-receipts.cjs",
+    ".ai/bin/lib/decompose-receipt-schema.cjs",
+    ".ai/bin/lib/decompose-receipt-evidence.cjs",
+    ".ai/bin/lib/client-registry.cjs",
+    "docs/ops/pilot-kit/skeletons/clients.json",
+    ".ai/bin/lib/mcode-route.cjs",
+    ".ai/bin/lib/seat-queue.cjs",
+    ".ai/bin/lib/seat-queue-host.cjs",
+    ".ai/bin/ops-tools/seat-queue.cjs",
+    ".ai/bin/ops-tools/seat-queue-worker.cjs",
+    ".ai/bin/ops-tools/seat-queue.config.json",
+    ".ai/bin/lib/plan-contract.cjs",
+    ".ai/bin/lib/plan-facts.cjs",
+    ".ai/bin/lib/plan-make.cjs",
+    ".ai/bin/lib/plan-schema.cjs",
+    ".ai/bin/lib/plan-graph.cjs",
+    ".ai/bin/lib/plan-approval.cjs",
+    ".ai/bin/lib/plan-gate.cjs",
+    ".ai/bin/lib/plan-io.cjs",
+    ".ai/bin/lib/plan-oracle.cjs",
+    ".ai/bin/lib/check-executors.cjs",
+    ".ai/bin/lib/check-executors.json",
+    ".ai/bin/protocol-cascade.cjs",
+    ".ai/bin/lib/sealed-history.cjs",
+    ".ai/bin/lib/decompose-mode.cjs",
+    ".ai/bin/lib/command-help.cjs",
+    "docs/ops/risk-class.cjs",
+    "docs/ops/injection-scan.cjs",
+    ".ai/NOTICE.md",
+    "docs/ops/scratch-retention.cjs",
+    ".ai/bin/lib/process-boundary.cjs",
+    ".ai/bin/lib/process-launcher.ps1",
+    ".ai/bin/lib/process-preload.cjs",
+    ".ai/bin/protocol-test.cjs",
+    ".ai/bin/protocol-affected.cjs",
+    ".ai/bin/protocol-consumers.cjs",
+    ".ai/bin/protocol-setup.cjs",
+    ".ai/bin/lib/hostile-corpus.cjs",
+    ".ai/docs/dispatch/repair.md",
+    ".ai/docs/dispatch/wake.md",
+    "docs/ops/lib/write-boundary.cjs",
+    "docs/ops/write-boundary.allow.json",
+    ".ai/bin/lib/farm-author-receipt.cjs",
+    ".ai/bin/lib/test-temp-leaks.cjs",
+    ".ai/bin/protocol-dispatch.cjs",
+    ".ai/bin/protocol-dispatch/cli.cjs",
+    ".ai/bin/protocol-dispatch/clients.cjs",
+    ".ai/bin/protocol-dispatch/executor.cjs",
+    ".ai/bin/protocol-dispatch/lease.cjs",
+    ".ai/bin/protocol-dispatch/liveness.cjs",
+    ".ai/bin/protocol-dispatch/packet.cjs",
+    ".ai/bin/protocol-dispatch/preflight.cjs",
+    ".ai/bin/protocol-dispatch/procfs.cjs",
+    ".ai/bin/protocol-dispatch/registry.cjs",
+    ".ai/bin/protocol-dispatch/resolver.cjs",
+    ".ai/bin/protocol-dispatch/workdir.cjs",
+    ".ai/bin/protocol-failover.cjs",
+    ".ai/bin/protocol-runrecord.cjs",
+    ".ai/bin/protocol-signals.cjs",
+    "docs/ops/approval-stall.cjs",
+    "docs/ops/assign-owner-classes.json",
+    "docs/ops/cert-economy.cjs",
+    "docs/ops/cert-launch.cjs",
+    "docs/ops/channels-catalog.json",
+    "docs/ops/channels-env.cjs",
+    "docs/ops/channels-keys.cjs",
+    "docs/ops/channels-lib.cjs",
+    "docs/ops/channels-verify.cjs",
+    "docs/ops/client-home.json",
+    "docs/ops/fix-launch.cjs",
+    "docs/ops/history-archive/lib.cjs",
+    "docs/ops/kimi-route.cjs",
+    "docs/ops/kimi-served.cjs",
+    "docs/ops/l3-select-quotas.json",
+    "docs/ops/l3-select.cjs",
+    "docs/ops/ladder-build.cjs",
+    "docs/ops/launch-packet.cjs",
+    "docs/ops/launch-wrapper.cjs",
+    "docs/ops/lib/child-launch-preflight.cjs",
+    "docs/ops/lib/client-data.cjs",
+    "docs/ops/lib/client-path.cjs",
+    "docs/ops/lib/cycle-stop.cjs",
+    "docs/ops/lib/external-provider.cjs",
+    "docs/ops/lib/launch-marker.cjs",
+    "docs/ops/lib/launch-packet-phase.cjs",
+    "docs/ops/lib/pin-separators.json",
+    "docs/ops/lib/reader-replacement.cjs",
+    "docs/ops/lib/seat-end-retry.cjs",
+    "docs/ops/lib/seat-end.cjs",
+    "docs/ops/lib/seat-persistence.cjs",
+    "docs/ops/lib/shared-cache.cjs",
+    "docs/ops/lib/test-tmp.cjs",
+    "docs/ops/lib/tmp-root.cjs",
+    "docs/ops/lib/work-root.cjs",
+    "docs/ops/local/endpoints.schema.json",
+    "docs/ops/local/exec-endpoints.schema.json",
+    "docs/ops/model-bank/benchmark-crosswalk.json",
+    "docs/ops/model-bank/benchmark-crosswalk.schema.json",
+    "docs/ops/model-bank/dimension-adjacency.json",
+    "docs/ops/model-bank/dimension-adjacency.schema.json",
+    "docs/ops/model-bank/dimensions.json",
+    "docs/ops/model-bank/dimensions.schema.json",
+    "docs/ops/model-bank/reader-outcomes.schema.json",
+    "docs/ops/model-bank/task-dimensions.json",
+    "docs/ops/model-bank/task-dimensions.schema.json",
+    "docs/ops/model-ladder-history.json",
+    "docs/ops/model-ladder.json",
+    "docs/ops/opencode-cert.cjs",
+    "docs/ops/ops-guard.cjs",
+    "docs/ops/quota-launch-hook.cjs",
+    "docs/ops/quota-preflight.cjs",
+    "docs/ops/qwen-client.cjs",
+    "docs/ops/resolver-shadow.cjs",
+    "docs/ops/route-state.schema.json",
+    "docs/ops/route/budgets.json",
+    "docs/ops/route/ladder.json",
+    "docs/ops/seat-failover.cjs",
+    "docs/ops/selection-policy.json",
+    "docs/ops/served-model.cjs",
+    "docs/ops/temp-retention.cjs",
+    "docs/product/assignment-bank/bank.schema.json",
+    "docs/product/assignment-bank/default.json",
+    "docs/product/assignment-bank/manifest.json",
+    "docs/product/assignment-bank/manifest.schema.json",
+    "docs/product/launch-records/data/model-aliases.json",
+    "docs/product/launch-records/schema/price-snapshot.json",
+    "tools/assign/assign-all-inputs.cjs",
+    "tools/assign/assign-all-launch.cjs",
+    "tools/assign/assign-all-metrics.cjs",
+    "tools/assign/assign-all-outcome.cjs",
+    "tools/assign/assign-all-policy.json",
+    "tools/assign/assign-all-schema.cjs",
+    "tools/assign/assign-all.cjs",
+    "tools/assign/assign-execute.cjs",
+    "tools/assign/assign-execution-policy.json",
+    "tools/assign/assign-killcheck.cjs",
+    "tools/assign/assign-state.cjs",
+    "tools/assign/assign.cjs",
+    "tools/assign/author-lineage.cjs",
+    "tools/assign/bank-snapshot.cjs",
+    "tools/assign/bank-update.cjs",
+    "tools/assign/choice-list.cjs",
+    "tools/assign/complexity.cjs",
+    "tools/assign/declared-scope.cjs",
+    "tools/assign/derived-index.cjs",
+    "tools/assign/dimension-registry.cjs",
+    "tools/assign/feedback.cjs",
+    "tools/assign/host-mode.cjs",
+    "tools/assign/io.cjs",
+    "tools/assign/launch-facts.cjs",
+    "tools/assign/launch-intake.cjs",
+    "tools/assign/launch-route-proof.cjs",
+    "tools/assign/launch-route-record.cjs",
+    "tools/assign/launch-task.cjs",
+    "tools/assign/live-context.cjs",
+    "tools/assign/local-endpoints.cjs",
+    "tools/assign/model-advice.cjs",
+    "tools/assign/owner-classes.cjs",
+    "tools/assign/path-identity.cjs",
+    "tools/assign/policy.json",
+    "tools/assign/reader-lineage.cjs",
+    "tools/assign/reader-outcomes.cjs",
+    "tools/assign/role-rules.cjs",
+    "tools/assign/role-rules.json",
+    "tools/assign/round-class.cjs",
+    "tools/assign/round-kind.cjs",
+    "tools/assign/route-catalog.schema.json",
+    "tools/assign/route-limits.cjs",
+    "tools/assign/route-lists.cjs",
+    "tools/assign/route-order.cjs",
+    "tools/assign/route-proof-report.cjs",
+    "tools/assign/selection-adapter.cjs",
+    "tools/assign/selection-policy.cjs",
+    "tools/assign/task-classifier.cjs",
+    "tools/assign/task-descriptor-schema.cjs",
+    "tools/assign/task-descriptor-sources.cjs",
+    "tools/assign/task-descriptor.cjs",
+    "tools/assign/task-routing.cjs",
+    "tools/cycle/event-shape.cjs",
+    "tools/cycle/paths.cjs",
+    "tools/cycle/reader.cjs",
+    "tools/cycle/stop.cjs",
+    "tools/exec/endpoints.cjs",
+    "tools/exec/files.cjs",
+    "tools/exec/host-lease.cjs",
+    "tools/exec/local.cjs",
+    "tools/exec/process.cjs",
+    "tools/exec/run.cjs",
+    "tools/exec/subscription.cjs",
+    "tools/gates/diagnostic.cjs",
+    "tools/operator-knowledge/declare.cjs",
+    "tools/operator-knowledge/host-routes.cjs",
+    "tools/operator-knowledge/launch-config.cjs",
+    "tools/operator-knowledge/launch-evidence.cjs",
+    "tools/operator-knowledge/launch-identity.cjs",
+    "tools/operator-knowledge/launch-journal.cjs",
+    "tools/operator-knowledge/live-policy.cjs",
+    "tools/operator-knowledge/measure.cjs",
+    "tools/operator-knowledge/probe-batch.cjs",
+    "tools/operator-knowledge/probe.cjs",
+    "tools/operator-knowledge/quota.cjs",
+    "tools/operator-knowledge/refresh.cjs",
+    "tools/operator-knowledge/route-state.cjs",
+    "tools/operator/assign-bridge.cjs",
+    "tools/operator/cascade.cjs",
+    "tools/operator/client-proof.cjs",
+    "tools/operator/closed-number.cjs",
+    "tools/operator/routes.cjs",
+    "tools/operator/run-client.cjs",
+    "tools/operator/seats.cjs",
+    "tools/operator/state.cjs",
+    "tools/route/attempt-ledger.cjs",
+    "tools/route/card.cjs",
+    "tools/route/drive.cjs",
+    "tools/route/forecast.cjs",
+    "tools/route/outcome-bank.cjs",
+    "tools/route/router.cjs",
+    "tools/route/routes-table.cjs"
+  ],
+  "source": [
+    "docs/ops/register-fragments/hardening.schema.json",
+    "tools/operator/auto-retire.cjs",
+    "tools/operator/prereview-step.cjs",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "templates/reviews/REVIEW.md",
+    "templates/reviews/ANALYST-NOTE.md",
+    "templates/ops/PACKAGE-CARD.md",
+    "docs/specs/bin-output-schema.md",
+    "docs/specs/run-record.schema.md",
+    ".ai/SIGNALS.md",
+    "docs/specs/signals-ledger.md",
+    ".ai/bin/ops-tools/lib/index-shadow.cjs",
+    "tools/analysis/selection-intake-report.cjs",
+    "docs/ops/register-fragments/launch.schema.json",
+    "docs/ops/register-fragments/process.schema.json",
+    "docs/ops/register-fragments/open.schema.json",
+    ".ai/bin/lib/register-git.cjs",
+    ".ai/bin/ops-tools/register-launch.cjs",
+    "tools/operator-knowledge/refresh-tick.cjs",
+    "tools/operator-knowledge/health.cjs",
+    "tools/operator-knowledge/declarations.cjs",
+    "tools/operator-knowledge/route-refresh.loop.json",
+    "tools/assign/assign-control.cjs",
+    "tools/assign/assign-result.cjs",
+    "tools/assign/assign-report-ru.json",
+    ".ai/bin/lib/seat-supervisor-policy.cjs",
+    ".ai/bin/ops-tools/machine-sheet.cjs",
+    ".ai/bin/ops-tools/machine-sheet.policy.json",
+    ".ai/bin/ops-tools/author-gate.cjs",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "tools/operator/operator.cjs"
+  ],
+  "tests": [
+    "tests/test-tmp-source.cjs",
+    "tests/archive.test.cjs",
+    "tests/archive-live-repair.test.cjs",
+    "tests/attempt-states.test.cjs",
+    "tests/codex.test.cjs",
+    "tests/context-policy.test.cjs",
+    "tests/depth-check.test.cjs",
+    "tests/dispatch-cli.test.cjs",
+    "tests/dispatch-fake-client.cjs",
+    "tests/suite-stable-cases.cjs",
+    "tests/dispatch-runs.test.cjs",
+    "tests/fixture-pool.test.cjs",
+    "tests/handoff-chain.test.cjs",
+    "tests/helpers.cjs",
+    "tests/index.test.cjs",
+    "tests/kernel-install.test.cjs",
+    "tests/journal-import-root.test.cjs",
+    "tests/ledger.test.cjs",
+    "tests/lock.test.cjs",
+    "tests/operator.test.cjs",
+    "tests/packet-cli.test.cjs",
+    "tests/packet-profiles.test.cjs",
+    "tests/packet-wiring.test.cjs",
+    "tests/packet.test.cjs",
+    "tests/review-findings.test.cjs",
+    "tests/rule-text.test.cjs",
+    "tests/session.test.cjs",
+    "tests/s4t04-fake-client.test.cjs",
+    "tests/s4t04-fake-talker.cjs",
+    "tests/s4t04-helpers.cjs",
+    "tests/s4t04-lease.test.cjs",
+    "tests/s4t04-liveness.test.cjs",
+    "tests/signals.test.cjs",
+    "tests/split.test.cjs",
+    "tests/validator-decisions.test.cjs",
+    "tests/validator-gate-mechanics.test.cjs",
+    "tests/validator-gate-modes.test.cjs",
+    "tests/validator-lightpath.test.cjs",
+    "tests/validator-parity.test.cjs",
+    "tests/validator-syntax.test.cjs",
+    "tests/validator.test.cjs",
+    "tests/wiring-fake-client.cjs",
+    "tests/operator-auto-js-parse.cjs",
+    "tests/product-layer-runtime.test.cjs",
+    "tests/client-registry-fixture.cjs"
+  ],
+  "integration": [
+    ".claude/settings.json",
+    ".codex/hooks.json",
+    ".gitattributes",
+    ".gitignore"
+  ],
+  "state": [
+    "TASK.md",
+    "PLAN.md",
+    "DECISIONS.md",
+    "ARCHIVE.md",
+    "worklog/README.md"
+  ],
+  "installProfile": "product",
+  "riskMap": {
+    "schema": "risk-map/1",
+    "controlPrefixes": [
+      ".ai/",
+      "docs/ops/",
+      "tools/"
+    ],
+    "entries": [
+      {
+        "prefix": ".ai/core/",
+        "risk": "R3"
+      },
+      {
+        "prefix": ".ai/bin/",
+        "risk": "R2"
+      },
+      {
+        "prefix": "tools/gates/",
+        "risk": "R3"
+      },
+      {
+        "prefix": "tools/assign/",
+        "risk": "R3"
+      },
+      {
+        "prefix": "docs/product/",
+        "risk": "R1"
+      },
+      {
+        "prefix": "src/",
+        "risk": "R2"
+      },
+      {
+        "prefix": "lib/",
+        "risk": "R2"
+      }
+    ]
+  },
+  "checkExecutors": {
+    "schema": "project-check-executors/1",
+    "commands": []
+  },
+  "selection": {
+    "roots": [
+      "docs/ops/scratch-retention.cjs",
+      "tools/assign/complexity.cjs",
+      "tools/assign/assign.cjs",
+      "docs/ops/l3-select.cjs",
+      ".ai/bin/protocol-dispatch.cjs",
+      ".ai/bin/protocol-failover.cjs",
+      ".ai/bin/protocol-journal.cjs",
+      ".ai/bin/access.cjs",
+      ".ai/bin/access/provider.cjs",
+      "docs/ops/channels-keys.cjs",
+      "docs/ops/channels-env.cjs",
+      "docs/ops/channels-verify.cjs",
+      "tools/operator-knowledge/refresh.cjs",
+      "tools/operator-knowledge/declare.cjs",
+      "docs/ops/launch-wrapper.cjs",
+      "tools/operator/seats.cjs",
+      "tools/operator/run-client.cjs",
+      "tools/operator/routes.cjs",
+      "tools/assign/route-proof-report.cjs",
+      "tools/assign/selection-adapter.cjs",
+      "tools/assign/bank-snapshot.cjs",
+      "tools/assign/bank-update.cjs",
+      "tools/route/forecast.cjs",
+      "tools/route/attempt-ledger.cjs",
+      "tools/route/drive.cjs",
+      "tools/operator/cascade.cjs"
+    ],
+    "data": [
+      "docs/ops/selection-policy.json",
+      "docs/ops/model-ladder.json",
+      "docs/ops/l3-select-quotas.json",
+      "docs/product/launch-records/data/model-aliases.json",
+      ".ai/bin/lib/model-identity-data.json",
+      ".ai/core/L3-tools/kilo-routes.json",
+      "docs/ops/model-ladder-history.json",
+      ".ai/bin/lib/read-handle.cs",
+      "docs/product/launch-records/schema/price-snapshot.json",
+      ".ai/bin/access/inventory.schema.json",
+      "docs/ops/channels-catalog.json",
+      "docs/ops/route-state.schema.json",
+      ".ai/bin/access/inventory-v2.schema.json",
+      ".ai/bin/access/metadata.schema.json",
+      ".ai/bin/access/model-bank.json",
+      "docs/ops/client-home.json",
+      "tools/assign/reader-outcomes.cjs",
+      "docs/product/assignment-bank/default.json",
+      "docs/product/assignment-bank/manifest.json",
+      "docs/product/assignment-bank/bank.schema.json",
+      "docs/product/assignment-bank/manifest.schema.json",
+      "tools/assign/role-rules.json",
+      "tools/assign/assign-execution-policy.json",
+      "tools/assign/assign-all-policy.json",
+      "docs/ops/assign-owner-classes.json"
+    ],
+    "hostOwned": [
+      ".ai/docs/clients.json",
+      "docs/ops/model-ladder.json",
+      "docs/ops/l3-select-quotas.json",
+      "docs/product/launch-records/data/model-aliases.json",
+      ".ai/bin/lib/model-identity-data.json",
+      ".ai/core/L3-tools/kilo-routes.json",
+      "docs/ops/model-ladder-history.json",
+      "docs/ops/channels-catalog.json"
+    ],
+    "dynamicCalls": {
+      "tools/assign/selection-adapter.cjs": {
+        "HOST_ROUTES_MODULE": {
+          "files": [
+            "tools/operator-knowledge/host-routes.cjs"
+          ],
+          "why": "Host registry proof is loaded at selection time from its resolved path, outside the portable pilot require closure; the product ships the declared host runtime separately."
+        }
+      },
+      "tools/operator/cascade.cjs": {
+        "HOST_ROUTES_MODULE": {
+          "files": [
+            "tools/operator-knowledge/host-routes.cjs"
+          ],
+          "why": "Host native route contracts are bound only during cascade advice, keeping the launch wrapper pilot closure free of operator knowledge modules."
+        }
+      },
+      "tools/route/drive.cjs": {
+        "HOST_ROUTES_MODULE": {
+          "files": [
+            "tools/operator-knowledge/host-routes.cjs"
+          ],
+          "why": "The host registry overlay is loaded when reserving a route, outside the portable pilot require closure; the product explicitly ships the host runtime."
+        }
+      },
+      ".ai/bin/lib/landing-facts.cjs": {
+        "file": {
+          "files": [],
+          "optional": true,
+          "why": "The installed landing adapter reports not applicable before loading source-only farm, product and corpus helpers. Explicit farm verification requires the trusted source installation; those helpers are not product dependencies."
+        }
+      },
+      ".ai/bin/lib/register-consumers.cjs": {
+        "TRAIN_LAND_MODULE": {
+          "files": [
+            ".ai/bin/ops-tools/train-land.cjs"
+          ],
+          "why": "The package snapshot reader of the train lander, loaded at run time from its resolved path so the pilot kit closure of the citation router holds no landing tooling."
+        }
+      },
+      ".ai/bin/lib/register-history-git.cjs": {
+        "TRAIN_LAND_MODULE": {
+          "files": [
+            ".ai/bin/ops-tools/train-land.cjs"
+          ],
+          "why": "The landing history readers of the train lander, loaded at run time from their resolved path so the pilot kit closure of the history reader holds no landing tooling."
+        }
+      },
+      ".ai/bin/ops-tools/train-land.cjs": {
+        "PLATFORM_MODULE": {
+          "files": [],
+          "optional": true,
+          "why": "Source-only farm platform conflict resolver uses the kernel fingerprint function on the final merged Git tree. An installed host without the source tool refuses this special conflict."
+        },
+        "LANDED_RETIRE_MODULE": {
+          "files": [],
+          "optional": true,
+          "why": "The dry plan line of the one engine of the cleanup after a landing (post-landing.cjs --landed): an operator tool of the source checkout, loaded at run time from its resolved path and guarded; a copy without it prints no line, and the landing never depends on it."
+        },
+        "RELEASE_GENERATOR_MODULE": {
+          "files": [],
+          "optional": true,
+          "why": "Release generation requires the source checkout. Fixed sibling adapter is presence-checked before loading."
+        }
+      },
+      ".ai/bin/launch-record.cjs": {
+        "path.join(__dirname, 'accounting', 'launch-record-validate.cjs')": {
+          "files": [
+            ".ai/bin/accounting/launch-record-validate.cjs"
+          ],
+          "why": "Record privacy and schema validation."
+        },
+        "path.join(USAGE_LIBS, '..', 'launch-record-validate.cjs')": {
+          "files": [
+            ".ai/bin/accounting/launch-record-validate.cjs"
+          ],
+          "why": "Record privacy validation through the accounting library home."
+        }
+      },
+      ".ai/bin/protocol-context.cjs": {
+        "extractorFile": {
+          "files": [],
+          "optional": true,
+          "why": "Optional findings extractor of the source checkout (FINDINGS-CLUSTER, not shipped) for the packet measure, which reads the classes of the reviews of the tree; its absence gives the measure the reason findings-extractor-absent. The resolver never loads it from a checkout: it compiles the extractor of the commit from the git objects."
+        }
+      },
+      ".ai/bin/protocol-dispatch/executor.cjs": {
+        "signalsBin": {
+          "files": [
+            ".ai/bin/protocol-signals.cjs"
+          ],
+          "why": "Fall signal recording."
+        }
+      },
+      ".ai/bin/protocol-hooks.cjs": {
+        "file": {
+          "files": [
+            "docs/ops/injection-scan.cjs"
+          ],
+          "why": "The session hook observes context through the shipped injection scanner; a missing scanner is reported explicitly. The host route summary remains optional.",
+          "optional": true
+        }
+      },
+      ".ai/bin/repo-paths.cjs": {
+        "file": {
+          "files": [],
+          "why": "Optional heartbeat extension owned by the host.",
+          "optional": true
+        }
+      },
+      "docs/ops/lib/seat-end-retry.cjs": {
+        "path.join(HOST, rel)": {
+          "files": [
+            ".ai/bin/lib/path-safe.cjs",
+            ".ai/bin/lib/model-identity.cjs",
+            ".ai/bin/lib/seat-slots.cjs",
+            ".ai/bin/ops-tools/lib/config.cjs",
+            "tools/assign/launch-intake.cjs",
+            "tools/operator/assign-bridge.cjs",
+            "tools/assign/assign-execute.cjs"
+          ],
+          "why": "Bounded author no-work and silent-reader recovery load this closed set of installed kernel selection, identity, slot and route adapters lazily; both retain the ordinary launch gates."
+        }
+      },
+      "docs/ops/cert-economy.cjs": {
+        "file": {
+          "files": [],
+          "why": "Optional product build used to classify shipped paths; it exists in the source checkout only and an installed host keeps the shipped-path floor.",
+          "optional": true
+        }
+      },
+      "docs/ops/resolver-shadow.cjs": {
+        "RESOLVER": {
+          "files": [
+            ".ai/bin/protocol-dispatch/resolver.cjs"
+          ],
+          "why": "Shadow resolver implementation."
+        }
+      },
+      "docs/ops/seat-failover.cjs": {
+        "moduleFile": {
+          "files": [],
+          "why": "Optional route policy extension owned by the host.",
+          "optional": true
+        }
+      },
+      "tools/assign/launch-intake.cjs": {
+        "ASSIGN_ALL_LAUNCH_MODULE": {
+          "files": [
+            "tools/assign/assign-all-launch.cjs"
+          ],
+          "why": "The optional launch adapter owns the host declaration switch shared with descriptor consumption. Without the adapter or an assignment-mode/2 declaration, intake keeps its legacy classifier."
+        },
+        "moduleFile": {
+          "files": [
+            "tools/operator/assign-bridge.cjs"
+          ],
+          "why": "The installed intake and bridge share the checked assignment bank."
+        }
+      },
+      "tools/assign/dimension-registry.cjs": {
+        "": {
+          "files": [],
+          "optional": true,
+          "why": "Commentary names require() as the way the registry, the crosswalk and their schemas enter every require closure; it has no call argument and is not an executable dependency. The data files are literal require edges."
+        }
+      },
+      "tools/assign/reader-outcomes.cjs": {
+        "path.resolve(__dirname, SOURCE_MODULES[kind])": {
+          "files": [],
+          "optional": true,
+          "why": "Closed offline corpus builders are source-only dependencies. Installed advice loads the static corpus and schema; the explicit source builder is never invoked by installed advice."
+        }
+      },
+      "docs/ops/lib/child-launch-preflight.cjs": {
+        "path.join(ROOT, 'tools/operator/state.cjs')": {
+          "files": [
+            "tools/operator/state.cjs"
+          ],
+          "why": "Read-only contract input for the canonical run-client launcher. The helper admits this branch only when the launcher exists; it never creates state or starts a process."
+        }
+      },
+      "docs/ops/launch-wrapper.cjs": {
+        "ASSIGN_EXECUTE_MODULE": {
+          "files": [
+            "tools/assign/assign-execute.cjs"
+          ],
+          "why": "ASSIGN_EXECUTE_MODULE is the constant repository-relative assignment execution runtime, already shipped among the selection data. Both calls use the same module; admission remains inert unless the host declaration enables the class."
+        },
+        "path.join(__dirname, 'seat-failover.cjs')": {
+          "files": [
+            "docs/ops/seat-failover.cjs"
+          ],
+          "why": "The installed seat failover parses precert options before a wrapped launch."
+        },
+        "deps.certLaunchModule || CERT_LAUNCH_MODULE": {
+          "files": [],
+          "optional": true,
+          "why": "Optional cert-launch precert gate or injected test double; absence records PRECERT_GATE_ABSENT, matching the runtime closure policy."
+        },
+        "": {
+          "files": [],
+          "optional": true,
+          "why": "Commentary mentions require() without a call argument; it is not an executable dependency."
+        },
+        "moduleFile": {
+          "files": [],
+          "optional": true,
+          "why": "Optional host route policy module or injected test double, matching the runtime closure policy."
+        },
+        "path.resolve(__dirname, '..', '..', '.ai', 'bin', 'protocol-dispatch', 'executor.cjs')": {
+          "files": [
+            ".ai/bin/protocol-dispatch/executor.cjs"
+          ],
+          "why": "The dispatch executor is resolved from the installed repository root."
+        },
+        "ASSIGN_ALL_LAUNCH_MODULE": {
+          "files": [
+            "tools/assign/assign-all-launch.cjs"
+          ],
+          "why": "The launch side of the automatic assignment of every role, shipped among the selection data and loaded from its resolved path; without a version 2 host declaration it returns null and the launch keeps its own behaviour, and a child that carries the marks of an automatic route is checked against the intent record."
+        },
+        "ASSIGN_ALL_INPUTS_MODULE": {
+          "files": [
+            "tools/assign/assign-all-inputs.cjs"
+          ],
+          "why": "The fixed host input adapter for automatic assignment is shipped as a required runtime dependency, like ASSIGN_EXECUTE_MODULE. Loading it from its resolved path keeps host operator knowledge out of the portable wrapper's literal require closure."
+        }
+      },
+      ".ai/bin/ops-tools/lib/generated.cjs": {
+        "process.argv[1]": {
+          "files": [],
+          "optional": true,
+          "why": "Two source-train child-program strings invoke the closed owning-generator inventory through argv; these are not imports executed by selection in an installed host."
+        },
+        "REGISTRY": {
+          "files": [],
+          "optional": true,
+          "why": "The derived registry of the source checkout, loaded at run time from its resolved path after a presence check; a kernel without it rebuilds only the closed output inventory at a landing."
+        }
+      },
+      ".ai/bin/lib/decompose-plan-runtime.cjs": {
+        "file": {
+          "files": [],
+          "why": "The installed fallback owning inventory is required. Source-only owning tools and closed sibling execution backends are presence-checked and refuse before children when absent; loading them is never inferred from plan input.",
+          "optional": true
+        }
+      },
+      ".ai/bin/ops-tools/merge-line.cjs": {
+        "adapter": {
+          "files": [],
+          "optional": true,
+          "why": "Resolve mode loads the source-only merge adapter after an explicit presence check; installed kernels refuse MERGE-RESOLVE-SOURCE-ONLY."
+        }
+      },
+      ".ai/bin/validator/repository.cjs": {
+        "path.join(__dirname, '..', 'lib', 'test-command.cjs')": {
+          "files": [
+            ".ai/bin/lib/test-command.cjs"
+          ],
+          "why": "The validator reads the shipped test-command contract through its adjacent library path."
+        },
+        "proofModule": {
+          "files": [
+            ".ai/bin/operator/landed-proof.cjs"
+          ],
+          "why": "The installed validator checks closed worktrees with the shipped landed-proof module."
+        },
+        "layerModule": {
+          "files": [
+            ".ai/bin/operator/layer.cjs"
+          ],
+          "why": "The installed validator reads operator schedule settings from the shipped layer module."
+        }
+      },
+      ".ai/bin/ops-tools/product-gate-early.cjs": {
+        "file": {
+          "files": [],
+          "optional": true,
+          "why": "Optional publication source checker. Installed kernels explicitly report not applicable; source load errors refuse."
+        }
+      },
+      ".ai/bin/lib/author-quick.cjs": {
+        "file": {
+          "files": [],
+          "optional": true,
+          "why": "Optional source adapters of the quick author check, loaded only when the kernel carries them; an installed kernel reports those parts as skipped, never as passed."
+        }
+      },
+      "docs/ops/fix-launch.cjs": {
+        "ASSIGN_ALL_LAUNCH_MODULE": {
+          "files": [
+            "tools/assign/assign-all-launch.cjs"
+          ],
+          "why": "The launch side of the automatic assignment of every role, shipped among the selection data and loaded from its resolved path; without a version 2 host declaration it returns null and the launch keeps its own behaviour, and a child that carries the marks of an automatic route is checked against the intent record."
+        }
+      },
+      "docs/ops/cert-launch.cjs": {
+        "ASSIGN_ALL_LAUNCH_MODULE": {
+          "files": [
+            "tools/assign/assign-all-launch.cjs"
+          ],
+          "why": "The launch side of the automatic assignment of every role, shipped among the selection data and loaded from its resolved path; without a version 2 host declaration it returns null and the launch keeps its own behaviour, and a child that carries the marks of an automatic route is checked against the intent record."
+        }
+      },
+      "tools/operator/assign-bridge.cjs": {
+        "ASSIGN_ALL_LAUNCH_MODULE": {
+          "files": [
+            "tools/assign/assign-all-launch.cjs"
+          ],
+          "why": "The version 2 seat path of the automatic assignment, shipped among the selection data and loaded from its resolved path; without a version 2 host declaration the explicit-route rule of the operator seat stands."
+        }
+      },
+      ".ai/bin/accounting/launch-record-validate.cjs": {
+        "ASSIGN_ALL_SCHEMA_MODULE": {
+          "files": [
+            "tools/assign/assign-all-schema.cjs"
+          ],
+          "why": "The closed validator of launch-assign/2, shipped among the selection data and loaded from its resolved path; launch-assign/1 is read as before."
+        }
+      },
+      ".ai/bin/protocol-archive.cjs": {
+        "planner": {
+          "files": [],
+          "optional": true,
+          "why": "The planner of the corpus readers exists only in the protocol source repository and is loaded only where its inventory exists; an installed project holds neither and archives journals as before."
+        }
+      },
+      ".ai/bin/lib/plan-contract.cjs": {
+        "file": {
+          "files": [],
+          "optional": true,
+          "why": "The owning source generator is loaded only after its presence check. Installed validation uses the shipped generated inventory, required by a literal import."
+        }
+      },
+      ".ai/bin/lib/plan-make.cjs": {
+        "file": {
+          "files": [],
+          "optional": true,
+          "why": "The source route backend is presence-checked; installed make/forecast refuses with planner-source-required and the next step to run from a protocol source checkout."
+        }
+      },
+      ".ai/bin/protocol-plan.cjs": {
+        "ledgerFile": {
+          "files": [],
+          "optional": true,
+          "why": "The source route backend is presence-checked; installed make/forecast refuses with planner-source-required and the next step to run from a protocol source checkout."
+        },
+        "forecastFile": {
+          "files": [],
+          "optional": true,
+          "why": "The source route backend is presence-checked; installed make/forecast refuses with planner-source-required and the next step to run from a protocol source checkout."
+        }
+      },
+      ".ai/bin/lib/decompose-services.cjs": {
+        "ASSIGN_EXECUTE_MODULE": {
+          "files": [
+            "tools/assign/assign-execute.cjs"
+          ],
+          "why": "The frame limits of the assign launcher, loaded at run time from their resolved path so the pilot kit closure of the launch wrapper holds no operator-knowledge module."
+        }
+      }
+    },
+    "seams": {
+      ".ai/bin/protocol-decompose.cjs": {
+        "files": [
+          "tools/assign/complexity.cjs",
+          "tools/assign/selection-policy.cjs",
+          "tools/assign/task-classifier.cjs",
+          "tools/assign/host-mode.cjs",
+          "tools/assign/launch-intake.cjs"
+        ],
+        "why": "The decomposition tool loads the rubric, the policy, the classifier, the mode and the advice of the selection layer lazily, each call inside a guard: a copy that is missing, refuses or answers without the expected fields gives that axis as unknown with its reason. A host copy of these modules is the host's selection choice, so these imports do not bind them to the kernel copy on install."
+      }
+    },
+    "kernelBound": [
+      "tools/operator-knowledge/host-routes.cjs",
+      "docs/ops/ops-guard.cjs",
+      "tools/assign/selection-adapter.cjs",
+      "tools/assign/bank-snapshot.cjs",
+      "tools/assign/bank-update.cjs",
+      "docs/product/assignment-bank/default.json",
+      "docs/product/assignment-bank/manifest.json",
+      "docs/product/assignment-bank/bank.schema.json",
+      "docs/product/assignment-bank/manifest.schema.json",
+      "tools/route/forecast.cjs",
+      "tools/route/attempt-ledger.cjs",
+      "tools/route/drive.cjs",
+      "tools/operator/cascade.cjs"
+    ],
+    "files": [
+      ".ai/bin/access.cjs",
+      ".ai/bin/access/clients.cjs",
+      ".ai/bin/access/enrich.cjs",
+      ".ai/bin/access/inventory-v2.schema.json",
+      ".ai/bin/access/inventory.cjs",
+      ".ai/bin/access/inventory.schema.json",
+      ".ai/bin/access/kilo-config.cjs",
+      ".ai/bin/access/metadata.cjs",
+      ".ai/bin/access/metadata.schema.json",
+      ".ai/bin/access/model-bank.json",
+      ".ai/bin/access/probe.cjs",
+      ".ai/bin/access/provider.cjs",
+      ".ai/bin/access/public-json.cjs",
+      ".ai/bin/accounting/launch-record-validate.cjs",
+      ".ai/bin/accounting/launch-stats.cjs",
+      ".ai/bin/accounting/lib/atomic.cjs",
+      ".ai/bin/accounting/lib/canon.cjs",
+      ".ai/bin/accounting/lib/client-usage.cjs",
+      ".ai/bin/accounting/lib/decimal.cjs",
+      ".ai/bin/accounting/lib/journal-lock.cjs",
+      ".ai/bin/accounting/lib/launch-cost.cjs",
+      ".ai/bin/accounting/lib/pairs-core.cjs",
+      ".ai/bin/accounting/lib/price-ids.cjs",
+      ".ai/bin/accounting/lib/price-parse.cjs",
+      ".ai/bin/accounting/lib/price-snapshot.cjs",
+      ".ai/bin/accounting/lib/price-table.cjs",
+      ".ai/bin/accounting/lib/quota-reset.cjs",
+      ".ai/bin/accounting/lib/run-usage.cjs",
+      ".ai/bin/accounting/lib/schema-check.cjs",
+      ".ai/bin/launch-record.cjs",
+      ".ai/bin/lib/accept-run.cjs",
+      ".ai/bin/lib/author-quick.cjs",
+      ".ai/bin/lib/author-report.cjs",
+      ".ai/bin/lib/bypass-register.cjs",
+      ".ai/bin/lib/candidate-registry.cjs",
+      ".ai/bin/lib/chain-reports.cjs",
+      ".ai/bin/lib/check-executors.cjs",
+      ".ai/bin/lib/check-executors.json",
+      ".ai/bin/lib/citation-calibration.cjs",
+      ".ai/bin/lib/client-command-timeout.cjs",
+      ".ai/bin/lib/client-registry.cjs",
+      ".ai/bin/lib/cline-route.cjs",
+      ".ai/bin/lib/command-argv.cjs",
+      ".ai/bin/lib/command-help.cjs",
+      ".ai/bin/lib/data-block.cjs",
+      ".ai/bin/lib/decompose-flow.cjs",
+      ".ai/bin/lib/decompose-launch.cjs",
+      ".ai/bin/lib/decompose-mode.cjs",
+      ".ai/bin/lib/decompose-plan-run.cjs",
+      ".ai/bin/lib/decompose-plan-runtime.cjs",
+      ".ai/bin/lib/decompose-planner-io.cjs",
+      ".ai/bin/lib/decompose-planner-schema.cjs",
+      ".ai/bin/lib/decompose-planner.cjs",
+      ".ai/bin/lib/decompose-refusal.cjs",
+      ".ai/bin/lib/decompose-refusal.schema.json",
+      ".ai/bin/lib/decompose-services.cjs",
+      ".ai/bin/lib/decompose-supervisor.cjs",
+      ".ai/bin/lib/decompose.cjs",
+      ".ai/bin/lib/entry-text.cjs",
+      ".ai/bin/lib/exact-head.cjs",
+      ".ai/bin/lib/farm-author-receipt.cjs",
+      ".ai/bin/lib/finding-to-test.cjs",
+      ".ai/bin/lib/flake-quarantine.cjs",
+      ".ai/bin/lib/install-route.cjs",
+      ".ai/bin/lib/landing-facts.cjs",
+      ".ai/bin/lib/launch-name.cjs",
+      ".ai/bin/lib/launch-phases.cjs",
+      ".ai/bin/lib/lineage-family.cjs",
+      ".ai/bin/lib/maker-fold.cjs",
+      ".ai/bin/lib/mcode-route.cjs",
+      ".ai/bin/lib/mcp-index.cjs",
+      ".ai/bin/lib/model-bank-route.schema.json",
+      ".ai/bin/lib/model-families.json",
+      ".ai/bin/lib/model-identity-data.json",
+      ".ai/bin/lib/model-identity.cjs",
+      ".ai/bin/lib/opencode-route.cjs",
+      ".ai/bin/lib/owned-temp.cjs",
+      ".ai/bin/lib/owner-identity.cjs",
+      ".ai/bin/lib/package-risk.cjs",
+      ".ai/bin/lib/packet-gate.cjs",
+      ".ai/bin/lib/path-safe.cjs",
+      ".ai/bin/lib/plan-approval.cjs",
+      ".ai/bin/lib/plan-contract.cjs",
+      ".ai/bin/lib/plan-facts.cjs",
+      ".ai/bin/lib/plan-gate.cjs",
+      ".ai/bin/lib/plan-graph.cjs",
+      ".ai/bin/lib/plan-io.cjs",
+      ".ai/bin/lib/plan-make.cjs",
+      ".ai/bin/lib/plan-oracle.cjs",
+      ".ai/bin/lib/plan-schema.cjs",
+      ".ai/bin/lib/precert-facts.cjs",
+      ".ai/bin/lib/process-boundary.cjs",
+      ".ai/bin/lib/protected-paths.cjs",
+      ".ai/bin/lib/protocol-text.cjs",
+      ".ai/bin/lib/protocol-version.cjs",
+      ".ai/bin/lib/read-handle.cjs",
+      ".ai/bin/lib/read-handle.cs",
+      ".ai/bin/lib/reader-graph.cjs",
+      ".ai/bin/lib/real-path.cjs",
+      ".ai/bin/lib/records.cjs",
+      ".ai/bin/lib/register-citations.cjs",
+      ".ai/bin/lib/register-compiler.cjs",
+      ".ai/bin/lib/register-consumer-mode.cjs",
+      ".ai/bin/lib/register-consumers.cjs",
+      ".ai/bin/lib/register-fragments.cjs",
+      ".ai/bin/lib/register-hardening.cjs",
+      ".ai/bin/lib/register-history-git.cjs",
+      ".ai/bin/lib/register-history.cjs",
+      ".ai/bin/lib/register-landing.cjs",
+      ".ai/bin/lib/register-launch-ledger.cjs",
+      ".ai/bin/lib/register-reference.cjs",
+      ".ai/bin/lib/register-renumber.cjs",
+      ".ai/bin/lib/register-tree.cjs",
+      ".ai/bin/lib/register-view.cjs",
+      ".ai/bin/lib/registry-snapshot.cjs",
+      ".ai/bin/lib/review-binding.cjs",
+      ".ai/bin/lib/review-facts.cjs",
+      ".ai/bin/lib/review-scope.cjs",
+      ".ai/bin/lib/rule-gates.cjs",
+      ".ai/bin/lib/run-temp.cjs",
+      ".ai/bin/lib/runtime-cwd.cjs",
+      ".ai/bin/lib/scope-contract.cjs",
+      ".ai/bin/lib/sealed-history.cjs",
+      ".ai/bin/lib/seat-heavy.cjs",
+      ".ai/bin/lib/seat-marker.cjs",
+      ".ai/bin/lib/seat-mcp.cjs",
+      ".ai/bin/lib/seat-policy.cjs",
+      ".ai/bin/lib/seat-slots.cjs",
+      ".ai/bin/lib/secrets.cjs",
+      ".ai/bin/lib/selection-constraints.cjs",
+      ".ai/bin/lib/selection-metrics.cjs",
+      ".ai/bin/lib/selection-owner-requirements.json",
+      ".ai/bin/lib/selection-owner.cjs",
+      ".ai/bin/lib/semgrep-mcp.cjs",
+      ".ai/bin/lib/task-context.cjs",
+      ".ai/bin/lib/task-lint.cjs",
+      ".ai/bin/lib/test-temp-leaks.cjs",
+      ".ai/bin/lib/text-safe.cjs",
+      ".ai/bin/lib/verdict-read.cjs",
+      ".ai/bin/operator/auto-retire.cjs",
+      ".ai/bin/operator/landed-proof.cjs",
+      ".ai/bin/operator/layer.cjs",
+      ".ai/bin/ops-tools/author-launch.cjs",
+      ".ai/bin/ops-tools/heavy-gate.cjs",
+      ".ai/bin/ops-tools/launch-preflight.cjs",
+      ".ai/bin/ops-tools/lib/client-path.cjs",
+      ".ai/bin/ops-tools/lib/config.cjs",
+      ".ai/bin/ops-tools/lib/generated.cjs",
+      ".ai/bin/ops-tools/lib/receipt-text.cjs",
+      ".ai/bin/ops-tools/lib/receipt.cjs",
+      ".ai/bin/ops-tools/lib/seat-watch.cjs",
+      ".ai/bin/ops-tools/lib/shared-docs.cjs",
+      ".ai/bin/ops-tools/lib/train-docs.cjs",
+      ".ai/bin/ops-tools/product-gate-early.cjs",
+      ".ai/bin/ops-tools/proxy-health.cjs",
+      ".ai/bin/ops-tools/proxy-seats.cjs",
+      ".ai/bin/ops-tools/seat-count.cjs",
+      ".ai/bin/ops-tools/seat-verify.cjs",
+      ".ai/bin/ops-tools/train-land.cjs",
+      ".ai/bin/protocol-affected.cjs",
+      ".ai/bin/protocol-archive.cjs",
+      ".ai/bin/protocol-consumers.cjs",
+      ".ai/bin/protocol-context.cjs",
+      ".ai/bin/protocol-decompose.cjs",
+      ".ai/bin/protocol-dispatch.cjs",
+      ".ai/bin/protocol-dispatch/cli.cjs",
+      ".ai/bin/protocol-dispatch/clients.cjs",
+      ".ai/bin/protocol-dispatch/executor.cjs",
+      ".ai/bin/protocol-dispatch/lease.cjs",
+      ".ai/bin/protocol-dispatch/liveness.cjs",
+      ".ai/bin/protocol-dispatch/packet.cjs",
+      ".ai/bin/protocol-dispatch/preflight.cjs",
+      ".ai/bin/protocol-dispatch/procfs.cjs",
+      ".ai/bin/protocol-dispatch/registry.cjs",
+      ".ai/bin/protocol-dispatch/resolver.cjs",
+      ".ai/bin/protocol-dispatch/workdir.cjs",
+      ".ai/bin/protocol-failover.cjs",
+      ".ai/bin/protocol-handoff/candidate.cjs",
+      ".ai/bin/protocol-handoff/chain.cjs",
+      ".ai/bin/protocol-handoff/clean-merge.cjs",
+      ".ai/bin/protocol-handoff/evidence.cjs",
+      ".ai/bin/protocol-handoff/snapshot.cjs",
+      ".ai/bin/protocol-hooks.cjs",
+      ".ai/bin/protocol-index.cjs",
+      ".ai/bin/protocol-journal.cjs",
+      ".ai/bin/protocol-lock.cjs",
+      ".ai/bin/protocol-packet.cjs",
+      ".ai/bin/protocol-plan.cjs",
+      ".ai/bin/protocol-prose.cjs",
+      ".ai/bin/protocol-runrecord.cjs",
+      ".ai/bin/protocol-scope.cjs",
+      ".ai/bin/protocol-session.cjs",
+      ".ai/bin/protocol-signals.cjs",
+      ".ai/bin/protocol-test.cjs",
+      ".ai/bin/protocol-verdict.cjs",
+      ".ai/bin/repo-paths.cjs",
+      ".ai/bin/validator/decision-legacy.cjs",
+      ".ai/bin/validator/git-hooks.cjs",
+      ".ai/bin/validator/governance.cjs",
+      ".ai/core/L3-tools/kilo-routes.json",
+      "docs/ops/approval-stall.cjs",
+      "docs/ops/assign-owner-classes.json",
+      "docs/ops/cert-economy.cjs",
+      "docs/ops/cert-launch.cjs",
+      "docs/ops/channels-catalog.json",
+      "docs/ops/channels-env.cjs",
+      "docs/ops/channels-keys.cjs",
+      "docs/ops/channels-lib.cjs",
+      "docs/ops/channels-verify.cjs",
+      "docs/ops/client-home.json",
+      "docs/ops/fix-launch.cjs",
+      "docs/ops/history-archive/lib.cjs",
+      "docs/ops/injection-scan.cjs",
+      "docs/ops/kimi-route.cjs",
+      "docs/ops/kimi-served.cjs",
+      "docs/ops/l3-select-quotas.json",
+      "docs/ops/l3-select.cjs",
+      "docs/ops/ladder-build.cjs",
+      "docs/ops/launch-packet.cjs",
+      "docs/ops/launch-wrapper.cjs",
+      "docs/ops/lib/child-launch-preflight.cjs",
+      "docs/ops/lib/client-data.cjs",
+      "docs/ops/lib/client-path.cjs",
+      "docs/ops/lib/cycle-stop.cjs",
+      "docs/ops/lib/external-provider.cjs",
+      "docs/ops/lib/launch-marker.cjs",
+      "docs/ops/lib/launch-packet-phase.cjs",
+      "docs/ops/lib/pin-separators.json",
+      "docs/ops/lib/reader-replacement.cjs",
+      "docs/ops/lib/seat-end-retry.cjs",
+      "docs/ops/lib/seat-end.cjs",
+      "docs/ops/lib/seat-persistence.cjs",
+      "docs/ops/lib/shared-cache.cjs",
+      "docs/ops/lib/test-tmp.cjs",
+      "docs/ops/lib/tmp-root.cjs",
+      "docs/ops/lib/work-root.cjs",
+      "docs/ops/lib/write-boundary.cjs",
+      "docs/ops/local/endpoints.schema.json",
+      "docs/ops/local/exec-endpoints.schema.json",
+      "docs/ops/model-bank/benchmark-crosswalk.json",
+      "docs/ops/model-bank/benchmark-crosswalk.schema.json",
+      "docs/ops/model-bank/dimension-adjacency.json",
+      "docs/ops/model-bank/dimension-adjacency.schema.json",
+      "docs/ops/model-bank/dimensions.json",
+      "docs/ops/model-bank/dimensions.schema.json",
+      "docs/ops/model-bank/reader-outcomes.schema.json",
+      "docs/ops/model-bank/task-dimensions.json",
+      "docs/ops/model-bank/task-dimensions.schema.json",
+      "docs/ops/model-ladder-history.json",
+      "docs/ops/model-ladder.json",
+      "docs/ops/opencode-cert.cjs",
+      "docs/ops/ops-guard.cjs",
+      "docs/ops/quota-launch-hook.cjs",
+      "docs/ops/quota-preflight.cjs",
+      "docs/ops/qwen-client.cjs",
+      "docs/ops/resolver-shadow.cjs",
+      "docs/ops/risk-class.cjs",
+      "docs/ops/route-state.schema.json",
+      "docs/ops/route/budgets.json",
+      "docs/ops/route/ladder.json",
+      "docs/ops/scratch-retention.cjs",
+      "docs/ops/seat-failover.cjs",
+      "docs/ops/selection-policy.json",
+      "docs/ops/served-model.cjs",
+      "docs/ops/temp-retention.cjs",
+      "docs/product/assignment-bank/bank.schema.json",
+      "docs/product/assignment-bank/default.json",
+      "docs/product/assignment-bank/manifest.json",
+      "docs/product/assignment-bank/manifest.schema.json",
+      "docs/product/launch-records/data/model-aliases.json",
+      "docs/product/launch-records/schema/price-snapshot.json",
+      "tools/assign/assign-all-inputs.cjs",
+      "tools/assign/assign-all-launch.cjs",
+      "tools/assign/assign-all-metrics.cjs",
+      "tools/assign/assign-all-outcome.cjs",
+      "tools/assign/assign-all-policy.json",
+      "tools/assign/assign-all-schema.cjs",
+      "tools/assign/assign-all.cjs",
+      "tools/assign/assign-execute.cjs",
+      "tools/assign/assign-execution-policy.json",
+      "tools/assign/assign-killcheck.cjs",
+      "tools/assign/assign-state.cjs",
+      "tools/assign/assign.cjs",
+      "tools/assign/author-lineage.cjs",
+      "tools/assign/bank-snapshot.cjs",
+      "tools/assign/bank-update.cjs",
+      "tools/assign/choice-list.cjs",
+      "tools/assign/complexity.cjs",
+      "tools/assign/declared-scope.cjs",
+      "tools/assign/derived-index.cjs",
+      "tools/assign/dimension-registry.cjs",
+      "tools/assign/feedback.cjs",
+      "tools/assign/host-mode.cjs",
+      "tools/assign/io.cjs",
+      "tools/assign/launch-facts.cjs",
+      "tools/assign/launch-intake.cjs",
+      "tools/assign/launch-route-proof.cjs",
+      "tools/assign/launch-route-record.cjs",
+      "tools/assign/launch-task.cjs",
+      "tools/assign/live-context.cjs",
+      "tools/assign/local-endpoints.cjs",
+      "tools/assign/model-advice.cjs",
+      "tools/assign/owner-classes.cjs",
+      "tools/assign/path-identity.cjs",
+      "tools/assign/policy.json",
+      "tools/assign/reader-lineage.cjs",
+      "tools/assign/reader-outcomes.cjs",
+      "tools/assign/role-rules.cjs",
+      "tools/assign/role-rules.json",
+      "tools/assign/round-class.cjs",
+      "tools/assign/round-kind.cjs",
+      "tools/assign/route-catalog.schema.json",
+      "tools/assign/route-limits.cjs",
+      "tools/assign/route-lists.cjs",
+      "tools/assign/route-order.cjs",
+      "tools/assign/route-proof-report.cjs",
+      "tools/assign/selection-adapter.cjs",
+      "tools/assign/selection-policy.cjs",
+      "tools/assign/task-classifier.cjs",
+      "tools/assign/task-descriptor-schema.cjs",
+      "tools/assign/task-descriptor-sources.cjs",
+      "tools/assign/task-descriptor.cjs",
+      "tools/assign/task-routing.cjs",
+      "tools/cycle/event-shape.cjs",
+      "tools/cycle/paths.cjs",
+      "tools/cycle/reader.cjs",
+      "tools/cycle/stop.cjs",
+      "tools/exec/endpoints.cjs",
+      "tools/exec/files.cjs",
+      "tools/exec/host-lease.cjs",
+      "tools/exec/local.cjs",
+      "tools/exec/process.cjs",
+      "tools/exec/run.cjs",
+      "tools/exec/subscription.cjs",
+      "tools/gates/diagnostic.cjs",
+      "tools/operator-knowledge/declare.cjs",
+      "tools/operator-knowledge/host-routes.cjs",
+      "tools/operator-knowledge/launch-config.cjs",
+      "tools/operator-knowledge/launch-evidence.cjs",
+      "tools/operator-knowledge/launch-identity.cjs",
+      "tools/operator-knowledge/launch-journal.cjs",
+      "tools/operator-knowledge/live-policy.cjs",
+      "tools/operator-knowledge/measure.cjs",
+      "tools/operator-knowledge/probe-batch.cjs",
+      "tools/operator-knowledge/probe.cjs",
+      "tools/operator-knowledge/quota.cjs",
+      "tools/operator-knowledge/refresh.cjs",
+      "tools/operator-knowledge/route-state.cjs",
+      "tools/operator/assign-bridge.cjs",
+      "tools/operator/cascade.cjs",
+      "tools/operator/client-proof.cjs",
+      "tools/operator/closed-number.cjs",
+      "tools/operator/routes.cjs",
+      "tools/operator/run-client.cjs",
+      "tools/operator/seats.cjs",
+      "tools/operator/state.cjs",
+      "tools/route/attempt-ledger.cjs",
+      "tools/route/card.cjs",
+      "tools/route/drive.cjs",
+      "tools/route/forecast.cjs",
+      "tools/route/outcome-bank.cjs",
+      "tools/route/router.cjs",
+      "tools/route/routes-table.cjs"
+    ]
+  },
+  "runtimeClosure": {
+    "schema": "install-runtime/1",
+    "files": [
+      {
+        "path": ".ai/bin/access.cjs",
+        "sha256": "sha256:3e18d947c012487d156ca78e57b80085bf834b8e266152e9c9023264c0035388"
+      },
+      {
+        "path": ".ai/bin/access/clients.cjs",
+        "sha256": "sha256:c9c1670d52459526c51a0d12d4fd407ddc7e5ba40b5416cc38ede4573df9dd24"
+      },
+      {
+        "path": ".ai/bin/access/enrich.cjs",
+        "sha256": "sha256:1762cd0f53d6339c8eda865a75d9049dfa08c87586c3f252b7be4d643ec812e7"
+      },
+      {
+        "path": ".ai/bin/access/inventory-v2.schema.json",
+        "sha256": "sha256:8b4947b5c51bf1f2aaf5301f7138e7618561c6b77424baf093371c5c5b1ae02e"
+      },
+      {
+        "path": ".ai/bin/access/inventory.cjs",
+        "sha256": "sha256:bde1456a7d6b790406870874eeb0b6ecac46ba5270e28508f1235649f04e6dec"
+      },
+      {
+        "path": ".ai/bin/access/inventory.schema.json",
+        "sha256": "sha256:3ae3a02bd2cd41e1941107f32f2c13d1fa43840e7128bf1610fdfdca3e24bfa9"
+      },
+      {
+        "path": ".ai/bin/access/kilo-config.cjs",
+        "sha256": "sha256:089b513d818c3aa69993071e1342280564cbbb840c42d9865e435d0ef88d7147"
+      },
+      {
+        "path": ".ai/bin/access/metadata.cjs",
+        "sha256": "sha256:9199a58aa4c7d36f9671124dd882bd84bf90c5db130f7b89732f3af28be9619e"
+      },
+      {
+        "path": ".ai/bin/access/metadata.schema.json",
+        "sha256": "sha256:644ba2e55afff63b9b8b3c46dfc17ef9a462a457b5cf31476d39c35f3dee76c3"
+      },
+      {
+        "path": ".ai/bin/access/model-bank.json",
+        "sha256": "sha256:6fe47dcc1a37295ad25bb5c8a9986c36d3e2ee0c03f581b879f2baebbd727c3c"
+      },
+      {
+        "path": ".ai/bin/access/probe.cjs",
+        "sha256": "sha256:76a6a9a8947f6578c468ee432cbd4807480d561e1106c985cbc2caea92b79a90"
+      },
+      {
+        "path": ".ai/bin/access/provider.cjs",
+        "sha256": "sha256:876f049f54faf07ee6abcfdc30a9ff5630e643e7869d1a3db125c1e98d8fba56"
+      },
+      {
+        "path": ".ai/bin/access/public-json.cjs",
+        "sha256": "sha256:ff2ac4c9d498802aaf4cd33f4210b6175e846ea539510a8b2751c055557db8c2"
+      },
+      {
+        "path": ".ai/bin/accounting/launch-record-validate.cjs",
+        "sha256": "sha256:17c4dcbc4a8be056dc8591e33e2ae123a395b62fb322e81f66c27b8f91e8f954"
+      },
+      {
+        "path": ".ai/bin/accounting/launch-stats.cjs",
+        "sha256": "sha256:36a10365432da0320ac3f3aa770712bed53844f1959305021e5904bb7782a6c4"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/atomic.cjs",
+        "sha256": "sha256:aeaef371d45f623d432b343f066cde71aff6518e9de7038114a9cca1dfe92bde"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/canon.cjs",
+        "sha256": "sha256:55053d0d3e73c615ec853598e1c6d78f482c8c1fc5da7331ac161c4d4a5d92d4"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/client-usage.cjs",
+        "sha256": "sha256:8f1c2323cc38badf2bb50ff8ee5e7a59b90247a43f64f07b359f15805b750aa8"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/decimal.cjs",
+        "sha256": "sha256:b351a13c1528de62173f44b774ed0c61204f0b41f77ebad2a896d18515863cca"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/journal-lock.cjs",
+        "sha256": "sha256:c56dd8da6aae31d037e518c1e78e8255f70bdb870595c2e940586c227c77e7f3"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/launch-cost.cjs",
+        "sha256": "sha256:e184097450cefb30a54b924e6f2766130d31600f9319facfab3919129b2e69bf"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/pairs-core.cjs",
+        "sha256": "sha256:dc99f10093ba5c58e72037cbd42877136b6e0599ef701cc95c3c1400ace726f1"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/price-ids.cjs",
+        "sha256": "sha256:4b3512fdce73e2924742d69566726fc4f5773982a6f84bd592863a1717bad300"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/price-parse.cjs",
+        "sha256": "sha256:f83d72a93eedb3caa9635434567c2675478821a93f95d894a07f095d1b2e3b81"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/price-snapshot.cjs",
+        "sha256": "sha256:595f3e1fe4a7df1f6dbbc59cdba3366584999edf1fe5f672afbedb68b81ff812"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/price-table.cjs",
+        "sha256": "sha256:273635e178efd9ce5c2cc5eb574db603067a0064de00f55ca2d254006e72b925"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/quota-reset.cjs",
+        "sha256": "sha256:fa7888990645fd43565d6fb8cfbb17b6bdc43677998d5908451982e5529024a2"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/run-usage.cjs",
+        "sha256": "sha256:0c32a460dff44e51d7beb9d1356513f921d02f3c61003172b7bc1a4fa3d0f400"
+      },
+      {
+        "path": ".ai/bin/accounting/lib/schema-check.cjs",
+        "sha256": "sha256:547f51d80454a5f1c4a520f3814126c57b8148101b7741dda32c26d6d3d5cbb5"
+      },
+      {
+        "path": ".ai/bin/launch-record.cjs",
+        "sha256": "sha256:7679b9410d8a4983e79f87b70029b696beb7f77b6ed9c729774beb70babe90cf"
+      },
+      {
+        "path": ".ai/bin/lib/accept-run.cjs",
+        "sha256": "sha256:95b0f2abb943dd7497ea5f81b3e58e829af4288f29034de83d96c8d7eb68e087"
+      },
+      {
+        "path": ".ai/bin/lib/author-quick.cjs",
+        "sha256": "sha256:12a5ef7f17586d858ff8963625cdabb6cef712c5103362dd4f8fa58aa8db064d"
+      },
+      {
+        "path": ".ai/bin/lib/author-report.cjs",
+        "sha256": "sha256:d2e16c1ba267dc9dc86eaa7945c4d9192af6b7abaf109997ca6da4a1cb30dfad"
+      },
+      {
+        "path": ".ai/bin/lib/bypass-register.cjs",
+        "sha256": "sha256:d435f0c414f54fa223b36c39651e0922908dee80d443948b54dce3c9d1786b5b"
+      },
+      {
+        "path": ".ai/bin/lib/candidate-registry.cjs",
+        "sha256": "sha256:69fe6fef3d1d03bc03da9f4a6fdb1d92b21b5fa28903717dab19f43d61aee2a7"
+      },
+      {
+        "path": ".ai/bin/lib/chain-reports.cjs",
+        "sha256": "sha256:caf0c8f84fc46b2c264716daa2a352b7e06664c3ee4356429a25a23bc757c668"
+      },
+      {
+        "path": ".ai/bin/lib/check-executors.cjs",
+        "sha256": "sha256:04de6cefb8f1b12e78399e0fa99a0758dcd09bc3527853e3c77f8bd9cc7a53e6"
+      },
+      {
+        "path": ".ai/bin/lib/check-executors.json",
+        "sha256": "sha256:d67b0f56aa30687156a675ab5333f109474ba188188aaa030f42358b4289ba35"
+      },
+      {
+        "path": ".ai/bin/lib/citation-calibration.cjs",
+        "sha256": "sha256:3a57d84f5490d8b2f1e5eee2285786fe785fca2e33c2affda24997c99021a4ec"
+      },
+      {
+        "path": ".ai/bin/lib/client-command-timeout.cjs",
+        "sha256": "sha256:22d97de62e70d625112d362b280e135d6260a89394af61a993f56f08c59f23ae"
+      },
+      {
+        "path": ".ai/bin/lib/client-registry.cjs",
+        "sha256": "sha256:0aa8b9b20f1622c2660f31fe5e9f0dcd7303e2a285aca8bd5c58da04efdf7326"
+      },
+      {
+        "path": ".ai/bin/lib/cline-route.cjs",
+        "sha256": "sha256:ae77de41490d347dfa06e03ccdf81d8c5ea1abb516049611b31a52b4dd7adc77"
+      },
+      {
+        "path": ".ai/bin/lib/command-argv.cjs",
+        "sha256": "sha256:ecd0185e7135628997b8e37789af4e97c85ef4439d1952928dd96ff0dbd6d6d9"
+      },
+      {
+        "path": ".ai/bin/lib/command-help.cjs",
+        "sha256": "sha256:567d445e272099de4072c3d9b3499963765bdec2f2cffb5ef6015e2f523e37e6"
+      },
+      {
+        "path": ".ai/bin/lib/data-block.cjs",
+        "sha256": "sha256:ced9b5e2d6ce4bf219b68913d7b0f6df1b275c1c13e61078a45380b0f4717a4c"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-flow.cjs",
+        "sha256": "sha256:6c955101705a64c90141dac8d77702a87a515d10733a9a4c5decdf75a984b231"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-launch.cjs",
+        "sha256": "sha256:c729426e4393de9a120430e2427c1717076b1dc513796627b1c5447bf995822d"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-mode.cjs",
+        "sha256": "sha256:a88db06825e354597bb6b5d1bcfaae0c11874fb4fb3ebb2e2dcb878962ffff0f"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-plan-run.cjs",
+        "sha256": "sha256:2754ad2bef145cc96184689adb5e1ce809cc706bad1e8f288e526a98810a69dd"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-plan-runtime.cjs",
+        "sha256": "sha256:b10e090aff894aad1ff067cba6e4b7ea54015c1c5298b7e7bd330ee1450b35d7"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-planner-io.cjs",
+        "sha256": "sha256:e065bbc6eacce294477447dd95ea3904b706c8bdfe2e371bc4e13825dbb7dd53"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-planner-schema.cjs",
+        "sha256": "sha256:038b538b712ff1731901d0c00815fbb325b9d202f7f4db13fb2fc3400ee84453"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-planner.cjs",
+        "sha256": "sha256:211fd3974f57697ee1ef374a1202399803437635bafe7ead842ea16eb8d4da4d"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-refusal.cjs",
+        "sha256": "sha256:94ddb25ec2b3ab6ccd763ce1c12c105f1027f5a5ae47d59e1be08aa28df0ebe8"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-refusal.schema.json",
+        "sha256": "sha256:6f8e1fc4298f9ebd2eccaff3d5b617370dcc9a09deb3e6eaf8294cfaca69af2b"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-services.cjs",
+        "sha256": "sha256:aa03fc953bf5960e51446a6a9b6398fdce2a75aa3be98a726e241c8d60ee8305"
+      },
+      {
+        "path": ".ai/bin/lib/decompose-supervisor.cjs",
+        "sha256": "sha256:2eceb1bf9ed6d7d27f150e5d99d80f4f8a938c5ef145b1ef8afb921d89f522f2"
+      },
+      {
+        "path": ".ai/bin/lib/decompose.cjs",
+        "sha256": "sha256:7d0aa44a5e5b0e5e8057512e1cc3823dce8c88ab3b98d5dcb19eb76d409d80ea"
+      },
+      {
+        "path": ".ai/bin/lib/entry-text.cjs",
+        "sha256": "sha256:e9b4f52a5bd7bc1f67284c967474eaf9c31f03afbddf3109ea43ac90bf4b8aa1"
+      },
+      {
+        "path": ".ai/bin/lib/exact-head.cjs",
+        "sha256": "sha256:1e53ded2211eb865c973e9fd64fbe1386ad8d6e193356acf8c7e7bf50bdd9492"
+      },
+      {
+        "path": ".ai/bin/lib/farm-author-receipt.cjs",
+        "sha256": "sha256:87ec0fd6794dbc2bf94ebf14c014b3ebed1a58eebcb7a15537703e6f715321b0"
+      },
+      {
+        "path": ".ai/bin/lib/finding-to-test.cjs",
+        "sha256": "sha256:326f6b2608384cf02df6333d27b920c2b98640a0ff7c9cd17eebe25f6a90df8b"
+      },
+      {
+        "path": ".ai/bin/lib/flake-quarantine.cjs",
+        "sha256": "sha256:ca8b6a9ae25194090310fa13c687045f3d5c1e87db4dd4f4dd0de8a6344d3204"
+      },
+      {
+        "path": ".ai/bin/lib/install-route.cjs",
+        "sha256": "sha256:4cd4c6c09ac67da96c4638511bc1bac78f15d1a4235bc2760a709d6036c79ef1"
+      },
+      {
+        "path": ".ai/bin/lib/landing-facts.cjs",
+        "sha256": "sha256:06c0f73b3c90d5be5547fadb30858fc52e3d05770c75aa942e5dc9ec917c900c"
+      },
+      {
+        "path": ".ai/bin/lib/launch-name.cjs",
+        "sha256": "sha256:1606f90dc80b238b352b90ecdb162ae3fe763ac590ffd2a1389ff4ac741ea039"
+      },
+      {
+        "path": ".ai/bin/lib/launch-phases.cjs",
+        "sha256": "sha256:9b76aabcd709f441ccd3254d7c0ad330d4169938c84c4ed1de455e845a2c72d3"
+      },
+      {
+        "path": ".ai/bin/lib/lineage-family.cjs",
+        "sha256": "sha256:59b3844176c9e67f5bfe6697fbf1466afec0591516d0089195fb7306f450db86"
+      },
+      {
+        "path": ".ai/bin/lib/maker-fold.cjs",
+        "sha256": "sha256:0486c599bd1ebbb4664bd23ccea0849e69523d489771398d85a4fbd03116fe4a"
+      },
+      {
+        "path": ".ai/bin/lib/mcode-route.cjs",
+        "sha256": "sha256:2f486fd7e78a20280df3e64d660116daefa5f00ec21584c2957b98ff70a6879b"
+      },
+      {
+        "path": ".ai/bin/lib/mcp-index.cjs",
+        "sha256": "sha256:3b2f5a52f811caa0dbeb34283a80ce4c7f1f3f29f771cb656014a02a5ce63095"
+      },
+      {
+        "path": ".ai/bin/lib/model-bank-route.schema.json",
+        "sha256": "sha256:0522ea6e856baf348faaab09817ff7278236af164836ec41866bb4b407aca9b9"
+      },
+      {
+        "path": ".ai/bin/lib/model-families.json",
+        "sha256": "sha256:508ff4d920e33e74856dddf13db0e8002f37e61066b60bdd418f17453b6902f8"
+      },
+      {
+        "path": ".ai/bin/lib/model-identity.cjs",
+        "sha256": "sha256:0486dfcc902c147e8d053aa2a5dbce3972e2b72a1613814969f070ea68ecc7bb"
+      },
+      {
+        "path": ".ai/bin/lib/opencode-route.cjs",
+        "sha256": "sha256:eda341a0c49d2e7231bf9824213df37bf7289bc990f10df5dbc8bcaeddc9529f"
+      },
+      {
+        "path": ".ai/bin/lib/owned-temp.cjs",
+        "sha256": "sha256:9d1f180b6c56b22fe631d5b9d003651fb4f2d80c46fd14d69496e01d2af9c343"
+      },
+      {
+        "path": ".ai/bin/lib/owner-identity.cjs",
+        "sha256": "sha256:fd4f1bc0e3ca73b10d2bfa63f2f4d0735314e09373017f03cfb3d0d206089f8b"
+      },
+      {
+        "path": ".ai/bin/lib/package-risk.cjs",
+        "sha256": "sha256:ba434022329aefbf30d7c1ced19df626a7e94d0c086745dccd87303f6e57e8a4"
+      },
+      {
+        "path": ".ai/bin/lib/packet-gate.cjs",
+        "sha256": "sha256:785c50559c1548d4d0081877dee283a2c5b523858234778b020fc45f7aa1440a"
+      },
+      {
+        "path": ".ai/bin/lib/path-safe.cjs",
+        "sha256": "sha256:8277af477cb475b933d9ee6d1f194afc0784a6e8bfcb2a7bfbb102aa6bd0aca3"
+      },
+      {
+        "path": ".ai/bin/lib/plan-approval.cjs",
+        "sha256": "sha256:77d7ccb2faa8069027e3c47159c703acc245e66cd2f28c5a66b6c2e28e8a8adb"
+      },
+      {
+        "path": ".ai/bin/lib/plan-contract.cjs",
+        "sha256": "sha256:d22ca754a32df95de99132323868cc7b201fe1d28eed51741503f7fdfe1faf05"
+      },
+      {
+        "path": ".ai/bin/lib/plan-facts.cjs",
+        "sha256": "sha256:37b737ba506c31cedc210ec9bc6daaff8e16b2923c639c744616053bc9e5c4e9"
+      },
+      {
+        "path": ".ai/bin/lib/plan-gate.cjs",
+        "sha256": "sha256:60db557d1ec723e02f7bbd44267ba2a50df88a92f8c8325130b1351150295f33"
+      },
+      {
+        "path": ".ai/bin/lib/plan-graph.cjs",
+        "sha256": "sha256:e8fc21d054b68efece2008e5f12418274b988e0d4ce544485d7fa7cd577afcca"
+      },
+      {
+        "path": ".ai/bin/lib/plan-io.cjs",
+        "sha256": "sha256:c4d374a66c140d5092f9fd9e89ae42cad54d33805dc25a1357245ca5c5fb4bcc"
+      },
+      {
+        "path": ".ai/bin/lib/plan-make.cjs",
+        "sha256": "sha256:f8fc95e119badec188fb261236e1372c4fe3418e261939c3c51ccf72d2033b7e"
+      },
+      {
+        "path": ".ai/bin/lib/plan-oracle.cjs",
+        "sha256": "sha256:fdcf71a425d549c5ce616d719a3169a75bb03df72d47fa84538b2361090e9dff"
+      },
+      {
+        "path": ".ai/bin/lib/plan-schema.cjs",
+        "sha256": "sha256:6c7777d420d5524d8e86617d3b4bfc91ac3b6cf8bfe6b48b3a7a649aebfaaf5f"
+      },
+      {
+        "path": ".ai/bin/lib/precert-facts.cjs",
+        "sha256": "sha256:ba01c6f4ea4ffdd3555346a2f85f79ff7f68f7e74389e973012a89a864668b01"
+      },
+      {
+        "path": ".ai/bin/lib/process-boundary.cjs",
+        "sha256": "sha256:85f73d5d88dd41eb4621e46e4a2986df86be386387fac093be3c6e58c00e1af5"
+      },
+      {
+        "path": ".ai/bin/lib/protected-paths.cjs",
+        "sha256": "sha256:c8e1e4d69cbf67106cf79eb8263ff96bc90ea5b256d4fa906430f8e75c1b0715"
+      },
+      {
+        "path": ".ai/bin/lib/protocol-text.cjs",
+        "sha256": "sha256:cfcb34e5cb239548cd9afeb3dd334455173579e7e736d2ea505ad327d744f5bc"
+      },
+      {
+        "path": ".ai/bin/lib/protocol-version.cjs",
+        "sha256": "sha256:2b01ff5ee491f1c398dcc5289e10020e7be8ec21ed732cfab0d5848bb1fc439a"
+      },
+      {
+        "path": ".ai/bin/lib/read-handle.cjs",
+        "sha256": "sha256:9185ca3e509abae2610571021523cc3583e356959c3135d4cc654d5068c442ee"
+      },
+      {
+        "path": ".ai/bin/lib/read-handle.cs",
+        "sha256": "sha256:c77e1457d78fc0dc96e5c825fb654867fee2f72764320cd239334749384232a1"
+      },
+      {
+        "path": ".ai/bin/lib/reader-graph.cjs",
+        "sha256": "sha256:f1f6699f6ab33edc56cca7bc333e69975c829dee228606e03f5f0caaae302840"
+      },
+      {
+        "path": ".ai/bin/lib/real-path.cjs",
+        "sha256": "sha256:15b05e388cb99d1d2d0e317121bf90da8d1a5832b19987db3443bb55b2e42a48"
+      },
+      {
+        "path": ".ai/bin/lib/records.cjs",
+        "sha256": "sha256:5b34a17d7dd8767381a6ce45eedd0ef54276595499c4634538393b4206d534f2"
+      },
+      {
+        "path": ".ai/bin/lib/register-citations.cjs",
+        "sha256": "sha256:fcd538b3ac692d6f842d936337f25ae4d99b8ad1b50acac20513997472101a75"
+      },
+      {
+        "path": ".ai/bin/lib/register-compiler.cjs",
+        "sha256": "sha256:47499d1d6230d9e54611b33ec86c4a4968e56f0a1ecf46d257f5c19e05a01824"
+      },
+      {
+        "path": ".ai/bin/lib/register-consumer-mode.cjs",
+        "sha256": "sha256:72eddba6536d5175d6a53cde0ca331386f86f8be4cd4f2ca71d5bb8c4fc00510"
+      },
+      {
+        "path": ".ai/bin/lib/register-consumers.cjs",
+        "sha256": "sha256:d9e6f00e8606b4a8a17512cb9fd203a30f2abebedcd36575429f5137df13e439"
+      },
+      {
+        "path": ".ai/bin/lib/register-fragments.cjs",
+        "sha256": "sha256:d65d776a1772777eddf5105bd1d4a8ac26ce1536fcfb0436c159d550bb12b78c"
+      },
+      {
+        "path": ".ai/bin/lib/register-hardening.cjs",
+        "sha256": "sha256:88948c53c23916f9a4453f44dbb7ced5349d104105d7602815a4500e2dae7aad"
+      },
+      {
+        "path": ".ai/bin/lib/register-history-git.cjs",
+        "sha256": "sha256:d268bfd5790118b493890a26acc08d3971c37c1b09a1c9fc002c74b4a821dbbc"
+      },
+      {
+        "path": ".ai/bin/lib/register-history.cjs",
+        "sha256": "sha256:df312da35063f70fde3808875c120d6e7b92902be9346e9c139127faec34a69f"
+      },
+      {
+        "path": ".ai/bin/lib/register-landing.cjs",
+        "sha256": "sha256:91b24c1db71c60b46e9db7fb0dbce244f032374c89a9485a157fcb892bd6d154"
+      },
+      {
+        "path": ".ai/bin/lib/register-launch-ledger.cjs",
+        "sha256": "sha256:999df58554bb9bd8681ce462571dfdc266fab07d7f4067389158017c980aa386"
+      },
+      {
+        "path": ".ai/bin/lib/register-reference.cjs",
+        "sha256": "sha256:6c92db40798557b32deb098f01c841119813d2ef3a61b36a48efb5411e154253"
+      },
+      {
+        "path": ".ai/bin/lib/register-renumber.cjs",
+        "sha256": "sha256:4efebf751774e61de3a6cc3ece5dc343d9aea7f56a6618b99538716b62093dfc"
+      },
+      {
+        "path": ".ai/bin/lib/register-tree.cjs",
+        "sha256": "sha256:e3476b66f9e0e7ca3dcee6d7bd56affd10ff4d8cb6d8d9151db44070c42ab98f"
+      },
+      {
+        "path": ".ai/bin/lib/register-view.cjs",
+        "sha256": "sha256:d63e4972b91b9ae24c5c78c38ede3eeaf03fe8082392c339bdb06109b6fea15c"
+      },
+      {
+        "path": ".ai/bin/lib/registry-snapshot.cjs",
+        "sha256": "sha256:4821bb4e8324bfdda7a3439f6d4e66fb0b406b4242755232c6791e6e67f71670"
+      },
+      {
+        "path": ".ai/bin/lib/review-binding.cjs",
+        "sha256": "sha256:782866c5df4d2e423a64f5ef136cde7fa4ef42ac4b5a73712e8b5cd29a59b122"
+      },
+      {
+        "path": ".ai/bin/lib/review-facts.cjs",
+        "sha256": "sha256:1ac63b987bbfd710dd30cdbdbe61cbaaa572ae909a7cdb8ba3ae3840665d0f46"
+      },
+      {
+        "path": ".ai/bin/lib/review-scope.cjs",
+        "sha256": "sha256:bfebc9fee55f89a2e664ef233ef5aa45b81cfb762c3fcade951c339e390923fa"
+      },
+      {
+        "path": ".ai/bin/lib/rule-gates.cjs",
+        "sha256": "sha256:b3108242925aafa9505072df1cc58138863ec1e81bbed653ab3163f22208497d"
+      },
+      {
+        "path": ".ai/bin/lib/run-temp.cjs",
+        "sha256": "sha256:f04bbd30fdd2e0a1cc526c8eb1eda7855641baee2cf361bce00e871090cb67bb"
+      },
+      {
+        "path": ".ai/bin/lib/runtime-cwd.cjs",
+        "sha256": "sha256:b055c9e18fee407e570504eb5f3826cc82946bebbf2592e6972eadd56f07b101"
+      },
+      {
+        "path": ".ai/bin/lib/scope-contract.cjs",
+        "sha256": "sha256:537fc4da7e5754cdb5b91d4bad83d4c0d4317a15ab707e3130cd8a6908dba592"
+      },
+      {
+        "path": ".ai/bin/lib/sealed-history.cjs",
+        "sha256": "sha256:834889cffce069ab7ff61c053177bfcf3d73e6066b8c18eb70c21df716d21a7d"
+      },
+      {
+        "path": ".ai/bin/lib/seat-heavy.cjs",
+        "sha256": "sha256:afa7ac1d3b7c7d3208ba7ac11a1f89c293bc00249d8de2b19898234df07ee319"
+      },
+      {
+        "path": ".ai/bin/lib/seat-marker.cjs",
+        "sha256": "sha256:9189288233637f019a0e41a978be53df7622b3310ccbdc9b347846370a6603ce"
+      },
+      {
+        "path": ".ai/bin/lib/seat-mcp.cjs",
+        "sha256": "sha256:d8d71769e4f733e62372fb3ff6635adbf91857d59285ba843771ab6ab0e16bec"
+      },
+      {
+        "path": ".ai/bin/lib/seat-policy.cjs",
+        "sha256": "sha256:9c7964fc0598d557b70b499eb577b52d8bdfbeb017f20febeab02c854aa2a624"
+      },
+      {
+        "path": ".ai/bin/lib/seat-slots.cjs",
+        "sha256": "sha256:2f7a4522017b6bce72b448445e854e22312585f505cf1d4fe0c5c03c49a6ae41"
+      },
+      {
+        "path": ".ai/bin/lib/secrets.cjs",
+        "sha256": "sha256:139887d5c096314abc62c59e965c26364cea730711527442aa55b5e223729013"
+      },
+      {
+        "path": ".ai/bin/lib/selection-constraints.cjs",
+        "sha256": "sha256:a872b1e2eb21f0573c0d065f1819fa5ee7f13093bb5faaf4cfeb4b577440d448"
+      },
+      {
+        "path": ".ai/bin/lib/selection-metrics.cjs",
+        "sha256": "sha256:3d0d842ba017beeb42b1dca2144966dda66c2754702bbbf8ba4323e399f1325f"
+      },
+      {
+        "path": ".ai/bin/lib/selection-owner-requirements.json",
+        "sha256": "sha256:3fc77c3d2a638edae7a298f58ef3b95e07f2f02fb00ba8e58a472c2d384f0be7"
+      },
+      {
+        "path": ".ai/bin/lib/selection-owner.cjs",
+        "sha256": "sha256:79cd24301094b90b27e452f43975502d523b4f3407029db13cb7a9e12a891d54"
+      },
+      {
+        "path": ".ai/bin/lib/semgrep-mcp.cjs",
+        "sha256": "sha256:d462419c17867c36cae986b41fd9a727136380b002d9b33248c0c4f29d77c91b"
+      },
+      {
+        "path": ".ai/bin/lib/task-context.cjs",
+        "sha256": "sha256:e2acc101c65f12d3a7f081e7cbbcc47e1127a98d06e4eaeea624535421a11b3c"
+      },
+      {
+        "path": ".ai/bin/lib/task-lint.cjs",
+        "sha256": "sha256:f77921bfc83a6acef202d3d3667fe2052ae33885b78c7918847708383326720d"
+      },
+      {
+        "path": ".ai/bin/lib/test-temp-leaks.cjs",
+        "sha256": "sha256:c0fa725da45f7d1b028bc0389fad4295ab0279c47cb3d4d94907684f05b573ce"
+      },
+      {
+        "path": ".ai/bin/lib/text-safe.cjs",
+        "sha256": "sha256:b2bfbfe4d182fbbb60644a073f041029bb6ac4def912339c3fe5f114bf35c9f0"
+      },
+      {
+        "path": ".ai/bin/lib/verdict-read.cjs",
+        "sha256": "sha256:c3266180163a26e96f0f0eae6637000f46c2919a91430e8ad86ee38e2dbc8fb6"
+      },
+      {
+        "path": ".ai/bin/operator/auto-retire.cjs",
+        "sha256": "sha256:141f2da5c32b67c78ce55eb41951b5f07e95b2372837f5bf482f9be7a61188b2"
+      },
+      {
+        "path": ".ai/bin/operator/landed-proof.cjs",
+        "sha256": "sha256:52c53e1f1796e89ee2462638473d5086c255d4853cddbfacf0318801d0366371"
+      },
+      {
+        "path": ".ai/bin/operator/layer.cjs",
+        "sha256": "sha256:b5d27bae299e8069ae6d70cc356029646ac285ff4b4a66f324ad60d88de829ca"
+      },
+      {
+        "path": ".ai/bin/ops-tools/author-launch.cjs",
+        "sha256": "sha256:226ff93df9d3946cb9df2d0d49e2e5eada77a642f595c2388713dac401ae222d"
+      },
+      {
+        "path": ".ai/bin/ops-tools/heavy-gate.cjs",
+        "sha256": "sha256:ea0826e5102be39b3e938438edf1d294126add79fda7c0ba57b9d76ab6cc4a98"
+      },
+      {
+        "path": ".ai/bin/ops-tools/launch-preflight.cjs",
+        "sha256": "sha256:7ae6766566d86df7b1421e54aa8b457f605a183cee4de62f65494fd786d56143"
+      },
+      {
+        "path": ".ai/bin/ops-tools/lib/client-path.cjs",
+        "sha256": "sha256:5ce075a23bac8b68fba13ae4169521d96b53adc2ea1e3dcc1abaf3869430ec75"
+      },
+      {
+        "path": ".ai/bin/ops-tools/lib/config.cjs",
+        "sha256": "sha256:09d80373ce3f3406b526c4a9a5862aa06c47e3ae3040b86f61d9b0b4acd98be7"
+      },
+      {
+        "path": ".ai/bin/ops-tools/lib/generated.cjs",
+        "sha256": "sha256:f2cfbaa02664e04afcbc510c39c718b6b456f93e986006646242e0a8193f24b4"
+      },
+      {
+        "path": ".ai/bin/ops-tools/lib/receipt-text.cjs",
+        "sha256": "sha256:d6828b81edee6cdeb98edab56afa9a3e9c982692350642b74691791c21802028"
+      },
+      {
+        "path": ".ai/bin/ops-tools/lib/receipt.cjs",
+        "sha256": "sha256:d2c9eed13f0682488119819970fae29416414e67a9191c0421970ef9fa79a342"
+      },
+      {
+        "path": ".ai/bin/ops-tools/lib/seat-watch.cjs",
+        "sha256": "sha256:a5126ffffdf36b430ca3f811bef2d580877806e37bfa065878905e012fe74921"
+      },
+      {
+        "path": ".ai/bin/ops-tools/lib/shared-docs.cjs",
+        "sha256": "sha256:befdcd07c6db80f9c7034f41452e0fada021c2b222a5343a07e7947e48370a8a"
+      },
+      {
+        "path": ".ai/bin/ops-tools/lib/train-docs.cjs",
+        "sha256": "sha256:3192f38d87598ee19d586fa20b2775bf4aa5c76896477204e4e5b45f3eb28927"
+      },
+      {
+        "path": ".ai/bin/ops-tools/ops-tools.config.json",
+        "sha256": "sha256:03e2f0021f2519c3fa5e4d0cd5a34e46e3513594bc666f837aeea364e49c6326"
+      },
+      {
+        "path": ".ai/bin/ops-tools/product-gate-early.cjs",
+        "sha256": "sha256:7b0540495950360e104dbab267ec1dc9c31e08e0ae4a1b35983f56e9504a6b60"
+      },
+      {
+        "path": ".ai/bin/ops-tools/proxy-health.cjs",
+        "sha256": "sha256:66acdf97d253ac73aec161ed84471c85d6efd14f393f540206f9e1bef5ce2479"
+      },
+      {
+        "path": ".ai/bin/ops-tools/proxy-seats.cjs",
+        "sha256": "sha256:0c12efd29a5517f3f3c14712a683d50b0593d18d465dba6fac527ec52503a8e5"
+      },
+      {
+        "path": ".ai/bin/ops-tools/seat-caps.json",
+        "sha256": "sha256:c4733a3b845fe78ee95e33e3ee05abb7f45282eb25f2ed15f075824ea5bc0ad7"
+      },
+      {
+        "path": ".ai/bin/ops-tools/seat-count.cjs",
+        "sha256": "sha256:ba6a14316c2b79e70cdb453b20899eb2d88f9937dd6efdfb2b318ed84ff51c86"
+      },
+      {
+        "path": ".ai/bin/ops-tools/seat-verify.cjs",
+        "sha256": "sha256:827f4ad254f0f79acfd56f400b0c0791361367b16e441acee05cc48c9f859eae"
+      },
+      {
+        "path": ".ai/bin/ops-tools/train-land.cjs",
+        "sha256": "sha256:ac2503dd9bf2fe25d209e6cfece9bc651d693511c653594681fb22ac1d8b3409"
+      },
+      {
+        "path": ".ai/bin/protocol-affected.cjs",
+        "sha256": "sha256:6901de46331f47b55efc0492369b0ce8e4951bb006d3780b846f8f9261e1038b"
+      },
+      {
+        "path": ".ai/bin/protocol-archive.cjs",
+        "sha256": "sha256:183ec1c291e5394d4430507d3dc5e620e8b3719685968be7fd380dae428227b3"
+      },
+      {
+        "path": ".ai/bin/protocol-consumers.cjs",
+        "sha256": "sha256:7c5941201ff3af8c58bce41540d762756a303925fbcfd8447ac03180545fb9b1"
+      },
+      {
+        "path": ".ai/bin/protocol-context.cjs",
+        "sha256": "sha256:e9d6e9e812ccd4420f82951faa26bab0829e5297a5ff0da1ffe5364f065653a4"
+      },
+      {
+        "path": ".ai/bin/protocol-decompose.cjs",
+        "sha256": "sha256:4615ab8dbb17a0106bc4ae39eb681ace10557f9212a5a7abfc7665c529c1b7c3"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch.cjs",
+        "sha256": "sha256:acefd9f5545e45d32b70fdd0183649b7590954a7159c7e39e1270babf4ab5940"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch/cli.cjs",
+        "sha256": "sha256:1eb1d33bcdcdefc941f19e0f39a892bb55c1d1f64dd91f6471f588a0f6c264c8"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch/clients.cjs",
+        "sha256": "sha256:b1239730686e82fca2d819f9e6a9d8cd55bf49501cf6d101fdef54f7be6c64d0"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch/executor.cjs",
+        "sha256": "sha256:52497b1f350c051a0dc0cbb16fa13acdb02036b6124c3796a4ad8436ba0daa7f"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch/lease.cjs",
+        "sha256": "sha256:c91739baebadf64210416ef14ef9d2260b572ed0366e491c894ef51789132154"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch/liveness.cjs",
+        "sha256": "sha256:82c0412281b233b1d188d01565e042cb7f692a197b8daa5b554c675b08dfce15"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch/packet.cjs",
+        "sha256": "sha256:d37048591bc5bd2894c49590e1f060171d429d2756931ea19aa2deceb67401e1"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch/preflight.cjs",
+        "sha256": "sha256:5b57a8c7351f4e3084e6504e772ea02a4fc119f0aa9c888e0f1210d912633c49"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch/procfs.cjs",
+        "sha256": "sha256:636d70401a70f1a3f22a3319cf40e20e8946c3f197eb839a18ce4b53a98e85ae"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch/registry.cjs",
+        "sha256": "sha256:3c5368f303674e35dc8396907806774f999f47ec066bc2a88a5b086210f259a9"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch/resolver.cjs",
+        "sha256": "sha256:a9125cdfd78660591e47bd05b99b72e0cd58475e2e91d2c26833865ab95ba7b8"
+      },
+      {
+        "path": ".ai/bin/protocol-dispatch/workdir.cjs",
+        "sha256": "sha256:23b5c4caf024ff1b709b89652fc74558dd45709eaf45f532aa6e0237be7ec4e6"
+      },
+      {
+        "path": ".ai/bin/protocol-failover.cjs",
+        "sha256": "sha256:5b2adf7dd1676d616abe0c81bee39a8e67fc0d0bee4738ccd61bdb5f50fad091"
+      },
+      {
+        "path": ".ai/bin/protocol-handoff/candidate.cjs",
+        "sha256": "sha256:fdd02a45c3410466d4e8951505c2cfc89d9bc87826890a46fe92f3cbd164335e"
+      },
+      {
+        "path": ".ai/bin/protocol-handoff/chain.cjs",
+        "sha256": "sha256:52d2f1b6eee654810d5ff03d62fa91cd65edc037d93d8d013269bcb28ec713fc"
+      },
+      {
+        "path": ".ai/bin/protocol-handoff/clean-merge.cjs",
+        "sha256": "sha256:f74d69fe6d11767ec4bf4caac71a535118e3e80aab1b4cabadfa63c22059d9b4"
+      },
+      {
+        "path": ".ai/bin/protocol-handoff/evidence.cjs",
+        "sha256": "sha256:1b53fca2446f63623fb0119a0599a2ccc4fbbd65917eebf5bda7979c401c6dc1"
+      },
+      {
+        "path": ".ai/bin/protocol-handoff/snapshot.cjs",
+        "sha256": "sha256:633d97d69a31ec01c55c40d0474206aedc85620f14d565c118e4dbf4bae2a63a"
+      },
+      {
+        "path": ".ai/bin/protocol-hooks.cjs",
+        "sha256": "sha256:61805a5eadf47814d53c1da225743c8bb5fe281805dd4d7a9dca66fa93e5cbb6"
+      },
+      {
+        "path": ".ai/bin/protocol-index.cjs",
+        "sha256": "sha256:0cccb55faf15397b8925b2939f678d9a57a8bf300b06b7f8023ed65313e57f48"
+      },
+      {
+        "path": ".ai/bin/protocol-journal.cjs",
+        "sha256": "sha256:cc54ccc7a0bd506c06f4681dcab2920bf4b7c7622041ee66ffc33f1f44995022"
+      },
+      {
+        "path": ".ai/bin/protocol-lock.cjs",
+        "sha256": "sha256:c2c6516e2e9ab4ccb2d25e0b80db73d294d2babae2332622a7e512222fb912c2"
+      },
+      {
+        "path": ".ai/bin/protocol-packet.cjs",
+        "sha256": "sha256:07292dddac16014cef775757ce0599da7b762fc50c902a0763bdca456dd4d637"
+      },
+      {
+        "path": ".ai/bin/protocol-plan.cjs",
+        "sha256": "sha256:98cad5e1b44a8066c7708098d626cc88f821d74b59a4efe39ef27cfda9baded3"
+      },
+      {
+        "path": ".ai/bin/protocol-prose.cjs",
+        "sha256": "sha256:78dbd446fbb136104714f4c32f139dc5c6d1e0084a97d5672c229fd122eef49f"
+      },
+      {
+        "path": ".ai/bin/protocol-runrecord.cjs",
+        "sha256": "sha256:42a8045cf9f5e1fd734156fc3331af2a46f285b48764ea51ade560dc4045abaf"
+      },
+      {
+        "path": ".ai/bin/protocol-scope.cjs",
+        "sha256": "sha256:3c72d38c4188161aa75dd7dca8f39fb4aacc8916e9afe0ac40cedb0d7f1cfcad"
+      },
+      {
+        "path": ".ai/bin/protocol-session.cjs",
+        "sha256": "sha256:3a98a0c211f425233c3986c5957635072776d731af7439aee9691a5727830b44"
+      },
+      {
+        "path": ".ai/bin/protocol-signals.cjs",
+        "sha256": "sha256:062b33f9a6de46666e4a5bac8015d1f88c6f6b8976cc7dc0dbf3670cfb9aa8c0"
+      },
+      {
+        "path": ".ai/bin/protocol-test.cjs",
+        "sha256": "sha256:6314caf0f9412c885a3e8bc274a686f9a31e93191d9789485ede6e522b2866e5"
+      },
+      {
+        "path": ".ai/bin/protocol-verdict.cjs",
+        "sha256": "sha256:af29a741fcc2ff673d50ac0b88a17e4144c386e15d712d88f3999f67e00553e6"
+      },
+      {
+        "path": ".ai/bin/repo-paths.cjs",
+        "sha256": "sha256:3ed23364ef8c5e7992708be3f123b160f51fd2ff240a8a19058d0160cb510ba7"
+      },
+      {
+        "path": ".ai/bin/validator/decision-legacy.cjs",
+        "sha256": "sha256:0d96758c80512a1d09187b3a55ebefd41cae0f1c8628f4f1f013707d507a2ad3"
+      },
+      {
+        "path": ".ai/bin/validator/git-hooks.cjs",
+        "sha256": "sha256:654cea93f6fbf4fa7c7c0a7314d5f5ddeea1ee00c70037543a662687b38c2bc4"
+      },
+      {
+        "path": ".ai/bin/validator/governance.cjs",
+        "sha256": "sha256:c2d544af0c0ffce5eb2d431ff0a61f03f1089e0f77abdf08ea533cf2698786f7"
+      },
+      {
+        "path": "docs/ops/approval-stall.cjs",
+        "sha256": "sha256:f0796135f674e214b8d929873a61e02888721850ffff1b2443d9e5869e23889a"
+      },
+      {
+        "path": "docs/ops/assign-owner-classes.json",
+        "sha256": "sha256:b6672f1324487d3966aaaaf46f9a549e8894780388806aacb8e7c878b2e47a17"
+      },
+      {
+        "path": "docs/ops/cert-economy.cjs",
+        "sha256": "sha256:be215cf7c692e62364580f726a2eff946c869374d890834632bd75ca309f1366"
+      },
+      {
+        "path": "docs/ops/cert-launch.cjs",
+        "sha256": "sha256:017d6a8a8bbc4ab43884460ae1975eeaba2700fd1b705c2d47ca0c2dafbcc5f5"
+      },
+      {
+        "path": "docs/ops/channels-env.cjs",
+        "sha256": "sha256:d91c4186575efef6047851704a8a82493b3db4ae2c7be0cd4bd10e95c2963937"
+      },
+      {
+        "path": "docs/ops/channels-keys.cjs",
+        "sha256": "sha256:07b2c4e7c117a980003348dacdccf55966b4df78fa1d379a85ee83830a9de8b8"
+      },
+      {
+        "path": "docs/ops/channels-lib.cjs",
+        "sha256": "sha256:29152a59c18f0fdeb21ebd56bcc314ed7e5c5d5c01e860ffc763a5b6c3372c99"
+      },
+      {
+        "path": "docs/ops/channels-verify.cjs",
+        "sha256": "sha256:ac0abffbf66bc9fb05a91d7880d24683a2b67a6c5202d6cdb5ab93acb35c49f4"
+      },
+      {
+        "path": "docs/ops/client-home.json",
+        "sha256": "sha256:7d42404c8cc041ac50af59399c30b7b5c06bb76c9bec3549808751df6fc27a03"
+      },
+      {
+        "path": "docs/ops/fix-launch.cjs",
+        "sha256": "sha256:c186b62b39ded36b048035d0fdb66ac859ba1d1618ba0520c0b1fce1cef15100"
+      },
+      {
+        "path": "docs/ops/history-archive/lib.cjs",
+        "sha256": "sha256:c878b8cd48cd70413bce4eb3a53cc094161ea608d2b4bff54d8c099d0435bd5e"
+      },
+      {
+        "path": "docs/ops/injection-scan.cjs",
+        "sha256": "sha256:f03f62ea50c678e93f74e0c7877846205d827a78ca1f4e1af5bf60179a63e1f6"
+      },
+      {
+        "path": "docs/ops/kimi-route.cjs",
+        "sha256": "sha256:8fe3b84d17ff45044cb54da038d2fbabdb73619f69fd0af6e174e0f43369cef4"
+      },
+      {
+        "path": "docs/ops/kimi-served.cjs",
+        "sha256": "sha256:cdc3869646f13313f0e4372e6dc992e668054c2de1cf6df621c564e18c9962d7"
+      },
+      {
+        "path": "docs/ops/l3-select.cjs",
+        "sha256": "sha256:26008c05f72462cb0e7f0da1e7ecaec8fe326afacfeaf03c064c613b721d02c8"
+      },
+      {
+        "path": "docs/ops/ladder-build.cjs",
+        "sha256": "sha256:7b1895032671b1c89259e49f960de6afc69926b8ab465ac1be48ae653a1d3302"
+      },
+      {
+        "path": "docs/ops/launch-packet.cjs",
+        "sha256": "sha256:d2c6564e6aee5c89c885cf025fc889b5b21f45c8010025ddb2a94b4d5cb1deb1"
+      },
+      {
+        "path": "docs/ops/launch-wrapper.cjs",
+        "sha256": "sha256:57f44b0cae83997588a3b6738a557a975c92a88f7bc801d68743f5d838ad5e35"
+      },
+      {
+        "path": "docs/ops/lib/child-launch-preflight.cjs",
+        "sha256": "sha256:4678afd634e22c0029f8e17987aa6028109ef56d2c50dbf2c106e7897023ada0"
+      },
+      {
+        "path": "docs/ops/lib/client-data.cjs",
+        "sha256": "sha256:f43e7f3edf8843e90819ae66fd145d41b9ee7808897d9d41dd70695acff3febf"
+      },
+      {
+        "path": "docs/ops/lib/client-path.cjs",
+        "sha256": "sha256:84f0f27504a3e502349b0e937cc1c3f6809e79749b81be693f35c31632925e51"
+      },
+      {
+        "path": "docs/ops/lib/cycle-stop.cjs",
+        "sha256": "sha256:eb25f3c0f7758eeae9484c93e1dda61c7c153f4d83a429f06351f8d9cce81988"
+      },
+      {
+        "path": "docs/ops/lib/external-provider.cjs",
+        "sha256": "sha256:d29c33ea9727a2156e53c1563518f1c25601d6db6af39bf637e112de31ead001"
+      },
+      {
+        "path": "docs/ops/lib/launch-marker.cjs",
+        "sha256": "sha256:b79d66e4468c03670692888188b622dfcdce3e06a4ea932049cc3a2e0f0da669"
+      },
+      {
+        "path": "docs/ops/lib/launch-packet-phase.cjs",
+        "sha256": "sha256:d176dcb99527897a4307038195471b70ed2dfe37853c917c20d82605a23f07f5"
+      },
+      {
+        "path": "docs/ops/lib/pin-separators.json",
+        "sha256": "sha256:f77f34a39cbc13724d0b0bdfc65fe023d67148f7160f765e18b2801121587fad"
+      },
+      {
+        "path": "docs/ops/lib/reader-replacement.cjs",
+        "sha256": "sha256:3a35eafd0cb4e1be9a533cd6459190c94c3919e5e696ee729603b6e2417d0ffa"
+      },
+      {
+        "path": "docs/ops/lib/seat-end-retry.cjs",
+        "sha256": "sha256:e95143cebe252e8971e9e4436fd9c6b93fcc20819d04325abdb40b17eb6662ef"
+      },
+      {
+        "path": "docs/ops/lib/seat-end.cjs",
+        "sha256": "sha256:742d2f48131954cc3169f86d538b7d79cae64958c9ba600e6f4c5b60486b3c99"
+      },
+      {
+        "path": "docs/ops/lib/seat-persistence.cjs",
+        "sha256": "sha256:98106d86ea3851fa1eada0010c37e6353e8f1792895656da8594626f3c02d00a"
+      },
+      {
+        "path": "docs/ops/lib/shared-cache.cjs",
+        "sha256": "sha256:82b03dad7f82cdebbf823bf271b59371ea0fd335085a21f38fb956211c20f050"
+      },
+      {
+        "path": "docs/ops/lib/test-tmp.cjs",
+        "sha256": "sha256:8412d2a525ef45c9fd9bbdec16c751bf30f74e3c8f224f3af81507fa63731649"
+      },
+      {
+        "path": "docs/ops/lib/tmp-root.cjs",
+        "sha256": "sha256:35cf22b722a4c832856543c4d18fa8a45f2f78a5567745f6129cc5a40fffd4bb"
+      },
+      {
+        "path": "docs/ops/lib/work-root.cjs",
+        "sha256": "sha256:688bd5cc816e182c3a37c561fa702de562b866a3019a66c082780261cf0bcafb"
+      },
+      {
+        "path": "docs/ops/lib/write-boundary.cjs",
+        "sha256": "sha256:3a1659db96a5c4f431704eca786cea716c4520e194b820ea9ff0c7195a18f1e3"
+      },
+      {
+        "path": "docs/ops/local/endpoints.schema.json",
+        "sha256": "sha256:35bdc4041e20518860123ef1790501c5516cb34d7fc0b35b1f1b871be7d4266c"
+      },
+      {
+        "path": "docs/ops/local/exec-endpoints.schema.json",
+        "sha256": "sha256:f00f65c925a0877d42c5d5a3197eb484f58c3c01475f1a26f4d495f5ba5af09a"
+      },
+      {
+        "path": "docs/ops/model-bank/benchmark-crosswalk.json",
+        "sha256": "sha256:e6187736921495213531a97a474e673343973639bdf3b480e3b315b966545a96"
+      },
+      {
+        "path": "docs/ops/model-bank/benchmark-crosswalk.schema.json",
+        "sha256": "sha256:82f1400530ec9037ae0c8432caa55fbaca71f7e413ed29ae922c1025618ae36a"
+      },
+      {
+        "path": "docs/ops/model-bank/dimension-adjacency.json",
+        "sha256": "sha256:17a0d84f7411001db5f331304bcfa9730a786097029abe9a9450107eca47c8c7"
+      },
+      {
+        "path": "docs/ops/model-bank/dimension-adjacency.schema.json",
+        "sha256": "sha256:d4be596e6d30d522c47150592d9c1eddd0444f57948399cd4bef69e366db3081"
+      },
+      {
+        "path": "docs/ops/model-bank/dimensions.json",
+        "sha256": "sha256:4446f18ac19cbe7e49cbee4d5eaba9fab76158f867e82c7a6c69b064c1d7422f"
+      },
+      {
+        "path": "docs/ops/model-bank/dimensions.schema.json",
+        "sha256": "sha256:6bcec4b9c7880010fee8bd284cfa280d7efbb1b60990b98f2f143b29ac42187c"
+      },
+      {
+        "path": "docs/ops/model-bank/reader-outcomes.schema.json",
+        "sha256": "sha256:93a03f95a0e56e713f25b74952b650a43a3e32b8e997d8eeb5c5cb6a39c67044"
+      },
+      {
+        "path": "docs/ops/model-bank/task-dimensions.json",
+        "sha256": "sha256:7934f80cde820a192116dc12a6f9e0d079252fc153edd80a844b8533510ec183"
+      },
+      {
+        "path": "docs/ops/model-bank/task-dimensions.schema.json",
+        "sha256": "sha256:5d5d3602c47f8e595ee55aa0b2c014f539064ffc515c828c3c8da24516c309ce"
+      },
+      {
+        "path": "docs/ops/opencode-cert.cjs",
+        "sha256": "sha256:cf4f9f3d9e7ff537a6b6b193b1310427c0e02ea795f52e82a09e3418c2925c54"
+      },
+      {
+        "path": "docs/ops/ops-guard.cjs",
+        "sha256": "sha256:6750539f2021430751d71347a8f7876919532cdc4d304bbf641c52814064a040"
+      },
+      {
+        "path": "docs/ops/quota-launch-hook.cjs",
+        "sha256": "sha256:bc678db693e59781f6aa669105aa8794b94a13999245be5bf7e90e45df0e4d7b"
+      },
+      {
+        "path": "docs/ops/quota-preflight.cjs",
+        "sha256": "sha256:422aff4e0cfd2e4ede7adcaf78fe2af0222c1904cd6b1eb03a758c1bb0c9a7fa"
+      },
+      {
+        "path": "docs/ops/qwen-client.cjs",
+        "sha256": "sha256:701a865802920172249d6dfa5da36c67ffd151cc98846701fdabc8efbad03d2e"
+      },
+      {
+        "path": "docs/ops/resolver-shadow.cjs",
+        "sha256": "sha256:9676befabc2c478965d0fcb4779826664e588f8630b9c9becd4d792756c9ebc2"
+      },
+      {
+        "path": "docs/ops/risk-class.cjs",
+        "sha256": "sha256:be95b1b2948f4c9ded032a39c2bb31bf7c92f71136a1240a7b9ecc23b855f009"
+      },
+      {
+        "path": "docs/ops/route-state.schema.json",
+        "sha256": "sha256:ceef092876e1e8dd3296cc2408e0ab0c92e2468424c2546c265b8d66cbc2616c"
+      },
+      {
+        "path": "docs/ops/route/budgets.json",
+        "sha256": "sha256:b0750e8a380b5e7493d3fe271f0bed318a86f114507066a70d1aee8bbe2bdc60"
+      },
+      {
+        "path": "docs/ops/route/ladder.json",
+        "sha256": "sha256:1bacf71e0c83e74492229e330894e484aacb0218d75887c914416409f017376d"
+      },
+      {
+        "path": "docs/ops/scratch-retention.cjs",
+        "sha256": "sha256:3f4847a26c0ac39fe4ff116214d5a914ff0307ac3c502abf3560dbaba50c7bde"
+      },
+      {
+        "path": "docs/ops/seat-failover.cjs",
+        "sha256": "sha256:30df87f2304102e1f3ba8f70327b2e3951d786c9b3bd3122217f6877a7dace9c"
+      },
+      {
+        "path": "docs/ops/selection-policy.json",
+        "sha256": "sha256:acb285c79395f2467c66345f27a422cd29348af0e032023d6ac88b8b749022ae"
+      },
+      {
+        "path": "docs/ops/served-model.cjs",
+        "sha256": "sha256:0bd00e488958cbe5ace7c8ee7573fd11d92629c1e6438e70f0e0d2a64f97b185"
+      },
+      {
+        "path": "docs/ops/temp-retention.cjs",
+        "sha256": "sha256:b4709d2ddc9522d6e052ce549b0dab6fe435412b6bb6eafe42f085dc7bb4642d"
+      },
+      {
+        "path": "docs/product/assignment-bank/bank.schema.json",
+        "sha256": "sha256:726c5b34932dc32ea9f2ec5ed2287ee5d7a45c71237749d126da103b536cf6be"
+      },
+      {
+        "path": "docs/product/assignment-bank/default.json",
+        "sha256": "sha256:fb38eb8a9847997d27d83f215ee01aed787679f6ea195cf4515bc8910ff853f6"
+      },
+      {
+        "path": "docs/product/assignment-bank/manifest.json",
+        "sha256": "sha256:6f84b351567e5ecd555fd852fa90a4e11092bfeea81e44e47a9a4c71e9ee8514"
+      },
+      {
+        "path": "docs/product/assignment-bank/manifest.schema.json",
+        "sha256": "sha256:ab4ec64a071927192246a241f68675fe8d2e4c3730990f36de2976740310957a"
+      },
+      {
+        "path": "docs/product/launch-records/schema/price-snapshot.json",
+        "sha256": "sha256:e84c0079996d5a81360634655921253f59610e55f43a366907de08f97dd3d650"
+      },
+      {
+        "path": "tools/assign/assign-all-inputs.cjs",
+        "sha256": "sha256:b473ecf33859dc2aaef3968ec06c53837c147cfb84b7cdd88bc27156040fdd9c"
+      },
+      {
+        "path": "tools/assign/assign-all-launch.cjs",
+        "sha256": "sha256:f670b6b8d82ac4f56b4bf0ea537dc21051e57b1371aaade8be8b6534af7c1558"
+      },
+      {
+        "path": "tools/assign/assign-all-metrics.cjs",
+        "sha256": "sha256:cd91be31b1b958dfd6035ec9654d87b371654b9e378cc39e83c4ef25121bb8d2"
+      },
+      {
+        "path": "tools/assign/assign-all-outcome.cjs",
+        "sha256": "sha256:4876e85d326e84a5977445a8063e7e43eb9854a34543ccf186e2ca6f7ac0fb66"
+      },
+      {
+        "path": "tools/assign/assign-all-policy.json",
+        "sha256": "sha256:bc593f6b164c76cc86abc0f108e756bce9695ba51bd2ce7fdc135c88388f0c91"
+      },
+      {
+        "path": "tools/assign/assign-all-schema.cjs",
+        "sha256": "sha256:c1e38332531f89e53ce331415ce89e9ff029080d2fbeac4740a76e0d369f1c6e"
+      },
+      {
+        "path": "tools/assign/assign-all.cjs",
+        "sha256": "sha256:60a1fc5b428f5e3a1fcbf55beefc214585a43eee5a59add9746426ebfc9eeb3c"
+      },
+      {
+        "path": "tools/assign/assign-execute.cjs",
+        "sha256": "sha256:38fc76f856c4bcaffc0018018c7062f47e603b36eb2228c05440836b2350cdc9"
+      },
+      {
+        "path": "tools/assign/assign-execution-policy.json",
+        "sha256": "sha256:9bd0e5680bb788eaed29349216f140399375518d249b0a260d2bedd1f77f566f"
+      },
+      {
+        "path": "tools/assign/assign-killcheck.cjs",
+        "sha256": "sha256:64c34baff8dc57e8fbfe1b4a26835944cd44eaa304af5e6e992572f74c48dbd5"
+      },
+      {
+        "path": "tools/assign/assign-state.cjs",
+        "sha256": "sha256:22f9eea72ebacc81d53b340cec0e938995b64b987000c8afd92416bf96a7b55d"
+      },
+      {
+        "path": "tools/assign/assign.cjs",
+        "sha256": "sha256:00728ceb66f5a873e60f0b295e590f1124fbb7e3ccc8436400b49788661ba7e1"
+      },
+      {
+        "path": "tools/assign/author-lineage.cjs",
+        "sha256": "sha256:ec80cf1e24b1118ebb05f0a62dfbc9793152ada8a46b6503f59cdd44d0f0bed6"
+      },
+      {
+        "path": "tools/assign/bank-snapshot.cjs",
+        "sha256": "sha256:8b68f8d7e00283d8a759cff6ef5106b4c55957990c4673d5a5bb19abb286c198"
+      },
+      {
+        "path": "tools/assign/bank-update.cjs",
+        "sha256": "sha256:b3a45ca34a5031b8cebb1d75c3afe14dc5ac8a4b505d48437be417ee042031d3"
+      },
+      {
+        "path": "tools/assign/choice-list.cjs",
+        "sha256": "sha256:34dbf131fda641e8ba02cbfc68cc7f69d958a83ce89df4b6f2dc18cd81aa0124"
+      },
+      {
+        "path": "tools/assign/complexity.cjs",
+        "sha256": "sha256:789502d576574b8da7be66902e8e675d98c38db19d9173b78c2310c5f6edf651"
+      },
+      {
+        "path": "tools/assign/declared-scope.cjs",
+        "sha256": "sha256:8c7abc59e327590e19781a6f00e799df748287720b9e9c860c21dc4c52d7bb3a"
+      },
+      {
+        "path": "tools/assign/derived-index.cjs",
+        "sha256": "sha256:67ff37582ff09c00131767c5fa5a951180f48461f77cbc8071c115f79b6c7085"
+      },
+      {
+        "path": "tools/assign/dimension-registry.cjs",
+        "sha256": "sha256:e8d697e10585c918a296d5356eebcd7f863de247a6d1dbe82b688768f346ea5c"
+      },
+      {
+        "path": "tools/assign/feedback.cjs",
+        "sha256": "sha256:6dc965f3e65fb9d98f21e60cf2a4f22bc4d6d053e37af8cca29b3bde480a3ae9"
+      },
+      {
+        "path": "tools/assign/host-mode.cjs",
+        "sha256": "sha256:5b56f386cd400b7997cc0c829036f4d2dfd0e80c44765d9d154159c5ad5b3526"
+      },
+      {
+        "path": "tools/assign/io.cjs",
+        "sha256": "sha256:4659bcb2d75faf27475fc7112481a2519773bed1fa8324391ade28262280ac11"
+      },
+      {
+        "path": "tools/assign/launch-facts.cjs",
+        "sha256": "sha256:4963768ed800408ac05548bb971ae6f3d66451964f561e97838fa68c0eaf8af8"
+      },
+      {
+        "path": "tools/assign/launch-intake.cjs",
+        "sha256": "sha256:2adb5f57ac2315ad608ede4e9d7c61ad6c13f1bced41e527df53978b1faf265c"
+      },
+      {
+        "path": "tools/assign/launch-route-proof.cjs",
+        "sha256": "sha256:eaddac6cc9eb0d11b38ef798e3fef93219e0a6b1b5f00da33493b124d61d1d19"
+      },
+      {
+        "path": "tools/assign/launch-route-record.cjs",
+        "sha256": "sha256:ce79c069f160c5cd36b3305a8062b764340bfbf7f34afa20058f7a01e32b16fe"
+      },
+      {
+        "path": "tools/assign/launch-task.cjs",
+        "sha256": "sha256:a27f68586edae20b199b59d4b8681dd58a3af80119d991797db01fea33501eb1"
+      },
+      {
+        "path": "tools/assign/live-context.cjs",
+        "sha256": "sha256:ce5a4e57fc86291a768370c07d24801a1ef401a8ea0cf92330d38fb724515c64"
+      },
+      {
+        "path": "tools/assign/local-endpoints.cjs",
+        "sha256": "sha256:2b72e88c09b775efb6ae132cdf4328ffbcdf116faf0557695037bc2647374353"
+      },
+      {
+        "path": "tools/assign/model-advice.cjs",
+        "sha256": "sha256:519910a8436ca9a4655b23f44bfec14980160a2a828afa3f2172d7bf111e4c4e"
+      },
+      {
+        "path": "tools/assign/owner-classes.cjs",
+        "sha256": "sha256:6f98432ba0f9c48716453ea7cb1b31e4aa1c3f13dda85a9aeb77cab34172af5b"
+      },
+      {
+        "path": "tools/assign/path-identity.cjs",
+        "sha256": "sha256:f02ee5593afc8d10ca8dccf77a53c9015276170b634d223be63ab2af912394be"
+      },
+      {
+        "path": "tools/assign/policy.json",
+        "sha256": "sha256:6d7d92aea67c4a9470817bd4ee5e10abf66fb6728f5af0a163abd1ec016990fb"
+      },
+      {
+        "path": "tools/assign/reader-lineage.cjs",
+        "sha256": "sha256:b714a0a795021c9063129a623c99cd432990fbded9e0944f6038cb020c4b56b1"
+      },
+      {
+        "path": "tools/assign/reader-outcomes.cjs",
+        "sha256": "sha256:c5f3d346ca7ab0b3d4b749e20b14eea0cf6c4b55c071d5386e469a406eab12d4"
+      },
+      {
+        "path": "tools/assign/role-rules.cjs",
+        "sha256": "sha256:908782e807e13fbde0f8a015fbe6d4ea952ad21198a85f9424a774835d9e67a1"
+      },
+      {
+        "path": "tools/assign/role-rules.json",
+        "sha256": "sha256:a108f7a003d9eaad9bd2914c376958ad097a9b99b000af6be1ba0c18f7798373"
+      },
+      {
+        "path": "tools/assign/round-class.cjs",
+        "sha256": "sha256:171cd81edce391b425a70ecb45eff294399c9cceff1f7ad5f5685b83670925ef"
+      },
+      {
+        "path": "tools/assign/round-kind.cjs",
+        "sha256": "sha256:df986aafaf832969eada23c129209162f279c7faf64d5773f16020c2beb5b8af"
+      },
+      {
+        "path": "tools/assign/route-catalog.schema.json",
+        "sha256": "sha256:f161e7f59a3091f238aabc9b156288ebeb12d8f3a022b09dfdf6a9318874e846"
+      },
+      {
+        "path": "tools/assign/route-limits.cjs",
+        "sha256": "sha256:e162441e301f00db741c1bc1aaaa22377f5a8042b540001cfb912cb50bea3807"
+      },
+      {
+        "path": "tools/assign/route-lists.cjs",
+        "sha256": "sha256:7aa5f19040cbefccba25fccdecd92824d80ac3b5d3c070bddac9635d96e4b9f0"
+      },
+      {
+        "path": "tools/assign/route-order.cjs",
+        "sha256": "sha256:68814686afff2e73e92003c140198c5aaf953bc6e6d20eb4061e46ccfb469027"
+      },
+      {
+        "path": "tools/assign/route-proof-report.cjs",
+        "sha256": "sha256:5bdeb6e20212f3eee8a717120ce49d8322c551c1fbc0224d7d1cc83abf5ba69a"
+      },
+      {
+        "path": "tools/assign/selection-adapter.cjs",
+        "sha256": "sha256:9d4e2b5a9a8dd3eeeb087b2a8ce4f16d989a9ae3e63288a5d5adc473f742e469"
+      },
+      {
+        "path": "tools/assign/selection-policy.cjs",
+        "sha256": "sha256:a35f45f4c999c1e9bbfae3822ac15362ec98e9aef8380fb12403f4759affeee3"
+      },
+      {
+        "path": "tools/assign/task-classifier.cjs",
+        "sha256": "sha256:1843af8cc079addd6d0ea4c395e715c94be363054167f3e65ba81b400b2a090c"
+      },
+      {
+        "path": "tools/assign/task-descriptor-schema.cjs",
+        "sha256": "sha256:8299ac085dfc9a69b9a6b2df55af6f0927558eaf5b622bd5d164cfdc0b2a87d9"
+      },
+      {
+        "path": "tools/assign/task-descriptor-sources.cjs",
+        "sha256": "sha256:443d3bbf441c2d6e10092aa43931a49b58861e14648738d953b5a333da156035"
+      },
+      {
+        "path": "tools/assign/task-descriptor.cjs",
+        "sha256": "sha256:141c2c468e140e77021443c6325b09a5aeb59c038d351e806a3a418f6b07dda0"
+      },
+      {
+        "path": "tools/assign/task-routing.cjs",
+        "sha256": "sha256:ad0325a350db2c62314b747c64aaa2b5492de04537c4ce275fc6f5c57fe4cd01"
+      },
+      {
+        "path": "tools/cycle/event-shape.cjs",
+        "sha256": "sha256:aebdc84b7332c71b22f2566baf8f4000e840ba33a680ddfeec22dd1f7e31721f"
+      },
+      {
+        "path": "tools/cycle/paths.cjs",
+        "sha256": "sha256:b0bf4df44e00e736ed1947c516c1e50dc203fe489499a02d62ca8578b411c8e8"
+      },
+      {
+        "path": "tools/cycle/reader.cjs",
+        "sha256": "sha256:e5a7f25104d3f325a0b6dd4e6a49c4e4ca575372b864784b0bb1e16f7e21233a"
+      },
+      {
+        "path": "tools/cycle/stop.cjs",
+        "sha256": "sha256:75ce1386c05317329ce213b4e4f7fac1155f1449918bfa70e0616e7de537df3e"
+      },
+      {
+        "path": "tools/exec/endpoints.cjs",
+        "sha256": "sha256:775d7ed8117598926328cc0f006b25c5067478888fb5ecf683abb07ab851b727"
+      },
+      {
+        "path": "tools/exec/files.cjs",
+        "sha256": "sha256:0b58b22f21580f822fa65cfed8206f1de9c45ad8bafd82035a5bcb4623ff5150"
+      },
+      {
+        "path": "tools/exec/host-lease.cjs",
+        "sha256": "sha256:90480c5439add1c20cb76c22812157a618c0ddbaa60be851199d5a3003890252"
+      },
+      {
+        "path": "tools/exec/local.cjs",
+        "sha256": "sha256:3dfc583a956c6aa0cc7717caff465bbe7c1a5668b90e02a29de3aea1275c1dad"
+      },
+      {
+        "path": "tools/exec/process.cjs",
+        "sha256": "sha256:bb294c4e6ecf7246d1e3eec536fd311aba53527425fb8cd48b9db4254537515d"
+      },
+      {
+        "path": "tools/exec/run.cjs",
+        "sha256": "sha256:3bc516ad2927b0f52ef46cd1260a3cdf20a05aabf1e1ddd875118b00747c03d5"
+      },
+      {
+        "path": "tools/exec/subscription.cjs",
+        "sha256": "sha256:81245d66d2c0c367e3c4e589a8afa505a0ee295ee8a5cc24240c29d1cb687b61"
+      },
+      {
+        "path": "tools/gates/diagnostic.cjs",
+        "sha256": "sha256:59a540894722ef479783a2c237b0707594e703dc92164e874054f88964c4a5c8"
+      },
+      {
+        "path": "tools/operator-knowledge/declare.cjs",
+        "sha256": "sha256:a45ad888ed484e98e12e1192f8be7c4dfb2a0416e3cbd93bc38b1e4e28127674"
+      },
+      {
+        "path": "tools/operator-knowledge/host-routes.cjs",
+        "sha256": "sha256:d4a9868a0ea7ef16dae3925398d00555b81cd52e932dccbe7b3902545ba80eeb"
+      },
+      {
+        "path": "tools/operator-knowledge/launch-config.cjs",
+        "sha256": "sha256:418d56a298d028abf41ec75f6be5fc1f16a8689e0f83b8c7550a7530eb3b4073"
+      },
+      {
+        "path": "tools/operator-knowledge/launch-evidence.cjs",
+        "sha256": "sha256:59eb2f78de9daaa03e00d42a63ade7aa1a135666288df3d866cbe99e9b45c1d4"
+      },
+      {
+        "path": "tools/operator-knowledge/launch-identity.cjs",
+        "sha256": "sha256:f562583f843e09cffdfafba9a41f24efbba6a95cd213bcb103bc764aa7c39056"
+      },
+      {
+        "path": "tools/operator-knowledge/launch-journal.cjs",
+        "sha256": "sha256:ed763f574c91d85edbd389239a58a73096d08dc2c20845eee6495d190d3bd6b6"
+      },
+      {
+        "path": "tools/operator-knowledge/live-policy.cjs",
+        "sha256": "sha256:a778da9ae4fb6a96f07b64f07592be2e32355f3a13228789a836c22126150c76"
+      },
+      {
+        "path": "tools/operator-knowledge/measure.cjs",
+        "sha256": "sha256:16afcdc6d77873c359480b51d6ebbb8c08299dd64ec75cf1d0d96d846a7aa090"
+      },
+      {
+        "path": "tools/operator-knowledge/probe-batch.cjs",
+        "sha256": "sha256:545e73cd8bd5d3f80c0e972bec1ffd099074db54030362cfacfa2ee13dc2c2d0"
+      },
+      {
+        "path": "tools/operator-knowledge/probe.cjs",
+        "sha256": "sha256:0e27d86a98d2365b7e0b7623102f0bfe78f39d8b34d2e9eccbae4ff2d3d3d34d"
+      },
+      {
+        "path": "tools/operator-knowledge/quota.cjs",
+        "sha256": "sha256:2c10bd00f5777ea6f594fb4c38c59fa810ada914945f929058ab2546eeb16521"
+      },
+      {
+        "path": "tools/operator-knowledge/refresh.cjs",
+        "sha256": "sha256:7c5c539ddb92bf15801bc578d5510620c4cea8d033d26ae9f37deba4752eaace"
+      },
+      {
+        "path": "tools/operator-knowledge/route-state.cjs",
+        "sha256": "sha256:c48470ebe6a12c161caf274cf44c9d917d81e31ebc69eed77f80d29fe4144c14"
+      },
+      {
+        "path": "tools/operator/assign-bridge.cjs",
+        "sha256": "sha256:ec8038d640f7a41a8a5bdf5b23d8c8e4b833385167456918bed589be48660aef"
+      },
+      {
+        "path": "tools/operator/cascade.cjs",
+        "sha256": "sha256:f9e684d9f50c373752422a238745f3a4d88a520c5e1e8e59e2dc77685c8ade8d"
+      },
+      {
+        "path": "tools/operator/client-proof.cjs",
+        "sha256": "sha256:a78b92d47fea4cf7d6e55d842548098dff41a28055035b5b5ef5f839ee62ec6c"
+      },
+      {
+        "path": "tools/operator/closed-number.cjs",
+        "sha256": "sha256:470a59e7fb2acb5cc7d6e5d77a6e78f9d0f8aa7d2faea002702a2e3e87b94f65"
+      },
+      {
+        "path": "tools/operator/routes.cjs",
+        "sha256": "sha256:c333f322533581ccab7801ca392d647c0be59154b814a5b9d589389d774a868f"
+      },
+      {
+        "path": "tools/operator/run-client.cjs",
+        "sha256": "sha256:8288806a8f729b4d57c0ee42f1da69e6de5be7d1cf3b906c04fa74444a8d0cfe"
+      },
+      {
+        "path": "tools/operator/seats.cjs",
+        "sha256": "sha256:68b5947c0212384bc2932c41a8f5fadeb803a1e606b3b2458f13d61564024746"
+      },
+      {
+        "path": "tools/operator/state.cjs",
+        "sha256": "sha256:80101447da6d0f8b4b6962b70106507fe5e255262ad279863ad8ef94d60793ca"
+      },
+      {
+        "path": "tools/route/attempt-ledger.cjs",
+        "sha256": "sha256:4e35d45d6fb6fca596567b755700a34c483820974b5db82689094ce31fd36663"
+      },
+      {
+        "path": "tools/route/card.cjs",
+        "sha256": "sha256:057bd75a260f989ec7d1512247e85f7c1b0a72a782aad590a40d27f0e9c80bf6"
+      },
+      {
+        "path": "tools/route/drive.cjs",
+        "sha256": "sha256:a380cbb33b22c54dd0c3fa74a68dba0041e0fa9d72843326939dd6aaa31cdd01"
+      },
+      {
+        "path": "tools/route/forecast.cjs",
+        "sha256": "sha256:c4e25ef2425861ed1ca59a6543db6bbd7cc644d00252945dc93cb496d55450a3"
+      },
+      {
+        "path": "tools/route/outcome-bank.cjs",
+        "sha256": "sha256:0009092126af9dcea7e13c1b8ecd21b9f9cb9316c533d1ef0b63d63609b3411c"
+      },
+      {
+        "path": "tools/route/router.cjs",
+        "sha256": "sha256:72dc3ee2b1036e6470a413bbe564e8ee6c46214ee18f3e635ffe9f1082bf7fce"
+      },
+      {
+        "path": "tools/route/routes-table.cjs",
+        "sha256": "sha256:bf35ff4b4a162eee6bccdd9b060655115640b0a0a225a8943e599c2e5298aa73"
+      }
+    ]
+  }
+}

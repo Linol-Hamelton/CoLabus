@@ -1,0 +1,36 @@
+{
+  "schema": "assign-execution-policy/2",
+  "comment": "PROTO-DEC-0348 item 5: each stage needs an owner act and measured cascade bars in the kernel and one installed project, against the working GPT Sol baseline. Unknown metrics keep it closed. Time alone never opens a stage. Version 1 control thresholds remain unchanged.",
+  "lock": { "ttlSeconds": 120, "sectionMaxSeconds": 90 },
+  "seat": { "slotWaitMin": 0, "idleMinutes": 30, "idleKillMinutes": 60 },
+  "killcheck": {
+    "windowDays": 14,
+    "failureRate": { "minCompleted": 5, "minFailures": 2, "minBaselinePairs": 5, "absoluteRate": 0.3, "consecutive": 3 },
+    "stuck": { "silentFactor": 2, "idleStopsPerWindow": 2, "idleStopWindowDays": 7 },
+    "burn": {
+      "classes": ["AUTH", "QUOTA", "RATE", "TURN_LIMIT", "TRANSPORT_EXHAUSTED"],
+      "perRoute": 2, "windowHours": 24, "quarantineHours": 6, "distinctRoutes": 3
+    }
+  },
+  "hold": { "routeHours": 24, "maxRouteHours": 720 },
+  "expiry": { "warnHours": 48 },
+  "unknownPolicy": {
+    "version": 1,
+    "tokenUpper": { "input": 64000, "output": 32000 },
+    "minutesUpper": 120,
+    "historyUnknownTier": 9,
+    "allowed": ["scope-from-task-declaration", "history-unknown", "tokens-unknown", "task-duration-unknown", "price-unknown", "mode-expiring"]
+  },
+  "rollout": {
+    "version": 2,
+    "gate": "cascade-metrics",
+    "ownerActRequired": true,
+    "bars": { "acceptedMinRatio": 1, "falseAcceptanceMaxRatio": 1, "strongCallsMaxRatio": 0.4, "costMaxRatio": 1, "medianTimeMaxRatio": 3, "p90TimeMaxRatio": 5 },
+    "stages": [
+      { "roles": [], "risks": [], "maxTier": 0 },
+      { "roles": ["implementer", "fixer", "reviewer"], "risks": ["B"], "maxTier": 4 },
+      { "roles": ["implementer", "fixer", "reviewer", "certifier", "critic", "researcher", "drafter", "synthesiser", "architect"], "risks": ["B"], "maxTier": 9 },
+      { "roles": ["implementer", "fixer", "reviewer", "certifier", "critic", "researcher", "drafter", "synthesiser", "architect"], "risks": ["A", "B"], "maxTier": 9 }
+    ]
+  }
+}
