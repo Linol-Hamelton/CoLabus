@@ -1,0 +1,23 @@
+{
+  "schema": "task-dimensions/1",
+  "minimumModels": 3,
+  "kinds": {
+    "mechanical": [{ "id": "D-EDIT", "weight": 0.5 }, { "id": "D-IMPL", "weight": 0.5 }],
+    "document": [{ "id": "D-DOC", "weight": 1 }],
+    "test": [{ "id": "D-IMPL", "weight": 1 }],
+    "feature": [{ "id": "D-IMPL", "weight": 1 }],
+    "fix-round": [{ "id": "D-EDIT", "weight": 1 }],
+    "design": [{ "id": "D-ARCH", "weight": 1 }],
+    "review": [{ "id": "D-REV", "weight": 1 }],
+    "certify": [{ "id": "D-REV", "weight": 1 }],
+    "author": [{ "id": "D-IMPL", "weight": 1 }],
+    "pre-review": [{ "id": "D-REV", "weight": 1 }]
+  },
+  "fallbacks": [
+    { "from": "D-DOC", "to": "D-EDIT", "reason": "document-editing-proxy" },
+    { "from": "D-ARCH", "to": "D-EDIT", "reason": "repository-context-proxy" },
+    { "from": "D-CRIT", "to": "D-REV", "reason": "result-review-proxy" },
+    { "from": "D-SYN", "to": "D-IMPL", "reason": "whole-implementation-proxy" },
+    { "from": "D-ALGO", "to": "D-IMPL", "reason": "code-implementation-proxy" }
+  ]
+}

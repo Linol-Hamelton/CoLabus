@@ -1,0 +1,9 @@
+{
+  "schema": "check-executors/1",
+  "profiles": [
+    { "id": "node-restricted", "runner": "node", "processes": false, "isolation": "node-permission", "extensions": [".cjs", ".mjs", ".js"] },
+    { "id": "node-process", "runner": "node", "processes": true, "isolation": "external", "extensions": [".cjs", ".mjs", ".js"] },
+    { "id": "project-python", "runner": "python", "processes": true, "isolation": "external", "extensions": [".py"] },
+    { "id": "project-npm", "runner": "npm", "processes": true, "isolation": "external", "extensions": [".json"] }
+  ]
+}

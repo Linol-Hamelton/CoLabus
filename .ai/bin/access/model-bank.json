@@ -1,0 +1,2250 @@
+[
+  {
+    "client": "claude",
+    "provider": "anthropic",
+    "id": "claude-fable-5-1",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T22:54:15.506Z"
+  },
+  {
+    "client": "claude",
+    "provider": "anthropic",
+    "id": "claude-fable-5-2",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T22:54:15.506Z"
+  },
+  {
+    "client": "claude",
+    "provider": "anthropic",
+    "id": "claude-haiku-4-5",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T22:54:15.506Z"
+  },
+  {
+    "client": "claude",
+    "provider": "anthropic",
+    "id": "claude-opus-5-5",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T22:54:15.506Z"
+  },
+  {
+    "client": "claude",
+    "provider": "anthropic",
+    "id": "claude-opus-5-6",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T22:54:15.506Z"
+  },
+  {
+    "client": "claude",
+    "provider": "anthropic",
+    "id": "claude-sonnet-5",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T22:54:15.506Z"
+  },
+  {
+    "client": "cline",
+    "provider": "cline",
+    "id": "cline-free/nemotron-3.5-super-vl",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "cline",
+    "id": "cline-free/solar-mini4",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gemini-3.8-flash-high",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gemini-3.8-flash-low",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gemini-3.8-flash-medium",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gemini-3.8-flash-tiered",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gemini-4-argon-high",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gemini-4-argon-low",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gemini-4-argon-medium",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gpt-6",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gpt-6-astra",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gpt-6-luna",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gpt-6-sol",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gpt-6.1-sol",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "openai-compatible",
+    "id": "gpt-6.1-terra",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "cline",
+    "id": "nvidia/nemotron-3.5-lightning-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "cline",
+    "id": "poolside/laguna-s-2.1-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "cline",
+    "provider": "cline",
+    "id": "reflection/beam-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "codex-auto-review",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-5.6-luna",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-5.6-sol",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-5.6-terra",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-6-astra",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-6-luna",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-6-sol",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-6.1-sol",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-6.1-terra",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-6.2-astra",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-6.2-sol",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-6.3-astra",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "codex",
+    "provider": "openai",
+    "id": "gpt-reserve",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "kilo",
+    "id": "kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "kilo",
+    "id": "kilo/nvidia/nemotron-3.5-lightning:free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "nvidia",
+    "id": "nvidia/minimaxai/minimax-m3.1-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "nvidia",
+    "id": "nvidia/poolside/laguna-xs-2.1",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "nvidia",
+    "id": "nvidia/stepfun-ai/step-5-preview",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "nvidia",
+    "id": "nvidia/z-ai/glm-5.3-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/codex-auto-review",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-2.5-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-2.5-flash-lite",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-2.5-flash-thinking",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-3-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-3.1-flash-lite",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-3.5-flash-lite",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-3.8-flash-high",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-3.8-flash-low",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-3.8-flash-medium",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-3.8-flash-tiered",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-4-argon-high",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-4-argon-low",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gemini-4-argon-medium",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gpt-5.6-luna",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gpt-5.6-sol",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gpt-5.6-terra",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gpt-6-astra",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gpt-6-luna",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gpt-6-sol",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gpt-6.1-sol",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gpt-6.1-terra",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gpt-6.2-astra",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/gpt-6.2-sol",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/k3",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/k3-256k",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/k3.1-pro",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/k3.1-pro-highspeed",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/kimi-for-coding",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/kimi-for-coding-highspeed",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/minimax-m3",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/minimax-m3.1-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "openai-compatible",
+    "id": "openai-compatible/minimax-m4",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "deepseek",
+    "id": "deepseek/deepseek-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kilo",
+    "provider": "deepseek",
+    "id": "deepseek/deepseek-v4-pro",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kimi",
+    "provider": "kimi-code",
+    "id": "kimi-code/k3",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kimi",
+    "provider": "kimi-code",
+    "id": "kimi-code/k3-256k",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kimi",
+    "provider": "kimi-code",
+    "id": "kimi-code/k3.1-pro",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kimi",
+    "provider": "kimi-code",
+    "id": "kimi-code/k3.1-pro-highspeed",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kimi",
+    "provider": "kimi-code",
+    "id": "kimi-code/k3.2-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kimi",
+    "provider": "kimi-code",
+    "id": "kimi-code/kimi-for-coding",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "kimi",
+    "provider": "kimi-code",
+    "id": "kimi-code/kimi-for-coding-highspeed",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mcode",
+    "provider": "minimax",
+    "id": "minimax/MiniMax-M3",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mcode",
+    "provider": "minimax",
+    "id": "minimax/MiniMax-M3.1-Flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mcode",
+    "provider": "minimax",
+    "id": "minimax/MiniMax-M4",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/black-forest-labs/flux_1-kontext-dev",
+    "kind": "image",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/black-forest-labs/flux_1-schnell",
+    "kind": "image",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/black-forest-labs/flux_2-klein-4b",
+    "kind": "image",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/black-forest-labs/flux.1-dev",
+    "kind": "image",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/google/google-paligemma",
+    "kind": "vision",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/minimaxai/minimax-m3.1-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/active-speaker-detection",
+    "kind": "speech",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/bevformer",
+    "kind": "video",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/cosmos-transfer2_5-2b",
+    "kind": "video",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/magpie-tts-zeroshot",
+    "kind": "speech",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/sparsedrive",
+    "kind": "vision",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/streampetr",
+    "kind": "video",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/studiovoice",
+    "kind": "speech",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/synthetic-video-detector",
+    "kind": "video",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/openai/whisper-large-v3",
+    "kind": "speech",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/poolside/laguna-xs-2.1",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/qwen/qwen-image",
+    "kind": "image",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/qwen/qwen-image-edit",
+    "kind": "image",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/stepfun-ai/step-5-preview",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "nvidia",
+    "id": "nvidia/z-ai/glm-5.3-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "xiaomi-token-plan-sgp",
+    "id": "xiaomi-token-plan-sgp/mimo-v2.6-pro",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "xiaomi",
+    "id": "xiaomi/mimo-v2.5",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "xiaomi",
+    "id": "xiaomi/mimo-v2.6-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "xiaomi",
+    "id": "xiaomi/mimo-v2.6-pro",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "mimo",
+    "provider": "xiaomi",
+    "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "minimax",
+    "id": "minimax/DeepSeek-Flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "minimax",
+    "id": "minimax/MiniMax-M3",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "minimax",
+    "id": "minimax/MiniMax-M3.1-Flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "minimax",
+    "id": "minimax/MiniMax-M3.1-Flash-Preview",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "minimax",
+    "id": "minimax/MiniMax-M4",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/black-forest-labs/flux_2-klein-4b",
+    "kind": "image",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/minimaxai/minimax-m3.1-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/moonshotai/kimi-k3.1-pro",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/active-speaker-detection",
+    "kind": "speech",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/ising-calibration-1.5-31b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/magpie-tts-zeroshot",
+    "kind": "speech",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3.5-bolt-e4b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/riva-translate-4b-instruct-v2",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/studiovoice",
+    "kind": "speech",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/nvidia/synthetic-video-detector",
+    "kind": "video",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/poolside/laguna-xs-2.1",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/qwen/qwen-image",
+    "kind": "image",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/qwen/qwen-image-edit",
+    "kind": "image",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/qwen/qwen4-35b-a3b",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/stepfun-ai/step-5-preview",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/thinkingmachines/inkling-2-mini",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/thinkingmachines/inkling-2-small",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "nvidia",
+    "id": "nvidia/z-ai/glm-5.3-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/beam-contributor",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/claude-haiku-5-5",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/deepseek-v4-pro",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/deepseek-v4.1-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/deepseek-v4.1-flash-fast",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/gemini-4-argon",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/glm-5.3",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/glm-5.3-fast",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/glm-5.3-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/glm-5.4",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/gpt-5.6-luna",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/gpt-6-luna",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/grok-4.7",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/hy4",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/hy4-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/iceman-contributor-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/kimi-k3",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/kimi-k3.1-pro",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/kimi-k3.1-pro-fast",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/kimi-k3.2-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/longcat-2.5",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/mimo-v2.6-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/mimo-v2.6-pro",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/minimax-m3",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/minimax-m3.1-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/minimax-m4",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/muse-ember-1.1",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/qwen3.7-plus",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/qwen3.8-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/qwen3.8-max",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/qwen4-max",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/step-5",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/subq-savant-1.4",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode-go",
+    "id": "opencode-go/subq-savant-1.5",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/amazon-ergo-1.0",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/big-pickle",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-fable-5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-fable-5-1",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-fable-5-2",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-haiku-4-5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-haiku-5-5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-opus-4-5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-opus-4-6",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-opus-4-7",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-opus-4-8",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-opus-5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-opus-5-5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-opus-5-6",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-sonnet-4-6",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-sonnet-5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-sonnet-5-5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/claude-sonnet-5-6",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/deepseek-v4-pro",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/deepseek-v4.1-flash",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/deepseek-v4.1-flash-fast",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/deepseek-v4.1-flash-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/deepseek-v4.1-flash-ultra-fast",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/flint-v1.1-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gemini-3.5-flash",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gemini-3.5-flash-lite",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gemini-3.6-flash",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gemini-3.7-flash",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gemini-3.8-flash",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gemini-4-argon",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gemini-4-carbon",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gemini-4-hydrogen",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gemini-4-neon",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gemini-helium",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/glm-5.3",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/glm-5.3-fast",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/glm-5.3-flash",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5-codex",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5-nano",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.1",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.1-codex",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.1-codex-max",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.1-codex-mini",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.2",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.2-codex",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.3-codex",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.3-codex-spark",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.4",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.4-mini",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.4-nano",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.4-pro",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.5-pro",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.6-luna",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.6-sol",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-5.6-terra",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-6-astra",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-6-luna",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-6-sol",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-6.1-sol",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-6.2-astra",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-6.2-sol",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/gpt-6.3-astra",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/grok-4.5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/grok-4.6",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/grok-4.7",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/grok-build-0.1",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/hy4",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/hy4-flash-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/iceman-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/kimi-k3",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/kimi-k3.1-pro",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/kimi-k3.1-pro-fast",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/mimo-v2.6-flash-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/minimax-m2.5",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/minimax-m2.7",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/minimax-m3",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/minimax-m3.1-flash",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/mistral-large-4",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/muse-ember-1.0",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/muse-ember-1.1",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/muse-ember-1.1-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/muse-spark-1.2",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/muse-spark-1.3",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/muse-wonder-1.0",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/nemotron-3.5-lightning-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/nemotron-3.5-super-vl",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/nemotron-3.5-super-vl-free",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/qwen3.5-plus",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/qwen3.6-plus",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/qwen3.8-flash",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/qwen3.8-max",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "opencode",
+    "provider": "opencode",
+    "id": "opencode/qwen3.8-omni-flash",
+    "kind": "text",
+    "paid": false,
+    "at": "2026-12-24T08:07:54.683Z"
+  },
+  {
+    "client": "vibe",
+    "provider": "mistral",
+    "id": "deepseek-v4-1-flash-1017",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "vibe",
+    "provider": "mistral",
+    "id": "glm-5-3",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "vibe",
+    "provider": "mistral",
+    "id": "mistral-large-4",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "vibe",
+    "provider": "mistral",
+    "id": "mistral-large-4-0",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "vibe",
+    "provider": "mistral",
+    "id": "mistral-medium-3.5",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  },
+  {
+    "client": "vibe",
+    "provider": "mistral",
+    "id": "zai-glm-5-3-flash",
+    "kind": "text",
+    "paid": true,
+    "at": "2026-12-15T22:03:42.579Z"
+  }
+]
