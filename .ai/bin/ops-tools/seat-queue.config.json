@@ -1,0 +1,9 @@
+{
+  "authorSpacingMs": 240000,
+  "readerSpacingMs": 120000,
+  "answerTimeoutMs": 1200000,
+  "pollMs": 10000,
+  "resumeMaxAgeMs": 43200000,
+  "processTimeoutMs": 20000,
+  "maxOutputBytes": 1048576
+}

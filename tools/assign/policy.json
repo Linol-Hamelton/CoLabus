@@ -1,0 +1,284 @@
+{
+  "schema": "assign-policy/2",
+  "reason": "Configured assignment policy",
+  "riskFloor": {
+    "A": 6,
+    "B": 1
+  },
+  "failedRounds": [
+    [
+      2,
+      8
+    ],
+    [
+      4,
+      9
+    ]
+  ],
+  "splitTier": 8,
+  "defects": [
+    [
+      1,
+      6
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      7,
+      9
+    ]
+  ],
+  "unknownTier": 1,
+  "unknownPenaltyMax": 1,
+  "discoveryTier": 7,
+  "verification": {
+    "light": 1,
+    "targeted": 4,
+    "heavy": 7
+  },
+  "coupling": [
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "importantTier": 8,
+  "designTier": 8,
+  "factors": [
+    "protectedPaths",
+    "novelty",
+    "reversibility",
+    "ambiguity",
+    "coupling",
+    "independentJudgement"
+  ],
+  "sumTiers": [
+    1,
+    2,
+    2,
+    3,
+    4,
+    4,
+    5,
+    6,
+    6,
+    7,
+    8,
+    8,
+    9
+  ],
+  "hardFloors": {
+    "protected": 4
+  },
+  "pathFloors": {
+    "A": 4,
+    "B": 1
+  },
+  "kernelPaths": {
+    "basis": "Kernel classification identifies protocol code, rules and gates for task facts. It sets no tier floor. Class A paths retain pathFloors.A; the declared class floor binds only a class the known paths do not show.",
+    "rules": [
+      "RC-A01-protocol-code",
+      "RC-A02-kernel-layers",
+      "RC-A03-history-and-decisions",
+      "RC-A04-root-contract",
+      "RC-A06-client-hooks-and-operator-rules",
+      "RC-A13-patch-to-apply"
+    ],
+    "paths": [
+      "docs/ops/selection-policy.json"
+    ],
+    "codeExcept": [
+      "RC-A07-tests"
+    ],
+    "notKernel": [
+      ".ai/archive.md",
+      ".ai/core/catalog.md"
+    ]
+  },
+  "derivedPaths": {
+    "basis": "Data files that their owning generator rebuilds whole: the non-document outputs of the closed generator list of the source repository, except stages that need a review. A revert and the rebuild give back the same bytes, so such a file is a trivial revert (reversibility 0), whatever its extension.",
+    "paths": [
+      ".ai/bin/access/model-bank.json",
+      ".ai/bin/lib/model-families.json",
+      ".ai/docs/powershell-inventory.json",
+      "docs/ops/app-channel.json",
+      "docs/ops/l3-select-roles.json",
+      "docs/ops/model-bank/advice-classes.json",
+      "docs/ops/model-bank/excluded-scores.jsonl",
+      "docs/ops/model-bank/no-public-data.jsonl",
+      "docs/ops/model-bank/route-inventory.json",
+      "docs/ops/model-bank/route-model-aliases.json",
+      "docs/ops/model-bank/route-model-join.json",
+      "docs/ops/model-bank/route-models.jsonl",
+      "docs/ops/model-bank/scores.jsonl",
+      "docs/ops/model-ladder.json",
+      "docs/ops/operator-auto-refusals.json",
+      "docs/ops/product/MODEL-INFRA-REQUIRE-GRAPH.json",
+      "docs/ops/register-fragments/citation-consumers.json",
+      "docs/ops/route-state.json",
+      "docs/ops/routes/ROUTE-INVENTORY.json",
+      "docs/ops/routes/cli-routes.json",
+      "docs/ops/test-consumers.json",
+      "docs/product/assignment-bank/default.json",
+      "docs/product/assignment-bank/manifest.json",
+      "tools/assign/policy.json"
+    ]
+  },
+  "roundKinds": {
+    "source": "Round kind and change volume in the tier; numbers proposed for owner approval from the measured FAIL of the next reader by changed files: 1 of 14 at 0 files, 3 of 20 at 1 to 3, 9 of 23 at 4 to 10, 7 of 10 above 10",
+    "kinds": {
+      "evidence": {
+        "tier": 3,
+        "maxFiles": 0,
+        "reason": "A record round on a clean tree writes only the journal; measured: 14 evidence rounds all done, no FAIL after the 6 that were read; below T4 the classifier median floor does not apply"
+      },
+      "merge-data": {
+        "tier": 5,
+        "maxFiles": 3,
+        "reason": "A line merge whose conflicts are only data or derived files, at most three; measured: 3 of 20 rounds of 1 to 3 changed files got a FAIL against 9 of 23 at 4 to 10"
+      },
+      "merge-docs": {
+        "tier": 4,
+        "maxFiles": 10,
+        "reason": "A line merge whose conflicts are only documents carries no code"
+      },
+      "docs": {
+        "tier": 4,
+        "maxFiles": 3,
+        "reason": "A documents round over at most three declared documents; measured: 1 to 3 files 3 of 20 FAIL, 0 files 1 of 14"
+      }
+    }
+  },
+  "rubric": {
+    "factors": {
+      "protectedPaths": {
+        "label": "Protected paths",
+        "scores": [
+          "none",
+          "tests or kernel documents",
+          "`.ai/`, validator, gates, hooks"
+        ]
+      },
+      "novelty": {
+        "label": "Novelty",
+        "scores": [
+          "precedent exists",
+          "partial",
+          "none"
+        ]
+      },
+      "reversibility": {
+        "label": "Reversibility",
+        "scores": [
+          "trivial revert",
+          "revert with migration",
+          "irreversible or external"
+        ]
+      },
+      "ambiguity": {
+        "label": "Ambiguity",
+        "scores": [
+          "no open question",
+          "1-2",
+          "≥ 3 or conflicting sources"
+        ]
+      },
+      "coupling": {
+        "label": "Coupling",
+        "scores": [
+          "one layer",
+          "two layers",
+          "≥ 3 layers"
+        ]
+      },
+      "independentJudgement": {
+        "label": "Independent judgement",
+        "scores": [
+          "the work follows a precise specification or a fixed procedure",
+          "review or critique that another participant checks",
+          "a judgement others rely on without re-deriving it: certification, architecture, or a high-responsibility synthesis, specification or audit"
+        ]
+      }
+    },
+    "basis": "Volume is not a factor: the tier follows uncertainty and the consequence of an error (PROTO-DEC-0074 item 4, 0075 item 8). The six factors operationalize the four parameters of 0075 item 8: Novelty and Ambiguity (uncertainty and reasoning depth), Reversibility and Protected paths (the consequence of an error), Coupling (cross-system coupling) and Independent judgement (the independent judgement required). Context window, modality, tools, route capability and language support are hard constraints, checked when the route is resolved, not scored.",
+    "reviewOnly": "Certification, kernel authors and a review-only task take the rubric's tier unless another rule sets a higher floor (PROTO-DEC-0072). Certification and kernel T7 floors are removed; protected paths retain T4. Unknown independent judgement is neutral 0, explicitly listed as unknown."
+  },
+  "adviceBands": {
+    "source": "Configured temporary strength-score bands, tune from outcomes",
+    "tiers": [
+      "median",
+      "median",
+      "median",
+      "median",
+      "median",
+      "median",
+      "upper-half",
+      "upper-half",
+      "upper-quarter"
+    ],
+    "bands": [
+      {
+        "id": "median",
+        "from": 0.5,
+        "to": 1
+      },
+      {
+        "id": "upper-half",
+        "from": 0.5,
+        "to": 0.75
+      },
+      {
+        "id": "upper-quarter",
+        "from": 0.75,
+        "to": 1
+      }
+    ]
+  },
+  "topCost": {
+    "models": [],
+    "reason": "Owner lifted the flagship dead-end restrictions; ordinary eligibility and author-family independence still apply"
+  },
+  "adviceRouteMaxAgeMs": 10800000,
+  "adviceLaunchMaxAgeMs": 259200000,
+  "routeProofMaxAgeMs": 900000,
+  "dailyCeilings": {
+    "cash": "15",
+    "vibe": "22",
+    "reserveFraction": "0.2",
+    "reason": "Policy: cash 15 USD/day, Vibe at most 22 during introduction then 6; lower live policy is mandatory; this cap cannot authorize the introductory allowance"
+  },
+  "topModel": {
+    "modelIds": [],
+    "minTier": 8,
+    "minFailedRounds": 2,
+    "forbiddenKinds": [
+      "mechanical"
+    ],
+    "reason": "Owner lifted flagship tier and failed-round conditions; ordinary task capability remains required"
+  },
+  "singleSeat": {
+    "modelPrefix": "xiaomi/mimo-",
+    "clients": [
+      "mimo",
+      "cline"
+    ],
+    "reason": "Owner route budget: one MiMo seat at a time across transports; model prefix detects alternate clients, cline is dedicated MiMo route in this registry"
+  },
+  "reviewExcludedMakers": [],
+  "reviewReason": "Eligible flagship and Mistral models may review and certify; a certifier must remain outside the author family",
+  "_generated": {
+    "generated": true,
+    "source": "docs/ops/selection-policy.json",
+    "sha256": "acb285c79395f2467c66345f27a422cd29348af0e032023d6ac88b8b749022ae"
+  }
+}

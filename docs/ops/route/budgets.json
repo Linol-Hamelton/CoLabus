@@ -1,0 +1,18 @@
+{
+  "schema": "route-budgets/1",
+  "maxAttempts": 8,
+  "maxAttemptsPerRoute": 2,
+  "maxStrongCalls": 2,
+  "maxTaskTokens": 1000000,
+  "maxTaskSeconds": 10800,
+  "attemptTokens": 32000,
+  "retryS": 60,
+  "probeTimeoutS": 15,
+  "parentStrongCalls": 2,
+  "reserveFraction": 0.2,
+  "windows": {
+    "codex": { "calls": 6, "ceiling": 12, "seconds": 86400, "cleanDays": 2, "quotaPenalty": 1 },
+    "claude": { "calls": 2, "ceiling": 2, "seconds": 86400, "onlyRole": "reader", "onlyRisk": "R3" }
+  },
+  "health": { "tripAfter": 2, "cooldownS": 600, "cooldownMaxS": 7200 }
+}
