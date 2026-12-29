@@ -1,0 +1,12 @@
+{
+  "authorSpacingMs": 240000,
+  "readerSpacingMs": 120000,
+  "maxLaunching": 4,
+  "answerTimeoutMs": 1200000,
+  "deferredRetryMs": 300000,
+  "maxDeferrals": 144,
+  "pollMs": 10000,
+  "resumeMaxAgeMs": 43200000,
+  "processTimeoutMs": 20000,
+  "maxOutputBytes": 1048576
+}

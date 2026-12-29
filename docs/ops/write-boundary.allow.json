@@ -1,0 +1,6 @@
+{
+  "schema": "write-boundary-allow/1",
+  "drive": "X:",
+  "note": "An example that is not edited in a project: the validator holds this file by its digest. Copy it to .ai/project/ops/write-boundary.allow.json, set drive there to the host work drive and add only top-level entries approved by the host owner, each with a reason; the launch wrapper reads that file. The variable OK_WRITE_BOUNDARY_ALLOW names another file. The example drive has no allowed entries.",
+  "allow": []
+}

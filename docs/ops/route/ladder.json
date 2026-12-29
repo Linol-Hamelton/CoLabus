@@ -1,0 +1,320 @@
+{
+  "schema": "route-ladder/1",
+  "routes": [
+    {
+      "id": "farm-qwen36",
+      "model": "qwen36-35b-a3b-mtp",
+      "echelon": "E1",
+      "billing": "local",
+      "cost": 0,
+      "strength": "ordinary",
+      "wallP90": 2700,
+      "contextTokens": 65536,
+      "tools": [
+        "write",
+        "read"
+      ],
+      "efforts": [
+        "unknown"
+      ],
+      "writeAllowed": false,
+      "limitGroup": "local",
+      "prior": {
+        "accepted": 1,
+        "n": 6
+      },
+      "source": "slice-2026-12-08; effort unknown"
+    },
+    {
+      "id": "farm-mellum",
+      "model": "mellum-2.1-12b",
+      "echelon": "E1",
+      "billing": "local",
+      "cost": 0,
+      "strength": "ordinary",
+      "wallP90": 1800,
+      "contextTokens": 65536,
+      "tools": [
+        "write",
+        "read"
+      ],
+      "efforts": [
+        "unknown"
+      ],
+      "writeAllowed": false,
+      "limitGroup": "local",
+      "prior": {
+        "accepted": 0,
+        "n": 0
+      },
+      "source": "slice-2026-12-08; effort unknown"
+    },
+    {
+      "id": "local-flint11",
+      "model": "flint11-q4xl",
+      "echelon": "E2",
+      "billing": "local",
+      "cost": 2,
+      "strength": "ordinary",
+      "wallP90": 1800,
+      "contextTokens": 65536,
+      "tools": [
+        "write",
+        "read"
+      ],
+      "efforts": [
+        "unknown"
+      ],
+      "writeAllowed": false,
+      "limitGroup": "local",
+      "prior": {
+        "accepted": 0,
+        "n": 4
+      },
+      "source": "slice-2026-12-08; effort unknown"
+    },
+    {
+      "id": "local-qwen36",
+      "model": "qwen36-35b-a3b-mtp",
+      "echelon": "E2",
+      "billing": "local",
+      "cost": 1,
+      "strength": "ordinary",
+      "wallP90": 2700,
+      "contextTokens": 65536,
+      "tools": [
+        "write",
+        "read"
+      ],
+      "efforts": [
+        "unknown"
+      ],
+      "writeAllowed": false,
+      "limitGroup": "local",
+      "prior": {
+        "accepted": 1,
+        "n": 6
+      },
+      "source": "slice-2026-12-08; effort unknown"
+    },
+    {
+      "id": "kilo-minimax-m3",
+      "model": "openai-compatible/minimax-m3",
+      "echelon": "E3",
+      "billing": "subscription",
+      "cost": 3,
+      "strength": "ordinary",
+      "wallP90": 1800,
+      "contextTokens": 65536,
+      "tools": [
+        "write",
+        "read"
+      ],
+      "efforts": [
+        "unknown"
+      ],
+      "writeAllowed": true,
+      "limitGroup": "kilo",
+      "prior": {
+        "accepted": 8,
+        "n": 9
+      },
+      "source": "slice-2026-12-08; effort unknown"
+    },
+    {
+      "id": "kilo-glm-5.3",
+      "model": "openai-compatible/glm-5.3-opencode",
+      "echelon": "E3",
+      "billing": "subscription",
+      "cost": 3,
+      "strength": "ordinary",
+      "wallP90": 1800,
+      "contextTokens": 65536,
+      "tools": [
+        "write",
+        "read"
+      ],
+      "efforts": [
+        "unknown"
+      ],
+      "writeAllowed": true,
+      "limitGroup": "kilo",
+      "prior": {
+        "accepted": 0,
+        "n": 2
+      },
+      "source": "slice-2026-12-08; effort unknown"
+    },
+    {
+      "id": "codex-gpt-6.1-sol",
+      "model": "gpt-6.1-sol",
+      "echelon": "E4",
+      "billing": "subscription",
+      "cost": 10,
+      "strength": "strong",
+      "wallP90": 600,
+      "contextTokens": 65536,
+      "tools": [
+        "write",
+        "read"
+      ],
+      "efforts": [
+        "high"
+      ],
+      "writeAllowed": true,
+      "limitGroup": "codex",
+      "prior": {
+        "accepted": 0,
+        "n": 0
+      },
+      "source": "slice-2026-12-08; effort unknown"
+    },
+    {
+      "id": "claude-opus-5.5",
+      "model": "opus",
+      "echelon": "E4",
+      "billing": "subscription",
+      "cost": 20,
+      "strength": "strong",
+      "wallP90": 1800,
+      "contextTokens": 65536,
+      "tools": [
+        "write",
+        "read"
+      ],
+      "efforts": [
+        "high"
+      ],
+      "writeAllowed": true,
+      "limitGroup": "claude",
+      "prior": {
+        "accepted": 0,
+        "n": 0
+      },
+      "source": "slice-2026-12-08; effort unknown"
+    },
+    {
+      "id": "claude-sonnet-5",
+      "model": "claude-sonnet-5",
+      "echelon": "E3",
+      "billing": "subscription",
+      "cost": 10,
+      "strength": "ordinary",
+      "wallP90": 1800,
+      "contextTokens": 1000000,
+      "contextProven": false,
+      "tools": [
+        "write",
+        "read"
+      ],
+      "efforts": [
+        "high"
+      ],
+      "writeAllowed": true,
+      "limitGroup": "claude",
+      "prior": {
+        "accepted": 0,
+        "n": 0
+      },
+      "source": "model bank 2026-12-24: claude client, claude-sonnet-5, efforts low to max; window and output price of the live opencode listing of the same model; no measured p90, wall limit of the runner"
+    },
+    {
+      "id": "claude-opus-5-6",
+      "model": "claude-opus-5-6",
+      "echelon": "E4",
+      "billing": "subscription",
+      "cost": 20,
+      "strength": "strong",
+      "wallP90": 1800,
+      "contextTokens": 1000000,
+      "contextProven": false,
+      "tools": [
+        "write",
+        "read"
+      ],
+      "efforts": [
+        "xhigh"
+      ],
+      "writeAllowed": true,
+      "limitGroup": "claude",
+      "prior": {
+        "accepted": 0,
+        "n": 0
+      },
+      "source": "model bank 2026-12-24: claude client, claude-opus-5-6, declared effort xhigh; window and output price of the live opencode listing of the same model; no measured p90, wall limit of the runner"
+    },
+    {
+      "id": "vibe-deepseek-v4-1-flash",
+      "model": "deepseek-v4-1-flash-1017",
+      "echelon": "E3",
+      "billing": "subscription",
+      "cost": 3,
+      "strength": "ordinary",
+      "wallP90": 1800,
+      "contextTokens": 163840,
+      "contextProven": false,
+      "tools": [
+        "read"
+      ],
+      "efforts": [
+        "unknown"
+      ],
+      "writeAllowed": false,
+      "limitGroup": "vibe",
+      "prior": {
+        "accepted": 0,
+        "n": 0
+      },
+      "source": "model bank 2026-12-15: vibe client, deepseek-v4-1-flash-1017, reader only; effort set in the client configuration, none named by the bank; the one context limit measured for this family (2026-09-22); no measured p90, wall limit of the runner"
+    },
+    {
+      "id": "codex-gpt-5.6-terra",
+      "model": "gpt-5.6-terra",
+      "echelon": "E3",
+      "billing": "subscription",
+      "cost": 12,
+      "strength": "ordinary",
+      "wallP90": 1800,
+      "contextTokens": 272000,
+      "contextProven": false,
+      "tools": [
+        "write",
+        "read"
+      ],
+      "efforts": [
+        "high"
+      ],
+      "writeAllowed": true,
+      "limitGroup": "codex",
+      "prior": {
+        "accepted": 0,
+        "n": 0
+      },
+      "source": "model bank live listing: codex client, gpt-5.6-terra, efforts low to ultra, window of that listing; output price of the public listing of the same model; no measured p90, wall limit of the runner"
+    },
+    {
+      "id": "mcode-minimax-m4",
+      "model": "minimax/MiniMax-M4",
+      "echelon": "E3",
+      "billing": "subscription",
+      "cost": 3.1,
+      "strength": "ordinary",
+      "wallP90": 1800,
+      "contextTokens": 1000000,
+      "contextProven": false,
+      "tools": [
+        "read"
+      ],
+      "efforts": [
+        "unknown"
+      ],
+      "writeAllowed": false,
+      "limitGroup": "mcode",
+      "prior": {
+        "accepted": 0,
+        "n": 0
+      },
+      "source": "model bank live listing: minimax/MiniMax-M4, window and output price of that listing; client mcode, reader only, no effort is set because none is proved for this client; no measured p90, wall limit of the runner"
+    }
+  ]
+}

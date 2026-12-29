@@ -1,0 +1,12 @@
+{
+  "schema": "machine-sheet/1",
+  "outDir": ".ai/runtime/machine-sheets",
+  "largeFileBytes": 200000,
+  "timeoutMs": 600000,
+  "coveredFacts": [
+    { "fact": "P-AUTHOR-CHECK", "reason": "Operator runs the author check on the farm." },
+    { "fact": "P-RULE-GATES", "reason": "Operator runs the rule gates before dispatch." },
+    { "fact": "P-PUBLICATION", "reason": "Publication is an operator step." },
+    { "fact": "P-DERIVED:reader-pins", "reason": "Reader pins are rebuilt by their generator at landing; waiting pins never refuse." }
+  ]
+}

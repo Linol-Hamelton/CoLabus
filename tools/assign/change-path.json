@@ -1,0 +1,8 @@
+[
+  { "id": "client", "file": ".ai/docs/clients.json", "rows": "clients", "key": "client", "fields": ["models", "modelsSource"], "check": "clients/1", "tests": ["client-models", "model-families"] },
+  { "id": "identity", "file": ".ai/bin/lib/model-identity-data.json", "rows": "launchModels", "key": "model", "fields": ["model", "basis"], "check": "model-identity-data/1", "tests": ["model-identity", "model-families", "model-bank-pool"] },
+  { "id": "native", "file": "docs/ops/routes/POLICY.json", "rows": "native", "key": "client,provider,model", "fields": ["client", "provider", "model", "reasoning", "source"], "check": "route-inventory-policy/1", "tests": ["route-inventory", "model-families"] },
+  { "id": "limit", "file": "docs/ops/seat-policy.json", "rows": "routes", "key": "route", "unbound": ["opencode-go"], "fields": ["cap", "declaredAt", "declaredBy"], "owner": true, "check": "seat-policy/1", "tests": ["seat-caps-kernel", "model-route-inventory"] },
+  { "id": "own-rating", "file": "docs/ops/model-bank/own-rating.json", "rows": "rows", "key": "model,setting,level,kind", "fields": ["model", "setting", "level", "kind", "n", "mean", "outputTokens", "minutes", "date", "note"], "numbers": ["n", "mean"], "counts": ["n"], "shares": ["mean"], "numbersOrNull": ["outputTokens", "minutes"], "check": "own-rating/1", "tests": ["own-rating", "model-place"] },
+  { "id": "text", "readers": { "docs/product/CASCADE.md": "human" }, "rows": "document", "key": "path", "fields": ["text"], "check": "RC-B04-document", "tests": ["risk-class"] }
+]

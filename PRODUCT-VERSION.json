@@ -1,0 +1,9 @@
+{
+  "schema": "product-version/1",
+  "product": "CoLabus",
+  "version": "2.0.3-pre.15",
+  "sourceSha": "1662946efd0a8488101c92325e34b20433b18351",
+  "manifestHash": "sha256:4dd8b62efa1525d5eae235d4acc0575161718bef274e28e2895886af55d4c26e",
+  "builtAt": "2026-12-29T15:30:32.000Z",
+  "fileCount": 860
+}
